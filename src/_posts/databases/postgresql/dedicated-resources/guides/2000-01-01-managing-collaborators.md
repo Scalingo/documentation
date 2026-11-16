@@ -41,7 +41,7 @@ Resources database. Each database has its own collaborators.
 
 ## Adding a Collaborator
 
-{% include collaborator_invitation_context.md %}
+Learn more about [collaborator roles and access rules][collaborator-access].
 
 ### Using the Dashboard
 
@@ -141,3 +141,5 @@ removed, then run `terraform apply`.
 [cli]: {% post_url tools/cli/2000-01-01-start %}
 [user-passwords]: {% post_url databases/postgresql/dedicated-resources/guides/2000-01-01-managing-users %}#updating-or-resetting-a-user-password
 [remove-member]: {% post_url platform/user-management/organizations/2000-01-01-managing-members %}#removing-a-member
+
+[collaborator-access]: {% post_url platform/user-management/collaborators/2000-01-01-overview %}
