@@ -1,16 +1,12 @@
 ---
 title: Data Reversibility
-modified_at: 2026-11-27 00:00:00
+modified_at: 2026-11-30 00:00:00
 ---
 
 You can export your data and key configuration settings directly from your
 Scalingo account at any time while you have access to the relevant services.
 The self-service export tools included in your Scalingo plans and addons carry
 no separate export fee. Scalingo does not charge a fee for switching providers.
-
-For a custom export, contact [Scalingo support][support]. If you request
-additional work, such as an export in a specific format, at a scheduled time, or
-from a copy of your data, we may offer a paid service and share a quote in advance.
 
 Export all your data and configuration settings before deleting your resources or
 your Scalingo account. Deleting your account ends self-service access to your
@@ -54,7 +50,6 @@ and architecture model.
 
 Use the Database API to retrieve [recent logs][database-logs] and [metrics][database-metrics].
 
-[support]: https://scalingo.com/contact
 [gtc]: https://scalingo.com/general-terms-and-conditions
 [docker-image]: {% post_url addons/scalingo-docker-image/2000-01-01-start %}
 [app-events]: https://developers.scalingo.com/events.html
