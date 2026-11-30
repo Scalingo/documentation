@@ -1,7 +1,7 @@
 ---
 title: Scalingo Provider for Terraform
 nav: Terraform Provider
-modified_at: 2026-02-13 00:00:00
+modified_at: 2026-11-30 15:24:00
 tags: tools terraform provider
 index: 2
 ---
@@ -17,7 +17,7 @@ Scalingo maintains a [Terraform provider](https://registry.terraform.io/provider
 To start using the Scalingo Terraform provider:
 
 1. [Download and install Terraform](https://developer.hashicorp.com/terraform)
-2. Create a Scalingo [API tokens]({% post_url platform/user-management/scalingo-account/2000-01-01-navigating %}#api-tokens) from your account settings
+2. Create a Scalingo [API token]({% post_url platform/user-management/scalingo-account/2000-01-01-navigating %}#api-tokens) from your account settings
 3. Export your secrets and configuration as Environment Variables
 
 For the complete list of resources, schema details and examples, see the provider [documentation page](https://registry.terraform.io/providers/Scalingo/scalingo/latest/docs).
