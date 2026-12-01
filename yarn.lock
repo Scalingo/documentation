@@ -7,10 +7,10 @@
   resolved "https://registry.yarnpkg.com/@alloc/quick-lru/-/quick-lru-5.3.0.tgz#9073d52ad3cebbedd0d8c9f3e65aa5527fabd1e0"
   integrity sha512-U4+70Pc5ZS9osnCBCE5Jha/ciHM+Yp+CNMNC/7HvYbNRk1Ldd+f7qO65W5qfhu/TCv+/ozljlXXe9Nj8419DMA==
 
-"@docsearch/css@^5.1.1":
-  version "5.1.2"
-  resolved "https://registry.yarnpkg.com/@docsearch/css/-/css-5.1.2.tgz#3cc381e1c23f6c0fef1fd6e5231ec5cb3b21e819"
-  integrity sha512-zPkSBM8y6XbMfRwq4DeDSRyE0Jsx/phd2KYRgug7PvoZd9cYLqwf6nb2na4whprxCYe4NB6M5RL84C7NgRv0XA==
+"@docsearch/css@^5.2.0":
+  version "5.2.0"
+  resolved "https://registry.yarnpkg.com/@docsearch/css/-/css-5.2.0.tgz#f269c92e6deb24d135b48cb6aa4362f2586daff8"
+  integrity sha512-KqJjLYMniiiKgZFdK+f7LTy3ZTL5r13buvxagNjDnYVGfa0NR+bb9BnjZq3FTl3VvsmkeW3aSr9AGIZsiQXY/A==
 
 "@docsearch/js@^5.1.1":
   version "5.1.2"
