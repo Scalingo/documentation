@@ -1,7 +1,7 @@
 ---
 title: Compliance
 nav: Compliance
-modified_at: 2026-06-29 00:00:00
+modified_at: 2026-12-01 00:00:00
 tags: compliance security measures
 index: 15
 ---
@@ -16,7 +16,8 @@ index: 15
 Scalingo is compliant with the General Data Protection Regulation (GDPR) and we take all necessary measures to protect
 the privacy of our users' data. We do not share our users' data with third parties without their consent and we take all
 necessary measures to protect the data from unauthorized access. See our Data Processing Agreement
-[here](https://scalingo.com/data-processing-agreement).
+[here](https://scalingo.com/data-processing-agreement). For data export and switching information, see our
+[Data Reversibility page][data-reversibility].
 
 ### Health Data Hosting (HDS)
 
@@ -40,6 +41,8 @@ the data hosted on them. We are working on a SecNumCloud certification for a new
 *[GDPR]: General Data Protection Regulation
 *[HDS]: Health Data Hosting
 
+[data-reversibility]: {% post_url security/procedures/2000-01-01-data-reversibility %}
+
 ---
 
 ## Français {#fr}
@@ -47,6 +50,8 @@ the data hosted on them. We are working on a SecNumCloud certification for a new
 ### RGPD
 
 Scalingo est conforme au Règlement Général sur la Protection des Données (RGPD) et nous prenons toutes les mesures nécessaires pour protéger la confidentialité des données de nos utilisateurs. Nous ne partageons pas les données de nos utilisateurs avec des tiers sans leur consentement et nous prenons toutes les mesures nécessaires pour protéger les données contre les accès non autorisés. Consultez notre Accord de Traitement des Données [ici](https://scalingo.com/data-processing-agreement).
+Pour les méthodes d'export et les informations sur le changement de fournisseur, consultez notre page
+[Réversibilité des données][data-reversibility].
 
 ### Hébergement de Données de Santé (HDS) {#hebergement-de-donnees-de-sante}
 
