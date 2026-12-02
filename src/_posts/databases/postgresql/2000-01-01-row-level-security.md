@@ -45,6 +45,10 @@ table owner as well. Superusers and roles with `BYPASSRLS` still bypass RLS.
 Database users created through the Scalingo dashboard have `rolbypassrls = false`.
 See the [PostgreSQL® documentation on row security policies][postgresql-rls].
 
+Grant the application role only the table and sequence privileges it needs,
+and review the default grants for future objects. Remove `TRUNCATE` from the
+application role because RLS does not restrict it.
+
 Repeat the policy and enablement steps for each new table that needs row
 isolation. Create the table and enable RLS in the same migration transaction,
 so any automatic table grants take effect with the policy in place.
