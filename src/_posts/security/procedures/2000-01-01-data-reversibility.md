@@ -3,6 +3,10 @@ title: Data Reversibility
 modified_at: 2026-12-01 00:00:00
 ---
 
+{% comment %}
+Scalingo contracts reference this page's URL. Do not rename or move this page.
+{% endcomment %}
+
 - [English version](#english-version)
 - [Version française](#version-francaise)
 
