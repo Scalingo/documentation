@@ -42,6 +42,7 @@ COMMIT;
 `USING` limits access to existing rows. `WITH CHECK` checks new rows on
 inserts and updates. `FORCE ROW LEVEL SECURITY` applies the policy to the
 table owner as well. Superusers and roles with `BYPASSRLS` still bypass RLS.
+Database users created through the Scalingo dashboard have `rolbypassrls = false`.
 See the [PostgreSQL® documentation on row security policies][postgresql-rls].
 
 Repeat the policy and enablement steps for each new table that needs row
