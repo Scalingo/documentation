@@ -37,7 +37,7 @@ Scalingo Support. Include the following information.
   region.
 
 Support sends a first response within seven business days. It may ask for
-documents about the company or public body, or ask you to verify your identity.
+documents about the company or public body, or ask you to verify the resource owner identity.
 If Support requests documents, it sends you a secure link to submit them. Support
 accepts [proof of identity issued by France Identité](https://france-identite.gouv.fr/justificatif/).
 
@@ -123,7 +123,7 @@ le chat. Indiquez les informations suivantes.
 
 Le support vous adresse une première réponse sous sept jours ouvrés. Il peut vous
 demander des justificatifs concernant l'entreprise ou l'organisme public, ou
-vous demander de vérifier votre identité. Si des justificatifs sont nécessaires,
+vous demander de vérifier l'identité du propriétaire des ressources. Si des justificatifs sont nécessaires,
 le support vous envoie un lien sécurisé pour les transmettre. Il accepte les
 [justificatifs d'identité délivrés par France Identité](https://france-identite.gouv.fr/justificatif/).
 
