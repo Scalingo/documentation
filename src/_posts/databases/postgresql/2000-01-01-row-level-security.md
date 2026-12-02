@@ -1,7 +1,7 @@
 ---
 title: Enabling Row-Level Security in PostgreSQL®
 nav: Row-Level Security
-modified_at: 2026-12-01 00:00:00
+modified_at: 2026-12-02 00:00:00
 tags: databases postgresql rls
 index: 25
 ---
@@ -12,9 +12,9 @@ policies determine which rows those operations can affect.
 
 ## Enable Row-Level Security on a Table
 
-[Connect to a test database][database-access] as the table owner or as the role
-that will create the table. In this example, each row belongs to a PostgreSQL®
-role. Replace `app_user` with an existing application database role.
+[Connect to a test database][database-access] in `psql` as the default Scalingo
+PostgreSQL® user. Run `SELECT current_user;` and replace both occurrences of
+`app_user` below with the returned role name.
 
 ```sql
 BEGIN;
@@ -50,7 +50,8 @@ so any automatic table grants take effect with the policy in place.
 
 ## Verify the Policy
 
-Reconnect as `app_user` and run the following statements:
+As the same user, run these statements one at a time in `psql`. The second
+`INSERT` should fail. Run `ROLLBACK` after the error to discard the test insert.
 
 ```sql
 SELECT row_security_active('public.rls_example');  -- true
@@ -67,8 +68,8 @@ VALUES (4, 'another_user');                       -- Rejected by the policy
 ROLLBACK;
 ```
 
-The `SELECT` has no `WHERE` clause. PostgreSQL® filters out row 2 using
-the policy. The rollback discards the test insert.
+When finished, run `DROP TABLE public.rls_example;` as the table owner to
+remove the example table and its policy.
 
 [database-access]: {% post_url platform/databases/2000-01-01-access %}
 [postgresql-rls]: https://www.postgresql.org/docs/current/ddl-rowsecurity.html
