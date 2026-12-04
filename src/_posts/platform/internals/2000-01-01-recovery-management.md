@@ -1,6 +1,6 @@
 ---
 title: Recovery Management
-modified_at: 2021-04-07 00:00:00
+modified_at: 2026-12-04 00:00:00
 tags: internals faq crash recovery
 index: 5
 ---
@@ -59,5 +59,6 @@ This redundancy ensure there will always be sufficient data to recover a catastr
 The RPO determines the maximum acceptable amount of data loss measured in time.
 It depends of the type of database you are using:
 
-* Scalingo for MySQL®, Scalingo for MongoDB®, Scalingo for Elasticsearch®, Scalingo for Caching, Scalingo for InfluxDB®: last daily backup: at worst 24h of data loss
+* Scalingo for MySQL® Shared Resources, Scalingo for MongoDB®, Scalingo for Elasticsearch®, Scalingo for Caching, Scalingo for InfluxDB®: last daily backup: at worst 24h of data loss
+* Scalingo for MySQL® Dedicated Resources: continuous backuping, at worst: about 5 minutes of data loss
 * Scalingo for PostgreSQL®: continuous backuping, at worst: 30 minutes of data loss

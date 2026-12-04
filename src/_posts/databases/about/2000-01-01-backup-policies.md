@@ -141,17 +141,20 @@ full backup and replays the changes recorded up to that point.
 Point-in-time recovery becomes available once the first full backup is complete.
 This can take up to 24 hours.
 
-Performing a Point-in-Time Recovery resets the continuous backup timeline. This
-means the retention window starts over, and you won’t be able to restore from
-an earlier point in time. Currently, Scalingo only supports a single timeline
-in its recovery process.
+For Scalingo for PostgreSQL®, performing a Point-in-Time Recovery resets the
+continuous backup timeline. This means the retention window starts over, and
+you won’t be able to restore from an earlier point in time. Currently, Scalingo
+only supports a single timeline in its recovery process for PostgreSQL®.
 
-For Scalingo for MySQL® Dedicated Resources, after a Point-in-Time Recovery,
-the platform creates a new full backup. A new Point-in-Time Recovery can't be
-started until this backup is complete, which can take some time depending on
-the size of the database. In the meantime, changes made to the database are
-still recorded: once the new full backup is complete, they are included in any
-further restoration.
+For Scalingo for MySQL® Dedicated Resources, a Point-in-Time Recovery starts a
+new backup timeline but keeps the previous ones. You can still restore to a
+point in time from before the recovery, including changes that the recovery
+discarded, as long as it is within the recovery window.
+After a Point-in-Time Recovery, the platform creates a new full backup, which
+can take some time depending on the size of the database. Points in time after
+the recovery can only be restored once this backup is complete. In the
+meantime, changes made to the database are still recorded: once the new full
+backup is complete, they are included in any further restoration.
 
 Deleting a database permanently removes its continuous backup data.
 After deletion, point-in-time recovery is no longer possible.

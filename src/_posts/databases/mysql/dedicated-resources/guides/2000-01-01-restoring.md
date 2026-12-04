@@ -1,7 +1,7 @@
 ---
 title: Restoring Your Scalingo for MySQL® Dedicated Resources Database
 nav: Restoring
-modified_at: 2026-10-21 00:00:00
+modified_at: 2026-12-04 00:00:00
 tags: databases mysql dedicated
 index: 7
 ---
@@ -19,13 +19,16 @@ or from a [customer-provided dump](#restoring-from-a-customer-provided-dump).
 ## Restoring from a continuous backup
 
 Point-in-Time Recovery is a fully managed restore operation available from the
-database dashboard.
+database dashboard or the Scalingo command line tool.
 
 {% warning %}
 - Restoring a database using the Point-in-Time Recovery feature requires the
   database to be completely stopped, causing an inevitable downtime.
-- Restoring a Point-in-Time Recovery backup resets the continuous backup
-  timeline, meaning you won't be able to restore from an earlier point in time.
+- Restoring a Point-in-Time Recovery backup starts a new continuous backup
+  timeline. Earlier points in time, including changes discarded by the
+  recovery, remain restorable within the recovery window.
+- After a Point-in-Time Recovery, points in time after the recovery can only be
+  restored once the new full backup is complete.
 {% endwarning %}
 
 ### Using the Database Dashboard
@@ -39,6 +42,21 @@ database dashboard.
    delete existing data and cannot be cancelled or undone once started.**
    checkbox
 7. Validate by clicking the **Confirm** button
+
+### Using the Command Line
+
+1. Make sure you have correctly [setup the Scalingo command line tool][cli]
+2. Get the recovery window of the database:
+   ```sh
+   scalingo --database my-dedicated-db-id database-pitr-recovery-window
+   ```
+3. Restore the database to a point in time within the recovery window. The
+   restore time must be in the [RFC 3339](https://www.rfc-editor.org/rfc/rfc3339)
+   format, precise to the second:
+   ```sh
+   scalingo --database my-dedicated-db-id database-pitr-restore 2026-12-01T16:10:00Z
+   ```
+4. Confirm the restoration by typing `y` when prompted
 
 ## Restoring from a customer-provided dump
 
@@ -81,6 +99,7 @@ impact before importing the dump.
    Use the user, hostname, port and database name from the connection URI.
    Enter the database password when prompted.
 
+[cli]: {% post_url tools/cli/2000-01-01-start %}
 [database-dashboard]: {% post_url databases/mysql/dedicated-resources/getting-started/2000-01-01-provisioning %}#accessing-the-scalingo-for-mysql-dashboard
 [connection-uri]: {% post_url databases/mysql/dedicated-resources/getting-started/2000-01-01-connecting %}#getting-the-connection-uri
 [backing-up-dumping]: {% post_url databases/mysql/dedicated-resources/guides/2000-01-01-backing-up %}#dumping-the-database
