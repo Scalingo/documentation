@@ -1,7 +1,7 @@
 ---
 title: Databases Backup Policies
 nav: Backup Policies
-modified_at: 2026-10-14 00:00:00
+modified_at: 2026-12-04 00:00:00
 tags: databases backup policy policies explanation
 index: 20
 ---
@@ -145,6 +145,13 @@ Performing a Point-in-Time Recovery resets the continuous backup timeline. This
 means the retention window starts over, and you won’t be able to restore from
 an earlier point in time. Currently, Scalingo only supports a single timeline
 in its recovery process.
+
+For Scalingo for MySQL® Dedicated Resources, after a Point-in-Time Recovery,
+the platform creates a new full backup. A new Point-in-Time Recovery can't be
+started until this backup is complete, which can take some time depending on
+the size of the database. In the meantime, changes made to the database are
+still recorded: once the new full backup is complete, they are included in any
+further restoration.
 
 Deleting a database permanently removes its continuous backup data.
 After deletion, point-in-time recovery is no longer possible.
