@@ -1,7 +1,7 @@
 ---
 title: Restoring Your Scalingo for PostgreSQL® Shared Resources Database addon
 nav: Restoring
-modified_at: 2026-04-01 12:00:00
+modified_at: 2026-12-04 00:00:00
 tags: databases postgresql addon
 index: 6
 ---
@@ -11,8 +11,9 @@ index: 6
 {% warning %}
 - Restoring a database using the Point-in-Time Recovery feature requires the
   database to be completely stopped, causing an inevitable downtime.
-- Restoring a Point-in-Time Recovery backup resets the continuous backup
-  timeline, meaning you won't be able to restore from an earlier point in time.
+- Each Point-in-Time Recovery resets the continuous backup timeline and starts
+  a new recovery window. You can no longer restore to a point on the previous
+  timeline.
 {% endwarning %}
 
 ### Using the Database Dashboard
