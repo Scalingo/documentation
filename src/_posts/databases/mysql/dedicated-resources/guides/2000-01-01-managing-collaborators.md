@@ -1,7 +1,7 @@
 ---
 title: Managing Collaborators of Your Scalingo for MySQL® Dedicated Resources Database
 nav: Managing Collaborators
-modified_at: 2026-10-14 00:00:00
+modified_at: 2026-12-07 00:00:00
 tags: databases mysql dedicated collaborator
 index: 1
 ---
@@ -21,7 +21,9 @@ collaborators.
 2. Once on the database dashboard, click the **Settings** tab, then select
    **Collaborators**
 
-### Using the Command Line
+### Using the Command Line (Preview) {#using-the-command-line}
+
+{% include dedicated_resources_cli_preview.md %}
 
 1. Make sure you have correctly [setup the Scalingo command line tool][cli]
 2. From the command line, list the collaborators:
@@ -60,7 +62,7 @@ The **Limited Collaborator** role is not available because it is designed to
 prevent access to database data.
 {% endnote %}
 
-### Using the Command Line
+### Using the Command Line (Preview) {#using-the-command-line-1}
 
 1. Make sure you have correctly [setup the Scalingo command line tool][cli]
 2. From the command line, invite someone:
@@ -85,7 +87,7 @@ prevent access to database data.
 5. Select **Revoke access**
 6. Confirm by clicking the **Revoke access to** button in the popup window
 
-### Using the Command Line
+### Using the Command Line (Preview) {#using-the-command-line-2}
 
 1. Make sure you have correctly [setup the Scalingo command line tool][cli]
 2. From the command line, revoke the access:
