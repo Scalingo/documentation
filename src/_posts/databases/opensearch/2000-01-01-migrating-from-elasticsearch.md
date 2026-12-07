@@ -1,9 +1,9 @@
 ---
 title: Migrating From Elasticsearch®
 nav: Migrating From Elasticsearch®
-modified_at: 2025-06-06 12:00:00
+modified_at: 2026-12-07 00:00:00
 tags: addon database opensearch elasticsearch migration migrate migrating
-index: 40
+index: 7
 ---
 
 
@@ -168,8 +168,8 @@ prerequisites are fulfilled.
    number of primary shards or replicas. You may also want to setup some new
    mappings, etc.
 
-4. [Restore the indexes][opensearch-restore] to the destination OpenSearch®
-   database, using `elasticdump` or `multielasticdump`.
+4. Restore the indexes to your destination using the guide for [Shared
+   Resources][opensearch-restore] or [Dedicated Resources][opensearch-dr-restore].
 
 5. (optional) If your source indexes ingested data during the process, you may
    want to give the whole process another go until the gap is filled.
@@ -184,6 +184,7 @@ prerequisites are fulfilled.
 [elastic-breaking-changes-5-6]: https://www.elastic.co/guide/en/elasticsearch/reference/6.8/breaking-changes-6.0.html
 [elastic-reindex]: https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-reindex
 
-[opensearch-dump]: {% post_url databases/opensearch/guides/2000-01-01-backing-up %}#dumping-indexes
-[opensearch-restore]: {% post_url databases/opensearch/guides/2000-01-01-restoring %}#restoring-a-dump
+[opensearch-dump]: {% post_url databases/opensearch/shared-resources/guides/2000-01-01-backing-up %}#dumping-indexes
+[opensearch-dr-restore]: {% post_url databases/opensearch/dedicated-resources/guides/2000-01-01-restoring %}#restoring-a-dump
+[opensearch-restore]: {% post_url databases/opensearch/shared-resources/guides/2000-01-01-restoring %}#restoring-a-dump
 

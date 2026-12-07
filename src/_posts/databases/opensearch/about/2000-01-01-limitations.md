@@ -1,7 +1,7 @@
 ---
 title: Limitations
 nav: Limitations
-modified_at: 2026-10-14 00:00:00
+modified_at: 2026-12-07 00:00:00
 tags: database opensearch addon
 index: 4
 ---
@@ -14,10 +14,15 @@ all users.
 
 ## Affecting User Management
 
-- Because the `opensearch-security` plugin is not exposed, Scalingo for
-  OpenSearch® currently only supports a single reserved user.
+<span id="managing-users"></span>
 
-- As a consequence, creating additional users is not yet possible.
+### Reserved User {#understanding-reserved-user}
+
+Scalingo creates one reserved database user with read and write permissions.
+You cannot rename or remove this user or change its password.
+
+Scalingo does not expose the `opensearch-security` plugin. You cannot manage
+additional users or roles.
 
 
 ## Affecting Backups and Restorations
@@ -26,7 +31,7 @@ all users.
   backups, downloading them is not possible.
 
 - Consequently, restoring a Scheduled or Manual backup is only available from
-  the [database dashboard][db-dashboard].
+  the database dashboard.
 
 
 ## Affecting Features
@@ -48,10 +53,9 @@ all users.
 
 ## Timeouts
 
-Scalingo for OpenSearch addons have, depending on the plan, one or two HAProxy
-instances as entry point. These HAProxy instances have a few timeouts
-configured which may impact your application, especially when reusing
-connections.
+Depending on the service class, one or more HAProxy® gateways handle
+connections to your OpenSearch® database. These gateways apply the following
+timeouts, which also apply when your application reuses a connection.
 
 | Context                                                  | Timeout   |
 | -------------------------------------------------------- | --------- |
@@ -62,5 +66,3 @@ connections.
 
 [opensearch-api-security]: https://docs.opensearch.org/docs/2.19/api-reference/security-apis/
 [opensearch-api-snapshot]: https://docs.opensearch.org/docs/2.19/api-reference/snapshots/index/
-
-[db-dashboard]: {% post_url databases/opensearch/getting-started/2000-01-01-provisioning %}#accessing-the-scalingo-for-opensearch-dashboard

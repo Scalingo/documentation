@@ -1,9 +1,9 @@
 ---
 title: Managing Indexes
 nav: Managing Indexes
-modified_at: 2025-05-21 12:00:00
+modified_at: 2026-12-07 00:00:00
 tags: database addon opensearch
-index: 20
+index: 4
 ---
 
 
@@ -78,7 +78,7 @@ Make sure that the result doesn't create unnecessarily small shards. That would
 be counter-productive!
 
 {% note %}
-The default configuration deployed with each Scalingo for OpenSearch® addon
+The default configuration deployed with each Shared Resources add-on
 asks the database to divide each index into three primary shards and to create
 one replica of each shards, resulting in a theoric total of six shards being
 used.
@@ -103,6 +103,10 @@ replication, there is no benefit in setting the number of replicas to a value
 above `0`.
 
 #### With Business Plans
+
+The recommendations below use the three-node Business topology. For a
+Dedicated Resources Enterprise plan, choose the replica count based on the
+number of data nodes and the redundancy your workload needs.
 
 Business plans, on the other hand, are indeed able to replicate the data over
 the cluster nodes. Therefore, user-created indexes should always all be

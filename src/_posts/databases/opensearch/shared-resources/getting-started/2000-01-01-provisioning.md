@@ -1,7 +1,7 @@
 ---
 title: Provisioning a Scalingo for OpenSearch® Addon
 nav: Provisioning
-modified_at: 2026-10-15 00:00:00
+modified_at: 2026-12-07 00:00:00
 tags: databases opensearch addon
 index: 1
 ---
@@ -74,6 +74,6 @@ our [CLI tool](#using-the-command-line) or via our
 
 [dashboard]: https://dashboard.scalingo.com/apps
 [cli]: {% post_url tools/cli/2000-01-01-start %}
-[monitoring]: {% post_url databases/opensearch/guides/2000-01-01-monitoring %}
-[managing-users]: {% post_url databases/opensearch/guides/2000-01-01-managing-users %}
-[backing-up]: {% post_url databases/opensearch/guides/2000-01-01-backing-up %}
+[monitoring]: {% post_url databases/opensearch/shared-resources/guides/2000-01-01-monitoring %}
+[managing-users]: {% post_url databases/opensearch/about/2000-01-01-limitations %}#understanding-reserved-user
+[backing-up]: {% post_url databases/opensearch/shared-resources/guides/2000-01-01-backing-up %}

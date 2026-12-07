@@ -1,7 +1,7 @@
 ---
 title: Backing Up Your Scalingo for OpenSearch® Addon
 nav: Backing Up
-modified_at: 2026-10-14 00:00:00
+modified_at: 2026-12-07 00:00:00
 tags: databases opensearch addon
 index: 5
 ---
@@ -19,8 +19,8 @@ backups and restorations.
 Starter and Business plans of Scalingo for OpenSearch® include automated and
 managed backups so you don't have to worry about them.
 
-We use [Scheduled backups](#understanding-scheduled-backups) to create the
-automated ones. [Manual backups](#understanding-manual-backups) are also
+We use [Scheduled backups](#scheduled-backups) to create the
+automated ones. [Manual backups](#manual-backups) are also
 available for these plans.
 
 Both Scheduled and Manual backups capture a point-in-time state of one or more
@@ -207,8 +207,8 @@ documentation][elasticsearch-dump].
 [elasticsearch-dump]: https://github.com/elasticsearch-dump/elasticsearch-dump
 
 [cli]: {% post_url tools/cli/2000-01-01-start %}
-[db-dashboard]: {% post_url databases/opensearch/getting-started/2000-01-01-provisioning %}#accessing-the-scalingo-for-opensearch-dashboard
+[db-dashboard]: {% post_url databases/opensearch/shared-resources/getting-started/2000-01-01-provisioning %}#accessing-the-scalingo-for-opensearch-dashboard
 [db-backup-policies]: {% post_url databases/about/2000-01-01-backup-policies %}
-[accessing-one-off]: {% post_url databases/opensearch/getting-started/2000-01-01-accessing %}#using-a-one-off
-[accessing-db-tunnel]: {% post_url databases/opensearch/getting-started/2000-01-01-accessing %}#using-our-command-line-tool
-[connecting-understand-uri]: {% post_url databases/opensearch/getting-started/2000-01-01-connecting %}#understanding-the-connection-uri
+[accessing-one-off]: {% post_url databases/opensearch/shared-resources/getting-started/2000-01-01-accessing %}#using-a-one-off
+[accessing-db-tunnel]: {% post_url databases/opensearch/shared-resources/getting-started/2000-01-01-accessing %}#using-our-command-line-tool
+[connecting-understand-uri]: {% post_url databases/opensearch/shared-resources/getting-started/2000-01-01-connecting %}#understanding-the-connection-uri

@@ -1,7 +1,7 @@
 ---
 title: OpenSearch® Dashboards
 nav: OpenSearch® Dashboards
-modified_at: 2026-03-24 12:00:00
+modified_at: 2026-12-07 00:00:00
 tags: opensearch logs dashboards
 index: 40
 ---
@@ -22,6 +22,10 @@ role is to give an efficient access to the data stored in the database indexes.
 
 
 ## Deploying
+
+Get the connection URI from the guide for your database: [Shared
+Resources][sr-connecting] or [Dedicated Resources][dr-connecting]. The
+OpenSearch® Dashboards application must be able to reach the database.
 
 ### Using the Command Line
 
@@ -161,6 +165,8 @@ deployment:
   version][opensearch-dashboards-default-version] set in the buildpack.
 
 
+[sr-connecting]: {% post_url databases/opensearch/shared-resources/getting-started/2000-01-01-connecting %}
+[dr-connecting]: {% post_url databases/opensearch/dedicated-resources/getting-started/2000-01-01-connecting %}
 [dashboard]: https://dashboard.scalingo.com/apps/
 [opensearch-dashboards-buildpack]: https://github.com/Scalingo/opensearch-dashboards-buildpack
 [opensearch-dashboards-scalingo]: https://github.com/Scalingo/opensearch-dashboards-scalingo

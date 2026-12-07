@@ -1,10 +1,16 @@
 ---
 title: Restoring Your Scalingo for OpenSearch® Addon
 nav: Restoring
-modified_at: 2026-10-14 00:00:00
+modified_at: 2026-12-07 00:00:00
 tags: databases opensearch addon
 index: 6
 ---
+
+
+Scalingo for OpenSearch® Shared Resources databases are automatically
+backed up. You can restore indexes from a managed
+[snapshot](#restoring-a-scheduled-backup) or from a
+[customer-provided dump](#restoring-a-dump).
 
 
 {% note %}
@@ -143,8 +149,8 @@ Restoring a dump can only be done from your workstation.
 [opensearch-api-snapshot]: https://docs.opensearch.org/docs/2.19/api-reference/snapshots/index/
 [elasticsearch-dump]: https://github.com/elasticsearch-dump/elasticsearch-dump
 
-[db-dashboard]: {% post_url databases/opensearch/getting-started/2000-01-01-provisioning %}#accessing-the-scalingo-for-opensearch-dashboard
+[db-dashboard]: {% post_url databases/opensearch/shared-resources/getting-started/2000-01-01-provisioning %}#accessing-the-scalingo-for-opensearch-dashboard
 [opensearch-limitations-backup]: {% post_url databases/opensearch/about/2000-01-01-limitations %}#affecting-backups-and-restorations
-[accessing-db-tunnel]: {% post_url databases/opensearch/getting-started/2000-01-01-accessing %}#using-our-command-line-tool
-[connecting-understand-uri]: {% post_url databases/opensearch/getting-started/2000-01-01-connecting %}#understanding-the-connection-uri
-[backup-dump]: {% post_url databases/opensearch/guides/2000-01-01-backing-up %}#dumping-indexes
+[accessing-db-tunnel]: {% post_url databases/opensearch/shared-resources/getting-started/2000-01-01-accessing %}#using-our-command-line-tool
+[connecting-understand-uri]: {% post_url databases/opensearch/shared-resources/getting-started/2000-01-01-connecting %}#understanding-the-connection-uri
+[backup-dump]: {% post_url databases/opensearch/shared-resources/guides/2000-01-01-backing-up %}#dumping-indexes

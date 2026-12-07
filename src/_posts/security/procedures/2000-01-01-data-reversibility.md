@@ -1,6 +1,6 @@
 ---
 title: Data Reversibility
-modified_at: 2026-12-01 00:00:00
+modified_at: 2026-12-07 00:00:00
 ---
 
 {% comment %}
@@ -68,7 +68,7 @@ linked guide for the specific addon.
 | Redis® OSS (Scalingo for Caching) | Download a managed backup or export with [`redis-cli --rdb`][redis-dump]. | Managed backup archive or an RDB snapshot. | Remote access requires a tunnel or configured network access. With Force TLS enabled, the documented `redis-cli` export method does not work. |
 | Valkey® | Export with [`valkey-cli --rdb`][valkey-cli]. | RDB snapshot. | The command requires access to replication commands. Managed backups are described in the [backup policy][backup-policies], but a customer download procedure is not documented; confirm backup retrieval with Support. |
 | InfluxDB® | Download a backup from the database dashboard; see the [dump and restore guide][influxdb-dump]. | `.tar.gz` archive containing a native InfluxDB dump. | The documented backup download is for paying plans. A remote workstation dump is not available; restoring on Scalingo requires Support. Follow the guide for engine-version-specific restore steps. |
-| OpenSearch® | Export indexes with [`elasticdump` or `multielasticdump`][opensearch-dump] from a workstation connected to the database. | Separate JSON exports for index data, mappings and analyzers (and other types supported by the tool). | Managed backups cannot be downloaded and the OpenSearch Snapshot APIs are unavailable. Workstation storage and network access are required. |
+| OpenSearch® | Export indexes with `elasticdump` or `multielasticdump` ([Shared Resources][opensearch-sr-dump], [Dedicated Resources][opensearch-dr-dump]) from a workstation connected to the database. | Separate JSON exports for index data, mappings and analyzers (and other types supported by the tool). | Managed backups cannot be downloaded and the OpenSearch Snapshot APIs are unavailable. Workstation storage and network access are required. |
 | Elasticsearch® | No customer export procedure is documented. Contact Support to confirm an extraction path before relying on this service. | Not documented. | Managed backups cannot be downloaded. Elasticsearch® is deprecated in favor of OpenSearch®. |
 
 The [backup policy][backup-policies] summarizes managed backup mechanisms by
@@ -138,7 +138,8 @@ require technical confirmation before a switching plan relies on them.
 [redis-dump]: {% post_url databases/redis/2000-01-01-dump-restore %}
 [valkey-cli]: https://valkey.io/topics/cli/#remote-backups-of-rdb-files
 [influxdb-dump]: {% post_url databases/influxdb/2000-01-01-dump-restore %}
-[opensearch-dump]: {% post_url databases/opensearch/guides/2000-01-01-backing-up %}
+[opensearch-sr-dump]: {% post_url databases/opensearch/shared-resources/guides/2000-01-01-backing-up %}#dumping-indexes
+[opensearch-dr-dump]: {% post_url databases/opensearch/dedicated-resources/guides/2000-01-01-backing-up %}#dumping-indexes
 
 ## 🇫🇷 Version française {#version-francaise}
 
@@ -203,7 +204,7 @@ selon le plan et l'architecture; consultez le guide de l'addon concerné.
 | Redis® OSS (Scalingo for Caching) | Téléchargez une sauvegarde gérée ou exportez avec [`redis-cli --rdb`][redis-dump]. | Archive de sauvegarde gérée ou snapshot RDB. | L'accès distant nécessite un tunnel ou un accès réseau configuré. Lorsque Force TLS est activé, la méthode d'export documentée avec `redis-cli` ne fonctionne pas. |
 | Valkey® | Exportez avec [`valkey-cli --rdb`][valkey-cli]. | Snapshot RDB. | La commande nécessite l'accès aux commandes de réplication. Les sauvegardes gérées sont décrites dans la [politique de sauvegarde][backup-policies], mais aucune procédure de téléchargement client n'est documentée; confirmez leur récupération auprès du support. |
 | InfluxDB® | Téléchargez une sauvegarde depuis le dashboard de la base; consultez le [guide de dump et restauration][influxdb-dump]. | Archive `.tar.gz` contenant un dump natif InfluxDB. | Le téléchargement de sauvegarde documenté concerne les plans payants. Le dump distant depuis un poste de travail n'est pas disponible; une restauration sur Scalingo nécessite le support. Suivez le guide pour les étapes de restauration propres à chaque version du moteur. |
-| OpenSearch® | Exportez les index avec [`elasticdump` ou `multielasticdump`][opensearch-dump] depuis un poste de travail connecté à la base. | Exports JSON séparés pour les données d'index, les mappings et les analyzers (ainsi que les autres types pris en charge par l'outil). | Les sauvegardes gérées ne peuvent pas être téléchargées et les Snapshot APIs d'OpenSearch ne sont pas disponibles. Un espace de stockage suffisant sur le poste de travail et un accès réseau sont nécessaires. |
+| OpenSearch® | Exportez les index avec `elasticdump` ou `multielasticdump` ([Shared Resources][opensearch-sr-dump], [Dedicated Resources][opensearch-dr-dump]) depuis un poste de travail connecté à la base. | Exports JSON séparés pour les données d'index, les mappings et les analyzers (ainsi que les autres types pris en charge par l'outil). | Les sauvegardes gérées ne peuvent pas être téléchargées et les Snapshot APIs d'OpenSearch ne sont pas disponibles. Un espace de stockage suffisant sur le poste de travail et un accès réseau sont nécessaires. |
 | Elasticsearch® | Aucune procédure d'export client n'est documentée. Contactez le support pour confirmer une méthode d'extraction avant de vous appuyer sur ce service. | Non documenté. | Les sauvegardes gérées ne peuvent pas être téléchargées. Elasticsearch® est déprécié au profit d'OpenSearch®. |
 
 La [politique de sauvegarde][backup-policies] récapitule les mécanismes de
