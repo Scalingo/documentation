@@ -26,16 +26,12 @@ backups and restorations.
 Scalingo uses the OpenSearch® [Snapshot APIs][opensearch-api-snapshot] to
 create and restore managed backups. These APIs are unavailable to users.
 
-Here are a few facts that might be worth having in mind when restoring a
-Scheduled or a Manual backup:
-- OpenSearch® recreates the indexes as they existed at the time of the backup,
-  which means restored indexes overwrite their current state (content,
-  mappings) with the state recorded in the backup.
-- Indexes created after the backup are kept untouched by the restore process.
-- If an index already exists and is open, and if its internal UUID does not
-  match the backup's index UUID, the restore process fails with an error.
-- In the specific case where the existing index matches the backup (same UUID),
-  the data and mappings are replaced without errors.
+When restoring a scheduled or manual backup:
+
+- If an index in the database has the **same name** as one in the backup,
+  their primary shard counts must match. The restore replaces the index's
+  data and mappings with those from the backup.
+- **Indexes absent from the backup** keep their data and mappings.
 
 Pause writes before restoring. Wait for the restore to finish and verify the
 restored indexes before resuming writes.
