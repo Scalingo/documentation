@@ -64,5 +64,5 @@ timeouts, which also apply when your application reuses a connection.
 | Maximum allowed time to wait for a complete HTTP request | 5 seconds |
 
 
-[opensearch-api-security]: https://docs.opensearch.org/docs/2.19/api-reference/security-apis/
-[opensearch-api-snapshot]: https://docs.opensearch.org/docs/2.19/api-reference/snapshots/index/
+[opensearch-api-security]: https://docs.opensearch.org/2.19/api-reference/security-apis/
+[opensearch-api-snapshot]: https://docs.opensearch.org/2.19/api-reference/snapshots/index/
