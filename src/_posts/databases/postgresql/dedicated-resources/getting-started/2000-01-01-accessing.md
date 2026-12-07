@@ -1,7 +1,7 @@
 ---
 title: Accessing Your Scalingo for PostgreSQL® Dedicated Resources Database
 nav: Accessing
-modified_at: 2026-11-03 00:00:00
+modified_at: 2026-12-07 00:00:00
 tags: databases postgresql dedicated
 index: 3
 ---
@@ -113,35 +113,29 @@ Using Net Peering does not remove the need for firewall rules. You must allow
 the private IP ranges from your own networks.
 {% endnote %}
 
-This feature is currently available from the Scalingo CLI only and requires
-preview features to be enabled.
+Use the Scalingo CLI to create an Outscale Net Peering for your database.
 
+{% include dedicated_resources_cli_preview.md %}
 
-1. Enable preview features in your shell:
-
-   ```bash
-   export SCALINGO_PREVIEW_FEATURES=true
-   ```
-
-2. Fetch the database network configuration:
+1. Fetch the database network configuration:
 
    ```bash
    scalingo --database <db-id> database-network-configuration
    ```
 
-3. From the fetched information, create the Outscale Net Peering from your
+2. From the fetched information, create the Outscale Net Peering from your
    Outscale account and copy the generated ID, for example `pcx-123456789`.
 
-4. Register the Outscale Net Peering on the database:
+3. Register the Outscale Net Peering on the database:
 
    ```bash
    scalingo --database <db-id> database-net-peerings-add --outscale-net-peering-id pcx-123456789
    ```
 
-5. Configure your Outscale VPC to route traffic to the database IP range. Update
+4. Configure your Outscale VPC to route traffic to the database IP range. Update
    both the Security Group and the Route Table rules.
 
-6. Get your [private peering endpoint][database-endpoints] address to build your connection chain through the Net Peering.
+5. Get your [private peering endpoint][database-endpoints] address to build your connection chain through the Net Peering.
 
 
 ## Using Third Party Tools
