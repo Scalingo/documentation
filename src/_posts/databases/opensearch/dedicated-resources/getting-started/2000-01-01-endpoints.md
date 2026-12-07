@@ -61,7 +61,4 @@ When configuring an application, choose the endpoint matching the network path
 you want to use to reach your database.
 
 For example, use the public endpoint to connect through the public Internet, or
-the Private Peering endpoint to connect through Net Peering. See
-[Building the Connection URI from a Specific Endpoint][connection-uri].
-
-[connection-uri]: {% post_url databases/opensearch/dedicated-resources/getting-started/2000-01-01-connecting %}#building-the-connection-uri-from-a-specific-endpoint
+the Private Peering endpoint to connect through Net Peering.
