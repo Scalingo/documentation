@@ -37,7 +37,7 @@ Pause writes before restoring. Wait for the restore to finish and verify the
 restored indexes before resuming writes.
 
 
-<a id="restoring-from-a-snapshot"></a>
+<span id="restoring-from-a-snapshot"></span>
 
 ## Restoring a Scheduled Backup
 
