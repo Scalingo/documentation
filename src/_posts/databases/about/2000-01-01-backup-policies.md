@@ -135,6 +135,10 @@ Manual backups are kept for an unlimited amount of time, as long as the number
 of backups doesn't exceed the plan's limit. If creating a new backup exceeds
 this limit, the oldest backup is automatically deleted.
 
+Manual backups are kept for an unlimited amount of time, as long as the number
+of backups doesn't exceed the plan's limit. If creating a new backup exceeds
+this limit, the oldest backup is automatically deleted.
+
 When a database is deleted, a retention policy is retroactively applied to
 all existing manual logical backups, based on their creation date. The retention
 duration depends on the plan:

@@ -1,6 +1,6 @@
 ---
 title: Recovery Management
-modified_at: 2026-11-27 00:00:00
+modified_at: 2026-12-04 00:00:00
 tags: internals faq crash recovery
 index: 5
 ---
