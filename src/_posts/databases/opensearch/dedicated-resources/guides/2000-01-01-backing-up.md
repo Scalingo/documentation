@@ -209,5 +209,5 @@ firewall][accessing] before starting the dump.
 [accessing]: {% post_url databases/opensearch/dedicated-resources/getting-started/2000-01-01-accessing %}
 [connection-uri]: {% post_url databases/opensearch/dedicated-resources/getting-started/2000-01-01-connecting %}#getting-the-connection-uri
 [elasticsearch-dump]: https://github.com/elasticsearch-dump/elasticsearch-dump
-[restoring]: {% post_url databases/opensearch/dedicated-resources/guides/2000-01-01-restoring %}#restoring-from-a-snapshot
+[restoring]: {% post_url databases/opensearch/dedicated-resources/guides/2000-01-01-restoring %}#restoring-a-scheduled-backup
 [opensearch-api-snapshot]: https://docs.opensearch.org/docs/2.19/api-reference/snapshots/index/

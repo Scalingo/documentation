@@ -6,38 +6,76 @@ tags: databases opensearch dedicated backups
 index: 6
 ---
 
+
 Scalingo for OpenSearch® Dedicated Resources databases are automatically
-backed up. You can restore indexes from a managed
-[snapshot](#restoring-from-a-snapshot) or from a
+backed up. You can restore indexes from a
+[scheduled backup](#restoring-a-scheduled-backup), a
+[manual backup](#restoring-a-manual-backup) or a
 [customer-provided dump](#restoring-a-dump).
 
 
-## Restoring from a snapshot
+{% note %}
+Please carefully read our [backup policies]({% post_url databases/about/2000-01-01-backup-policies %})
+for details about backups retention and important considerations regarding
+backups and restorations.
+{% endnote %}
 
-A managed snapshot restores indexes to the state captured by that snapshot.
 
-{% warning %}
-Pause writes before restoring. A restore can replace changes made since the
-snapshot and interrupt access to the indexes being restored.
-{% endwarning %}
+## Understanding the Restoration Process
 
-### Using the Database Dashboard
+Scalingo uses the OpenSearch® [Snapshot APIs][opensearch-api-snapshot] to
+create and restore managed backups. These APIs are unavailable to users.
 
-1. Open your [database dashboard][dashboard] and select **Backups**.
-2. Select the snapshot you want to restore and click **Restore**, if
-   available.
-3. Review the confirmation before starting the restore.
+Here are a few facts that might be worth having in mind when restoring a
+Scheduled or a Manual backup:
+- OpenSearch® recreates the indexes as they existed at the time of the backup,
+  which means restored indexes overwrite their current state (content,
+  mappings) with the state recorded in the backup.
+- Indexes created after the backup are kept untouched by the restore process.
+- If an index already exists and is open, and if its internal UUID does not
+  match the backup's index UUID, the restore process fails with an error.
+- In the specific case where the existing index matches the backup (same UUID),
+  the data and mappings are replaced without errors.
 
-If the dashboard does not offer a restore action, [contact Scalingo
-Support][support] with the database name and the recovery point you need.
+Pause writes before restoring. Wait for the restore to finish and verify the
+restored indexes before resuming writes.
 
-After restoration, check the cluster health and verify the restored indexes
-before resuming writes.
+
+<a id="restoring-from-a-snapshot"></a>
+
+## Restoring a Scheduled Backup
+
+{% note %}
+Restoring a scheduled backup is only available from the database dashboard.
+{% endnote %}
+
+1. From your web browser, open your [database dashboard][db-dashboard]
+2. Click the **Backups** tab
+3. Locate the **Backups** block
+4. In the list of available backups, locate the one you want to restore
+5. Click the corresponding **Restore** button
+6. Please carefully read the warnings in the popup window
+7. Make sure to check the **I understand that this action will permanently
+   delete existing data and cannot be cancelled or undone once started.**
+   checkbox
+8. Validate by clicking the **Confirm** button
+
+
+## Restoring a Manual Backup
+
+{% note %}
+Restoring a manual backup is only available from the database dashboard.
+{% endnote %}
+
+To restore a manual backup, follow the [scheduled backup procedure](#restoring-a-scheduled-backup)
+and select the manual backup from the list.
+
 
 ## Restoring a Dump
 
-Use this procedure from your workstation to import an index dump from OpenSearch®
-or a compatible Elasticsearch® database.
+{% note %}
+Restoring a dump can only be done from your workstation.
+{% endnote %}
 
 ### Configuring the Firewall
 
@@ -49,7 +87,7 @@ database firewall][accessing] before starting the restore.
 1. Make sure you have successfully installed
    [elasticsearch-dump][elasticsearch-dump] on your workstation
 
-2. [Create a dump][backing-up-dumping] or make sure you have one at your disposal
+2. [Create a dump][backup-dump] or make sure you have one at your disposal
 
 3. Get the destination database's [HTTPS connection URI][connection-uri].
 
@@ -63,19 +101,19 @@ database firewall][accessing] before starting the restore.
    ```bash
    # Restoring analyzers:
    elasticdump \
-       --input=<index>-analyzers.json \
+       --input="<index>-analyzers.json" \
        --output="${SCALINGO_DB_URL}/<index>" \
        --type=analyzer
 
    # Restoring mappings:
    elasticdump \
-       --input=<index>-mappings.json \
+       --input="<index>-mappings.json" \
        --output="${SCALINGO_DB_URL}/<index>" \
        --type=mapping
 
    # Restoring data:
    elasticdump \
-       --input=<index>-data.json \
+       --input="<index>-data.json" \
        --output="${SCALINGO_DB_URL}/<index>" \
        --type=data
    ```
@@ -104,22 +142,23 @@ database firewall][accessing] before starting the restore.
    ```bash
    multielasticdump \
        --direction=load \
-       --input=<dump_dir> \
+       --input="<dump_dir>" \
        --output="${SCALINGO_DB_URL}" \
-       --match=<index_regexp> \
-       --includeType=<types>
+       --match="<index_regexp>" \
+       --includeType="<types>"
    ```
    With `dump_dir` being the source directory, where all dump files are stored,
    `index_regexp` being a regular expression to filter which indexes should be
    restored and `types` being a comma-separated list of types to restore.
 
 After the restore, verify the destination index mappings and document count
-before sending application traffic to the new database.
+before sending application traffic to the destination database.
 
 
-[dashboard]: {% post_url databases/opensearch/dedicated-resources/getting-started/2000-01-01-provisioning %}#accessing-the-scalingo-for-opensearch-dashboard
-[accessing]: {% post_url databases/opensearch/dedicated-resources/getting-started/2000-01-01-accessing %}
+[opensearch-api-snapshot]: https://docs.opensearch.org/2.19/api-reference/snapshots/index/
+[elasticsearch-dump]: https://github.com/elasticsearch-dump/elasticsearch-dump
+
+[db-dashboard]: {% post_url databases/opensearch/dedicated-resources/getting-started/2000-01-01-provisioning %}#accessing-the-scalingo-for-opensearch-dashboard
+[backup-dump]: {% post_url databases/opensearch/dedicated-resources/guides/2000-01-01-backing-up %}#dumping-indexes
+[accessing]: {% post_url databases/opensearch/dedicated-resources/getting-started/2000-01-01-accessing %}#allowing-access-with-firewall-rules
 [connection-uri]: {% post_url databases/opensearch/dedicated-resources/getting-started/2000-01-01-connecting %}#getting-the-connection-uri
-[backing-up-dumping]: {% post_url databases/opensearch/dedicated-resources/guides/2000-01-01-backing-up %}#dumping-indexes
-[elasticdump]: https://github.com/elasticsearch-dump/elasticsearch-dump
-[support]: mailto:support@scalingo.com
