@@ -108,7 +108,7 @@ Within each project, you only see resources you can access.
 
 The CLI lists the projects you can access in your personal account and in
 organizations you are a member of. The **ORGANIZATION** column identifies each
-project's organization and is empty for projects in your personal account.
+project's organization slug and is empty for projects in your personal account.
 
 1. Make sure you have correctly [setup the Scalingo command line tool][cli]
 2. From the command line, list the projects:
