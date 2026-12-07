@@ -6,14 +6,13 @@ tags: databases opensearch addon
 index: 5
 ---
 
-
 Scalingo for OpenSearch® Shared Resources databases include automated and
 managed backups. Scalingo takes scheduled snapshots and keeps them according
 to your database's [service class][scheduled-backups].
 
 {% note %}
-See our [backup policies][backup-policies] for backup retention and
-considerations when backing up and restoring a database.
+**Please carefully read our [backup policies][backup-policies] for details
+about backups retention and important considerations regarding backups.**
 {% endnote %}
 
 
@@ -30,8 +29,7 @@ The OpenSearch® [Snapshot APIs][opensearch-api-snapshot] are unavailable.
 
 ### Creating a Scheduled Backup
 
-Scheduled backups are automatically enabled and created by the platform when
-using a Starter or a Business plan.
+Scalingo creates scheduled backups automatically.
 
 ### Configuring Scheduled Backups
 

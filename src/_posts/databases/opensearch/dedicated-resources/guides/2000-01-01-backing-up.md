@@ -11,8 +11,8 @@ managed backups. Scalingo takes scheduled snapshots and keeps them according
 to your database's [service class][scheduled-backups].
 
 {% note %}
-See our [backup policies][backup-policies] for backup retention and
-considerations when backing up and restoring a database.
+**Please carefully read our [backup policies][backup-policies] for details
+about backups retention and important considerations regarding backups.**
 {% endnote %}
 
 
@@ -31,6 +31,47 @@ The OpenSearch® [Snapshot APIs][opensearch-api-snapshot] are unavailable.
 
 Scalingo creates scheduled backups automatically.
 
+### Configuring Scheduled Backups
+
+By default, Scheduled backups are done around 1:00 AM Central European Time
+(CET or UTC+0100). This time can be modified.
+
+{% note %}
+The scheduled time is not strongly enforced: it might get delayed depending on
+the workload on our infrastructure.
+{% endnote %}
+
+#### Using the Database Dashboard
+
+1. From your web browser, open your [database dashboard][db-dashboard]
+2. Click the **Backups** tab
+3. Locate the **Backup schedule** block
+4. Click the **Schedule** button
+5. Make sure to check the **I want to enable scheduled backups** checkbox
+6. Pick an hour (**timezone is UTC**)
+7. Validate by clicking the **Update** button
+
+### Using the Command Line (Preview) {#using-the-command-line}
+
+{% include dedicated_resources_cli_preview.md %}
+
+1. Make sure you have correctly [setup the Scalingo command line tool][cli]
+2. From the command line, configure the time of backup:
+   ```bash
+   scalingo --database my-dedicated-db backups-config --schedule-at "<hour> <timezone>"
+   ```
+   With `hour` being an integer between 0-23 (specifying minutes is currently
+   not supported) and `timezone` being optional (default is `UTC`).\
+   In this example, we ask the platform to create the backup at ~06:00
+   Europe/Paris:
+   ```bash
+   scalingo --database my-dedicated-db backups-config --schedule-at "6 Europe/Paris"
+   ```
+   The output should look like this:
+   ```text
+   -----> Periodic backups will be done daily at 6:00 CEST
+   ```
+
 ### Downloading a Scheduled Backup
 
 {% note %}
@@ -45,11 +86,24 @@ indexes, see [Dumping Indexes](#dumping-indexes).
 
 #### Using the Database Dashboard
 
-1. Open your [database dashboard][dashboard] and select **Backups**.
-2. If **Create a backup** is available, click it to request a snapshot.
-3. Wait for the snapshot to complete before changing your data.
+1. From your web browser, open your [database dashboard][db-dashboard]
+2. Click the **Backups** tab
+3. Locate the **Backups** block
+4. Click the **Trigger manual backup** button
 
-See [Restoring from a snapshot][restoring] to recover to a retained snapshot.
+### Using the Command Line (Preview)
+
+1. Make sure you have correctly [setup the Scalingo command line tool][cli]
+2. Ask the platform to backup the database:
+   ```bash
+   scalingo --database my-dedicated-db backups-create
+   ```
+   After a while, the output should look like this:
+   ```text
+   -----> Backup successfully finished
+   ```
+
+See [Restoring a Scheduled Backup][restoring] to recover to a retained snapshot.
 
 ### Downloading a Manual Backup
 
@@ -148,11 +202,12 @@ firewall][accessing] before starting the dump.
    dump.
 
 
+[cli]: {% post_url tools/cli/2000-01-01-start %}
 [backup-policies]: {% post_url databases/about/2000-01-01-backup-policies %}
 [scheduled-backups]: {% post_url databases/about/2000-01-01-backup-policies %}#retention-policy-for-scheduled-backups
-[dashboard]: {% post_url databases/opensearch/dedicated-resources/getting-started/2000-01-01-provisioning %}#accessing-the-scalingo-for-opensearch-dashboard
+[db-dashboard]: {% post_url databases/opensearch/dedicated-resources/getting-started/2000-01-01-provisioning %}#accessing-the-scalingo-for-opensearch-dashboard
 [accessing]: {% post_url databases/opensearch/dedicated-resources/getting-started/2000-01-01-accessing %}
 [connection-uri]: {% post_url databases/opensearch/dedicated-resources/getting-started/2000-01-01-connecting %}#getting-the-connection-uri
-[elasticdump]: https://github.com/elasticsearch-dump/elasticsearch-dump
+[elasticsearch-dump]: https://github.com/elasticsearch-dump/elasticsearch-dump
 [restoring]: {% post_url databases/opensearch/dedicated-resources/guides/2000-01-01-restoring %}#restoring-from-a-snapshot
 [opensearch-api-snapshot]: https://docs.opensearch.org/docs/2.19/api-reference/snapshots/index/
