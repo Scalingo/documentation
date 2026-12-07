@@ -22,7 +22,7 @@ the same or a larger size. The plan size cannot decrease.
 A plan change can affect the RAM per node, the number of nodes, or both. Check
 the target plan's [topology][high-availability] before changing service class.
 
-Allow about 15 minutes for a plan change.
+Allow about 30 minutes for a plan change.
 
 ### Single-node to Single-node (Scale-up)
 
@@ -30,7 +30,7 @@ Choose a larger Starter plan to increase RAM while keeping a single node.
 
 | From topology         | To topology           | To size     | Downtime | Typical duration |
 |-----------------------|-----------------------|-------------|----------|------------------|
-| Single-node (Starter) | Single-node (Starter) | Larger only | **Yes**  | ~15 minutes      |
+| Single-node (Starter) | Single-node (Starter) | Larger only | **Yes**  | ~30 minutes      |
 
 ### Single-node to Multi-node Cluster (Scale-out)
 
@@ -39,7 +39,7 @@ Moving from Starter to a Business or Enterprise plan adds nodes. Review the
 
 | From topology         | To topology                                 | To size        | Downtime | Typical duration |
 |-----------------------|---------------------------------------------|----------------|----------|------------------|
-| Single-node (Starter) | Multi-node cluster (Business or Enterprise) | Same or larger | **No**   | ~15 minutes      |
+| Single-node (Starter) | Multi-node cluster (Business or Enterprise) | Same or larger | **No**   | ~30 minutes      |
 
 ### Multi-node Cluster to Multi-node Cluster
 
@@ -48,10 +48,10 @@ check that the new cluster can allocate the replicas defined for your indexes.
 
 | From topology | To topology | To size        | Downtime | Typical duration |
 |---------------|-------------|----------------|----------|------------------|
-| Business      | Business    | Larger only    | **No**   | ~15 minutes      |
-| Enterprise    | Enterprise  | Larger only    | **No**   | ~15 minutes      |
-| Business      | Enterprise  | Same or larger | **No**   | ~15 minutes      |
-| Enterprise    | Business    | Same or larger | **No**   | ~15 minutes      |
+| Business      | Business    | Larger only    | **No**   | ~30 minutes      |
+| Enterprise    | Enterprise  | Larger only    | **No**   | ~30 minutes      |
+| Business      | Enterprise  | Same or larger | **No**   | ~30 minutes      |
+| Enterprise    | Business    | Same or larger | **No**   | ~30 minutes      |
 
 ### Multi-node Cluster to Single-node (Scale-in)
 
@@ -60,8 +60,8 @@ same node as its primary, so review your replica settings before switching.
 
 | From topology                               | To topology           | To size | Downtime      | Typical duration |
 |---------------------------------------------|-----------------------|---------|---------------|------------------|
-| Multi-node cluster (Business or Enterprise) | Single-node (Starter) | Same    | **No**        | ~15 minutes      |
-| Multi-node cluster (Business or Enterprise) | Single-node (Starter) | Larger  | **Yes**       | ~15 minutes      |
+| Multi-node cluster (Business or Enterprise) | Single-node (Starter) | Same    | **No**        | ~30 minutes      |
+| Multi-node cluster (Business or Enterprise) | Single-node (Starter) | Larger  | **Yes**       | ~30 minutes      |
 | Multi-node cluster (Business or Enterprise) | Single-node (Starter) | Smaller | Not supported | N/A              |
 
 
