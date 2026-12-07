@@ -1,14 +1,15 @@
 ---
-title: Monitoring Your Scalingo for OpenSearch® Dedicated Resources Database
-nav: Monitoring
+title: Monitoring and Auditing Your Scalingo for OpenSearch® Dedicated Resources Database
+nav: Monitoring and Auditing
 modified_at: 2026-12-07 00:00:00
 tags: databases opensearch dedicated
 index: 3
 ---
 
 
-You can monitor your Scalingo for OpenSearch® Dedicated Resources database
-through its [logs](#inspecting-database-logs) and
+Each Scalingo for OpenSearch® Dedicated Resources database comes with several
+tools allowing for monitoring and auditing of your database. These tools give
+access to the [database logs](#inspecting-database-logs) and to some
 [metrics](#analyzing-database-metrics).
 
 All these tools are available from the [database
@@ -37,7 +38,7 @@ The default view allows to consult the latest hot logs in real-time. The
 **Archives** link at the upper-right corner of the page allows to download the
 cold logs. These have to be manually unarchived to be processed.
 
-### Using the Command Line
+### Using the Command Line (Preview) {#using-the-command-line}
 
 {% include dedicated_resources_cli_preview.md %}
 

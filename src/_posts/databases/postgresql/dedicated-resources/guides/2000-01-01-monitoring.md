@@ -1,7 +1,7 @@
 ---
 title: Monitoring and Auditing Your Scalingo for PostgreSQL® Dedicated Resources Database
 nav: Monitoring and Auditing
-modified_at: 2026-02-13 12:00:00
+modified_at: 2026-12-07 00:00:00
 tags: databases postgresql dedicated
 index: 2
 ---
@@ -38,22 +38,24 @@ The default view allows to consult the latest hot logs in real-time. The
 **View archives** link at the upper-right corner of the page allows to download 
 the cold logs. These have to be manually unarchived to be processed.
 
-### Using the Command Line
+### Using the Command Line (Preview) {#using-the-command-line}
+
+{% include dedicated_resources_cli_preview.md %}
 
 1. Make sure you have correctly [setup the Scalingo command line tool][cli]
-1. From the command line, list your databases:
+2. From the command line, list your databases:
    ```bash
    scalingo databases
    ```
-2. Locate the `ID` of the database you want to monitor
-3. Run the following command:
+3. Locate the name of the database you want to monitor
+4. Run the following command:
    - To access the hot logs of this database:
    ```bash
-   scalingo --database <database_ID> logs --lines <number_of_lines>
+   scalingo --database <database_name> logs --lines <number_of_lines>
    ```
    - To access the cold logs of this database:
    ```bash
-   scalingo --database <database_ID> logs-archives
+   scalingo --database <database_name> logs-archives
    ```
 
 
@@ -90,7 +92,7 @@ stuck ones.
 1. From your web browser, open your [database dashboard][database-dashboard]
 2. Click the **Running Queries** tab
 
-### Using the Command Line
+### Using the Command Line {#using-the-command-line-1}
 
 Scalingo for PostgreSQL® gives direct access to PostgreSQL®'s [*cumulative
 statistics system*][pg-stats-monitoring],
@@ -137,7 +139,7 @@ to be activated manually.
 2. Click the **Query Statistics** tab
 3. Click the **Enable** button
 
-#### Using the Command Line
+#### Using the Command Line {#using-the-command-line-2}
 
 1. Access your database using the Interactive Remote Console
 2. From the PostgreSQL® console, run the following command:
@@ -159,7 +161,7 @@ to be activated manually.
 1. From your web browser, open your [database dashboard][database-dashboard]
 2. Click the **Query Statistics** tab
 
-#### Using the Command Line
+#### Using the Command Line {#using-the-command-line-3}
 
 1. Access your database using the Interactive Remote Console
 2. From the PostgreSQL® console, query the `pg_stat_statements` as you wish.\

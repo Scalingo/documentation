@@ -1,7 +1,7 @@
 ---
 title: Monitoring and Auditing Your Scalingo for MySQL® Dedicated Resources Database
 nav: Monitoring and Auditing
-modified_at: 2026-10-14 00:00:00
+modified_at: 2026-12-07 00:00:00
 tags: databases mysql dedicated
 index: 3
 ---
@@ -38,17 +38,19 @@ The default view allows to consult the latest hot logs in real-time. The
 **Archives** link at the upper-right corner of the page allows to download the
 cold logs. These have to be manually unarchived to be processed.
 
-### Using the Command Line
+### Using the Command Line (Preview) {#using-the-command-line}
+
+{% include dedicated_resources_cli_preview.md %}
 
 1. Make sure you have correctly [setup the Scalingo command line tool][cli]
 2. Run the following command:
    - To access the hot logs of this Dedicated Resources database:
    ```bash
-   scalingo --database <database_ID> logs --lines <number_of_lines>
+   scalingo --database <database_name> logs --lines <number_of_lines>
    ```
    - To access the cold logs of this Dedicated Resources database:
    ```bash
-   scalingo --database <database_ID> logs-archives
+   scalingo --database <database_name> logs-archives
    ```
 
 
