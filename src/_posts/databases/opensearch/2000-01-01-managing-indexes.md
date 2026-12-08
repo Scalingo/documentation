@@ -78,43 +78,36 @@ Make sure that the result doesn't create unnecessarily small shards. That would
 be counter-productive!
 
 {% note %}
-The default configuration deployed with each Scalingo for OpenSearch® addon
-asks the database to divide each index into three primary shards and to create
-one replica of each shards, resulting in a theoric total of six shards being
-used.
+Scalingo's default index template configures new indexes with three primary
+shards and one replica per primary shard. You can override these settings
+when creating an index.
 {% endnote %}
 
 ### Choosing the Number of Replicas
 
 #### With Starter Plans
 
-Since Starter plans only feature a single node, OpenSearch® is not able to
-fulfill the **default** replica configuration. This results in OpenSearch®
-returning a `yellow` health status for all user-created indexes: the data are
-stored in three shards instead of six.
+Starter plans run on one data node. When an index has one or more replicas
+configured, those replicas remain unassigned. If all primary shards are
+assigned, OpenSearch® reports the index health as `yellow`.
 
 We are keeping these defaults on purpose for two main reasons:
 - To emphasize the fact that your data are not replicated with Starter plans.
 - To make your indexes ready for a possible future plan upgrade (switching
   to a Business plan).
 
-If you don't plan on moving to a Business plan, or if you don't care about
-replication, there is no benefit in setting the number of replicas to a value
-above `0`.
+Set `number_of_replicas` to `0` for an index that will stay on a single node.
+You can keep a replica configured if you plan to switch to a multi-node plan.
 
-#### With Business Plans
+#### With Business and Enterprise Plans {#with-business-plans}
 
-Business plans, on the other hand, are indeed able to replicate the data over
-the cluster nodes. Therefore, user-created indexes should always all be
-`green`.
-
-Since OpenSearch® clusters provided by Scalingo feature three nodes, the number
-of replicas should most probably be set between `0` and `3`, depending on the
-replication level you want.
-
+OpenSearch® allocates each copy of a shard to a different data node. One
+node holds the primary, so Business plans with three data nodes can allocate
+up to two replicas per primary shard. Enterprise plans with five data nodes
+can allocate up to four.
 
 Here is an example request creating an index named `my-index` with two primary
-shards and three replicas:
+shards and two replicas per primary shard:
 
 ```json
 PUT my-index
@@ -122,7 +115,7 @@ PUT my-index
   "settings": {
     "index": {
       "number_of_shards": 2,
-      "number_of_replicas": 3
+      "number_of_replicas": 2
     }
   }
 }

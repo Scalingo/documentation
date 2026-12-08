@@ -39,7 +39,7 @@ box.
 | [`opensearch-flow-framework`][flow-framework]           | Aims at streamlining the OpenSearch app development experience through a drag-and-drop designer |
 | [`opensearch-geospatial`][geospatial]                   | Searches fields that contain points and shapes on a map or coordinate plane          |
 | [`opensearch-index-management`][index-management]       | Automates log index lifecycle operations                                             |
-| [`opensearch-job-scheduler`][job-scheduler]             | Builds schedules for common tasks performed on your addon                            |
+| [`opensearch-job-scheduler`][job-scheduler]             | Builds schedules for common tasks performed on your database                            |
 | [`opensearch-knn`][knn]                                 | Creates vector indexes                                                               |
 | [`opensearch-ltr`][ltr]                                 | Uses machine learning and behavioral data to fine-tune the relevance of documents    |
 | [`opensearch-ml`][ml]                                   | Support for machine learning                                                         |
