@@ -39,6 +39,10 @@ For the risk that access to or transfer of non-personal data held in the Union
 by public authorities could conflict with Union or national law, Scalingo's
 public documentation describes these general measures:
 
+- **Data residency**: Scalingo's publicly listed regions are in Paris, France,
+  within the European Union. Database backups are duplicated across the three
+  availability zones of the region hosting the database. See the
+  [Regions page][regions] and [Backup Policies][backup-policies].
 - **Technical**: data stored on the platform is encrypted at rest, applications
   are isolated, and network isolation and firewalls restrict access. See the
   [Data Protection][data-protection] and [Network Security][network-security]
@@ -54,6 +58,32 @@ public documentation describes these general measures:
   access to authorized Scalingo personnel and service providers as necessary
   for their duties and requires written confidentiality and security
   obligations.
+- **Requests from public authorities**: under Article 32(1) of the
+  [EU Data Act][data-act], Scalingo takes all adequate technical,
+  organizational and legal measures, including contracts, to prevent
+  international access by public authorities and access by third-country
+  public authorities to non-personal data held in the Union, and transfer of
+  those data, where access or transfer risks conflicting with Union or
+  relevant Member State law. Under Article 32(2), a decision or judgment of a
+  third-country court, or a decision of a third-country administrative
+  authority, requiring access to or transfer of such data is recognized or
+  enforceable only if based on an international agreement in force between
+  that country and the Union or a Member State.
+- **Access without an international agreement**: where no such agreement is
+  in force and compliance with a third-country decision risks conflict with
+  Union or relevant Member State law, access or transfer is permitted only if
+  the Article 32(3) conditions are met: the third-country system requires the
+  decision's reasons and proportionality to be set out and the decision to be
+  specific; the recipient's reasoned objection is reviewed by a competent
+  third-country court; and that court is empowered under that country's law to
+  take due account of the provider's relevant legal interests protected by
+  Union or Member State law.
+- **Minimum data and customer notification**: where the conditions in
+  Article 32(2) or (3) are met, only the minimum admissible amount of data is
+  provided. The customer is informed of a third-country authority's request
+  to access data concerning them before Scalingo complies, except where the
+  request serves law-enforcement purposes and for as long as necessary to
+  preserve the effectiveness of the law-enforcement activity.
 
 ### Managed Application Runtime
 
@@ -210,6 +240,11 @@ caractère non personnel détenues dans l'Union risque d'être en conflit avec
 le droit de l'Union ou le droit national, la documentation publique de
 Scalingo décrit les mesures générales suivantes :
 
+- **Localisation des données** : les régions publiques répertoriées par
+  Scalingo se trouvent à Paris, en France, dans l'Union européenne. Les
+  sauvegardes des bases de données sont dupliquées dans les trois zones de
+  disponibilité de la région qui héberge la base. Consultez les pages
+  [Régions][regions] et [Politiques de sauvegarde][backup-policies].
 - **Techniques** : les données stockées sur la plateforme sont chiffrées au
   repos, les applications sont isolées et l'isolation réseau ainsi que les
   pare-feu limitent les accès. Consultez les pages
@@ -227,6 +262,37 @@ Scalingo décrit les mesures générales suivantes :
   l'accès au personnel et aux prestataires de Scalingo autorisés, dans la
   mesure nécessaire à leurs fonctions, et exige des engagements écrits de
   confidentialité et de sécurité.
+- **Demandes des autorités publiques** : conformément à l'article 32,
+  paragraphe 1, du [Data Act][data-act], Scalingo prend toutes les mesures
+  techniques, organisationnelles et juridiques adéquates, y compris des
+  contrats, afin d'empêcher l'accès international des autorités publiques et
+  l'accès des autorités publiques de pays tiers aux données à caractère non
+  personnel détenues dans l'Union, ainsi que le transfert de ces données,
+  lorsque cet accès ou transfert risque d'être en conflit avec le droit de
+  l'Union ou le droit national de l'État membre concerné. En vertu du
+  paragraphe 2, une décision ou un jugement d'une juridiction d'un pays tiers,
+  ou une décision de son autorité administrative, exigeant l'accès à ces
+  données ou leur transfert, n'est reconnu ni rendu exécutoire que s'il est
+  fondé sur un accord international en vigueur entre ce pays tiers et l'Union
+  ou un État membre.
+- **Accès en l'absence d'un accord international** : lorsque le respect d'une
+  décision d'un pays tiers risquerait de mettre le destinataire en conflit avec
+  le droit de l'Union ou le droit national de l'État membre concerné, l'accès
+  ou le transfert n'est autorisé que si les conditions de l'article 32,
+  paragraphe 3, sont remplies : le système du pays tiers exige que les motifs
+  et la proportionnalité soient exposés et que la décision soit spécifique ;
+  l'objection motivée du destinataire est examinée par une juridiction
+  compétente du pays tiers ; et cette juridiction est habilitée, en vertu du
+  droit de ce pays, à prendre dûment en compte les intérêts juridiques
+  concernés du fournisseur protégés par le droit de l'Union ou le droit
+  national de l'État membre concerné.
+- **Volume minimal et information du client** : lorsque les conditions des
+  paragraphes 2 ou 3 de l'article 32 sont remplies, seul le volume minimal de
+  données admissible est fourni. Le Client est informé de l'existence d'une
+  demande d'accès à des données le concernant émanant d'une autorité d'un
+  pays tiers avant que Scalingo y donne suite, sauf si la demande sert des fins
+  répressives et aussi longtemps que cela est nécessaire pour préserver
+  l'efficacité de l'action répressive.
 
 ### Environnement d'exécution applicatif géré {#fr-managed-application-runtime}
 
