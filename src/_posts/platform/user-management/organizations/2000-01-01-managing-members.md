@@ -102,4 +102,4 @@ to other resources.
 [dashboard]: https://dashboard.scalingo.com/
 [collaborators]: {% post_url platform/user-management/collaborators/2000-01-01-overview %}
 [invitation]: #accepting-an-invitation
-[organization-context]: {% post_url platform/user-management/organizations/2000-01-01-overview %}#accessing-an-organization-in-the-dashboard
+[organization-context]: {% post_url platform/user-management/organizations/2000-01-01-overview %}#using-the-dashboard

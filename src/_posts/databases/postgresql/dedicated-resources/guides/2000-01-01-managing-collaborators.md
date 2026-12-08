@@ -1,7 +1,7 @@
 ---
 title: Managing Collaborators of Your Scalingo for PostgreSQL® Dedicated Resources Database
 nav: Managing Collaborators
-modified_at: 2026-12-07 00:00:00
+modified_at: 2026-12-08 00:00:00
 tags: databases postgresql dedicated collaborator
 index: 1
 ---
@@ -64,6 +64,8 @@ only for applications.
 
 ### Using the Command Line (Preview) {#using-the-command-line-1}
 
+{% include dedicated_resources_cli_preview.md %}
+
 1. Make sure you have correctly [setup the Scalingo command line tool][cli]
 2. From the command line, add a collaborator:
    ```shell
@@ -124,6 +126,8 @@ steps above and select your own account in the list.
 {% endnote %}
 
 ### Using the Command Line (Preview) {#using-the-command-line-2}
+
+{% include dedicated_resources_cli_preview.md %}
 
 1. Make sure you have correctly [setup the Scalingo command line tool][cli]
 2. From the command line, revoke the access:
