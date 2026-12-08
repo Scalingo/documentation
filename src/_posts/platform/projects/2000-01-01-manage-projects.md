@@ -126,6 +126,8 @@ project's organization slug and is empty for projects in your personal account.
    └──────────────┴──────────────┴─────────┴──────────────────────────────────────────┘
    ```
 
+Copy the project's ID from the **ID** column.
+
 
 Learn how to [choose an application's destination project][app-project].
 {: #setting-the-project-at-app-creation}
@@ -194,6 +196,19 @@ Use `scalingo projects-update --default` with the project's ID:
 ```shell
 scalingo projects-update --default prj-6731a609-02b6-4614-b28d-5abe43654333
 ```
+
+### Using the Terraform Provider
+
+Set `default` to `true` on the project:
+
+```tf
+resource "scalingo_project" "my_project" {
+  name    = "my-project"
+  default = true
+}
+```
+
+Run `terraform plan` to review the change, then `terraform apply`.
 
 
 ## Transferring Projects
