@@ -53,7 +53,7 @@ scalingo projects-add --org my-org my-project
 
 Without `--org`, you create the project in your personal account.
 
-To create a new default project in your personal account, add `--default`:
+Only projects in your personal account can be set as the default project. To create one, add `--default`:
 
 ```shell
 scalingo projects-add --default test-project
