@@ -173,7 +173,7 @@ update the project with the desired attributes. For example:
 ## Setting Your Default Project
 
 When you create a resource without specifying a project, Scalingo uses your
-default project. To change it, set another project as the default.
+default project. To change it, set another project in your personal account as the default.
 
 {% note %}
 This preference applies only to your user account. It does not change the
