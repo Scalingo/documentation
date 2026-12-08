@@ -1,6 +1,6 @@
 ---
 title: Data Reversibility
-modified_at: 2026-12-01 00:00:00
+modified_at: 2026-12-08 00:00:00
 ---
 
 {% comment %}
@@ -23,6 +23,67 @@ under Articles 26, 29 and 30 of the [EU Data Act][data-act].
 Scalingo does not charge a switching fee. This does not waive charges for
 plans, addons or other services. In particular, retrieving built application
 images requires the paid [Scalingo Docker Image addon][docker-image].
+
+### Data Act transparency (Article 28)
+
+#### Infrastructure jurisdictions (Article 28(1)(a))
+
+Scalingo's publicly documented regions are `osc-fr1` and `osc-secnum-fr1`,
+both located in Paris, France. For each service deployed in either region,
+the infrastructure used to process data is located in France and subject to
+French jurisdiction and applicable EU law. See the [Regions page][regions].
+
+#### General measures (Article 28(1)(b))
+
+For the risk that access to or transfer of non-personal data held in the Union
+by public authorities could conflict with Union or national law, Scalingo's
+public documentation describes these general measures:
+
+- **Data residency**: Scalingo's publicly listed regions are in Paris, France,
+  within the European Union. Database backups are duplicated across the three
+  availability zones of the region hosting the database. See the
+  [Regions page][regions] and [Backup Policies][backup-policies].
+- **Technical**: data stored on the platform is encrypted at rest, applications
+  are isolated, and network isolation and firewalls restrict access. See the
+  [Data Protection][data-protection] and [Network Security][network-security]
+  pages.
+- **Organizational**: access to platform administration is restricted to
+  authorized personnel, reviewed regularly and revoked when no longer needed.
+  Third-party access is restricted to authorized personnel, monitored and
+  logged, and limited to necessary permissions. See the
+  [Operational Security][operational-security] and
+  [Third-Party Security][third-party-security] pages.
+- **Contractual**: Article 13 of the [GTC][gtc] provides for the
+  confidentiality, integrity, availability and traceability of data. It limits
+  access to authorized Scalingo personnel and service providers as necessary
+  for their duties and requires written confidentiality and security
+  obligations.
+- **Requests from public authorities**: under Article 32(1) of the
+  [EU Data Act][data-act], Scalingo takes all adequate technical,
+  organizational and legal measures, including contracts, to prevent
+  international access by public authorities and access by third-country
+  public authorities to non-personal data held in the Union, and transfer of
+  those data, where access or transfer risks conflicting with Union or
+  relevant Member State law. Under Article 32(2), a decision or judgment of a
+  third-country court, or a decision of a third-country administrative
+  authority, requiring access to or transfer of such data is recognized or
+  enforceable only if based on an international agreement in force between
+  that country and the Union or a Member State.
+- **Access without an international agreement**: where no such agreement is
+  in force and compliance with a third-country decision risks conflict with
+  Union or relevant Member State law, access or transfer is permitted only if
+  the Article 32(3) conditions are met: the third-country system requires the
+  decision's reasons and proportionality to be set out and the decision to be
+  specific; the recipient's reasoned objection is reviewed by a competent
+  third-country court; and that court is empowered under that country's law to
+  take due account of the provider's relevant legal interests protected by
+  Union or Member State law.
+- **Minimum data and customer notification**: where the conditions in
+  Article 32(2) or (3) are met, only the minimum admissible amount of data is
+  provided. The customer is informed of a third-country authority's request
+  to access data concerning them before Scalingo complies, except where the
+  request serves law-enforcement purposes and for as long as necessary to
+  preserve the effectiveness of the law-enforcement activity.
 
 ### Managed Application Runtime
 
@@ -109,6 +170,11 @@ require technical confirmation before a switching plan relies on them.
 [support]: https://scalingo.com/fr/contact
 [data-act]: https://eur-lex.europa.eu/eli/reg/2023/2854/oj
 [json-standard]: https://www.rfc-editor.org/rfc/rfc8259
+[regions]: {% post_url platform/internals/2000-01-01-regions %}
+[data-protection]: {% post_url security/overview/2000-01-01-data-protection %}
+[operational-security]: {% post_url security/overview/2000-01-01-operational-security %}
+[third-party-security]: {% post_url security/overview/2000-01-01-third-parties %}
+[network-security]: {% post_url security/overview/2000-01-01-network-security %}
 [api]: https://developers.scalingo.com/
 [deployments]: https://developers.scalingo.com/deployments
 [deployment-logs]: https://developers.scalingo.com/deployments
@@ -156,6 +222,77 @@ Scalingo ne facture pas de frais de changement de fournisseur. Cela ne supprime
 pas les frais des plans, addons ou autres services. En particulier, le
 téléchargement des images d'applications construites nécessite l'addon payant
 [Scalingo Docker Image][docker-image].
+
+### Transparence au titre du Data Act (article 28) {#fr-data-act-transparency}
+
+#### Article 28(1)(a) : juridictions {#fr-article-28a-jurisdictions}
+
+Les régions publiquement documentées de Scalingo sont `osc-fr1` et
+`osc-secnum-fr1`, toutes deux situées à Paris, en France. Pour chaque service
+déployé dans l'une de ces régions, l'infrastructure pour le traitement des
+données est située en France et relève de la juridiction française ainsi que
+du droit de l'Union applicable. Consultez la page [Régions][regions].
+
+#### Article 28(1)(b) : mesures générales {#fr-article-28b-mesures-generales}
+
+Lorsque l'accès ou le transfert par des autorités publiques de données à
+caractère non personnel détenues dans l'Union risque d'être en conflit avec
+le droit de l'Union ou le droit national, la documentation publique de
+Scalingo décrit les mesures générales suivantes :
+
+- **Localisation des données** : les régions publiques répertoriées par
+  Scalingo se trouvent à Paris, en France, dans l'Union européenne. Les
+  sauvegardes des bases de données sont dupliquées dans les trois zones de
+  disponibilité de la région qui héberge la base. Consultez les pages
+  [Régions][regions] et [Politiques de sauvegarde][backup-policies].
+- **Techniques** : les données stockées sur la plateforme sont chiffrées au
+  repos, les applications sont isolées et l'isolation réseau ainsi que les
+  pare-feu limitent les accès. Consultez les pages
+  [Protection des données][data-protection] et
+  [Sécurité réseau][network-security].
+- **Organisationnelles** : l'accès à l'administration de la plateforme est
+  réservé au personnel autorisé. Cet accès est régulièrement examiné et
+  révoqué lorsqu'il n'est plus nécessaire. L'accès des tiers est limité au
+  personnel autorisé, surveillé et journalisé, et limité aux permissions
+  nécessaires. Consultez les pages
+  [Sécurité opérationnelle][operational-security] et
+  [Sécurité des tiers][third-party-security].
+- **Contractuelles** : l'article 13 des [CGS][cgs] prévoit la confidentialité,
+  l'intégrité, la disponibilité et la traçabilité des données. Il limite
+  l'accès au personnel et aux prestataires de Scalingo autorisés, dans la
+  mesure nécessaire à leurs fonctions, et exige des engagements écrits de
+  confidentialité et de sécurité.
+- **Demandes des autorités publiques** : conformément à l'article 32,
+  paragraphe 1, du [Data Act][data-act], Scalingo prend toutes les mesures
+  techniques, organisationnelles et juridiques adéquates, y compris des
+  contrats, afin d'empêcher l'accès international des autorités publiques et
+  l'accès des autorités publiques de pays tiers aux données à caractère non
+  personnel détenues dans l'Union, ainsi que le transfert de ces données,
+  lorsque cet accès ou transfert risque d'être en conflit avec le droit de
+  l'Union ou le droit national de l'État membre concerné. En vertu du
+  paragraphe 2, une décision ou un jugement d'une juridiction d'un pays tiers,
+  ou une décision de son autorité administrative, exigeant l'accès à ces
+  données ou leur transfert, n'est reconnu ni rendu exécutoire que s'il est
+  fondé sur un accord international en vigueur entre ce pays tiers et l'Union
+  ou un État membre.
+- **Accès en l'absence d'un accord international** : lorsque le respect d'une
+  décision d'un pays tiers risquerait de mettre le destinataire en conflit avec
+  le droit de l'Union ou le droit national de l'État membre concerné, l'accès
+  ou le transfert n'est autorisé que si les conditions de l'article 32,
+  paragraphe 3, sont remplies : le système du pays tiers exige que les motifs
+  et la proportionnalité soient exposés et que la décision soit spécifique ;
+  l'objection motivée du destinataire est examinée par une juridiction
+  compétente du pays tiers ; et cette juridiction est habilitée, en vertu du
+  droit de ce pays, à prendre dûment en compte les intérêts juridiques
+  concernés du fournisseur protégés par le droit de l'Union ou le droit
+  national de l'État membre concerné.
+- **Volume minimal et information du client** : lorsque les conditions des
+  paragraphes 2 ou 3 de l'article 32 sont remplies, seul le volume minimal de
+  données admissible est fourni. Le Client est informé de l'existence d'une
+  demande d'accès à des données le concernant émanant d'une autorité d'un
+  pays tiers avant que Scalingo y donne suite, sauf si la demande sert des fins
+  répressives et aussi longtemps que cela est nécessaire pour préserver
+  l'efficacité de l'action répressive.
 
 ### Environnement d'exécution applicatif géré {#fr-managed-application-runtime}
 
