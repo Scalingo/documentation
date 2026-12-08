@@ -1,6 +1,6 @@
 ---
 title: Manage Your Projects
-modified_at: 2026-11-20 00:00:00
+modified_at: 2026-12-08 00:00:00
 tags: project management
 index: 2
 ---
@@ -106,8 +106,8 @@ Within each project, you only see resources you can access.
 
 ### Using the Command Line {#list-using-the-cli}
 
-The CLI lists the projects you can access in your personal account and in
-organizations you are a member of. The **ORGANIZATION** column identifies each
+The CLI lists the projects you own in your personal account and the projects in
+organizations where you are an Admin. The **ORGANIZATION** column identifies each
 project's organization slug and is empty for projects in your personal account.
 
 1. Make sure you have correctly [setup the Scalingo command line tool][cli]
