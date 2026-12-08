@@ -1,6 +1,6 @@
 ---
 title: Data Reversibility
-modified_at: 2026-12-01 00:00:00
+modified_at: 2026-12-08 00:00:00
 ---
 
 {% comment %}
@@ -23,6 +23,37 @@ under Articles 26, 29 and 30 of the [EU Data Act][data-act].
 Scalingo does not charge a switching fee. This does not waive charges for
 plans, addons or other services. In particular, retrieving built application
 images requires the paid [Scalingo Docker Image addon][docker-image].
+
+### Data Act transparency (Article 28)
+
+#### Infrastructure jurisdictions (Article 28(1)(a))
+
+Scalingo's publicly documented regions are `osc-fr1` and `osc-secnum-fr1`,
+both located in Paris, France. For each service deployed in either region,
+the infrastructure used to process data is located in France and subject to
+French jurisdiction and applicable EU law. See the [Regions page][regions].
+
+#### General measures (Article 28(1)(b))
+
+For the risk that access to or transfer of non-personal data held in the Union
+by public authorities could conflict with Union or national law, Scalingo's
+public documentation describes these general measures:
+
+- **Technical**: data stored on the platform is encrypted at rest, applications
+  are isolated, and network isolation and firewalls restrict access. See the
+  [Data Protection][data-protection] and [Network Security][network-security]
+  pages.
+- **Organizational**: access to platform administration is restricted to
+  authorized personnel, reviewed regularly and revoked when no longer needed.
+  Third-party access is restricted to authorized personnel, monitored and
+  logged, and limited to necessary permissions. See the
+  [Operational Security][operational-security] and
+  [Third-Party Security][third-party-security] pages.
+- **Contractual**: Article 13 of the [GTC][gtc] provides for the
+  confidentiality, integrity, availability and traceability of data. It limits
+  access to authorized Scalingo personnel and service providers as necessary
+  for their duties and requires written confidentiality and security
+  obligations.
 
 ### Managed Application Runtime
 
@@ -109,6 +140,11 @@ require technical confirmation before a switching plan relies on them.
 [support]: https://scalingo.com/fr/contact
 [data-act]: https://eur-lex.europa.eu/eli/reg/2023/2854/oj
 [json-standard]: https://www.rfc-editor.org/rfc/rfc8259
+[regions]: {% post_url platform/internals/2000-01-01-regions %}
+[data-protection]: {% post_url security/overview/2000-01-01-data-protection %}
+[operational-security]: {% post_url security/overview/2000-01-01-operational-security %}
+[third-party-security]: {% post_url security/overview/2000-01-01-third-parties %}
+[network-security]: {% post_url security/overview/2000-01-01-network-security %}
 [api]: https://developers.scalingo.com/
 [deployments]: https://developers.scalingo.com/deployments
 [deployment-logs]: https://developers.scalingo.com/deployments
@@ -156,6 +192,41 @@ Scalingo ne facture pas de frais de changement de fournisseur. Cela ne supprime
 pas les frais des plans, addons ou autres services. En particulier, le
 téléchargement des images d'applications construites nécessite l'addon payant
 [Scalingo Docker Image][docker-image].
+
+### Transparence au titre du Data Act (article 28) {#fr-data-act-transparency}
+
+#### Article 28(1)(a) : juridictions {#fr-article-28a-jurisdictions}
+
+Les régions publiquement documentées de Scalingo sont `osc-fr1` et
+`osc-secnum-fr1`, toutes deux situées à Paris, en France. Pour chaque service
+déployé dans l'une de ces régions, l'infrastructure pour le traitement des
+données est située en France et relève de la juridiction française ainsi que
+du droit de l'Union applicable. Consultez la page [Régions][regions].
+
+#### Article 28(1)(b) : mesures générales {#fr-article-28b-mesures-generales}
+
+Lorsque l'accès ou le transfert par des autorités publiques de données à
+caractère non personnel détenues dans l'Union risque d'être en conflit avec
+le droit de l'Union ou le droit national, la documentation publique de
+Scalingo décrit les mesures générales suivantes :
+
+- **Techniques** : les données stockées sur la plateforme sont chiffrées au
+  repos, les applications sont isolées et l'isolation réseau ainsi que les
+  pare-feu limitent les accès. Consultez les pages
+  [Protection des données][data-protection] et
+  [Sécurité réseau][network-security].
+- **Organisationnelles** : l'accès à l'administration de la plateforme est
+  réservé au personnel autorisé. Cet accès est régulièrement examiné et
+  révoqué lorsqu'il n'est plus nécessaire. L'accès des tiers est limité au
+  personnel autorisé, surveillé et journalisé, et limité aux permissions
+  nécessaires. Consultez les pages
+  [Sécurité opérationnelle][operational-security] et
+  [Sécurité des tiers][third-party-security].
+- **Contractuelles** : l'article 13 des [CGS][cgs] prévoit la confidentialité,
+  l'intégrité, la disponibilité et la traçabilité des données. Il limite
+  l'accès au personnel et aux prestataires de Scalingo autorisés, dans la
+  mesure nécessaire à leurs fonctions, et exige des engagements écrits de
+  confidentialité et de sécurité.
 
 ### Environnement d'exécution applicatif géré {#fr-managed-application-runtime}
 
