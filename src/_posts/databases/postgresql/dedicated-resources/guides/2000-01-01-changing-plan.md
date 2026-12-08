@@ -9,7 +9,7 @@ index: 3
 At Scalingo, all databases plans are identified using a name made of two or 
 three parts separated by a dash (-). This name is made of:
 
-1. a database ***type*** : `postgresql`
+1. a database ***type*** : `postgresql-ng`
 2. a ***class*** : either `starter`, `business` or `enterprise` (learn more about
    [service classes][service-classes])
 3. a ***size*** : specifying the amount of RAM available with the plan, in MB.

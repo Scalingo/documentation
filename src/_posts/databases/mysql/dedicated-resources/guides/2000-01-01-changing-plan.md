@@ -6,7 +6,8 @@ tags: databases mysql dedicated
 index: 4
 ---
 
-At Scalingo, Dedicated Resources plan names identify:
+At Scalingo, all databases plans are identified using a name made of two or
+three parts separated by a dash (-). This name is made of:
 
 1. a database ***type*** : `mysql-dr`
 2. a ***class*** : either `starter`, `business` or `enterprise` (learn more about

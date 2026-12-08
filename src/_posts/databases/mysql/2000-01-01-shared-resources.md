@@ -1,4 +1,4 @@
 ---
 nav: Shared Resources
-index: 3
+index: 2
 ---

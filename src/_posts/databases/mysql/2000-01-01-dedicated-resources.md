@@ -1,4 +1,4 @@
 ---
 nav: Dedicated Resources
-index: 2
+index: 3
 ---
