@@ -38,7 +38,7 @@ Plan changes can combine two dimensions:
 
 Allow about 30 minutes for a plan change.
 
-### Single-node to Single-node (Size Increase) {#single-node-to-single-node-scale-up}
+### Single-node to Single-node (Size Increase)
 
 This covers `Starter` to `Starter` when increasing size.
 
