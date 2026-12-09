@@ -1,7 +1,7 @@
 ---
 title: Application Firewall
 nav: Application Firewall
-modified_at: 2026-11-09 00:00:00
+modified_at: 2026-12-07 00:00:00
 tags: networking firewall ipv4 access
 index: 40
 ---
@@ -69,7 +69,7 @@ You can manage rules through the Dashboard, the [CLI][cli-firewall], the
 remove it and add a new one. To disable the firewall, delete all its rules.
 
 {% note %}
-Adding or removing a rule can take several minutes to take effect. 
+Adding or removing a rule can take several minutes to take effect.
 The previous firewall configuration remains active until then.
 {% endnote %}
 
@@ -147,7 +147,7 @@ ranges does not restrict access to your Cloudflare account.
 Applications in the same project can use [private routing][private-networks],
 which is unaffected by Application Firewall.
 
-For connections through the public route, including from other projects,
+For connections through the public route from another Scalingo region,
 allow the [egress IPv4 addresses][egress] of each source region.
 
 {% warning %}
