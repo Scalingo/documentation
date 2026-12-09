@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img"
+     aria-labelledby="opensearch-cluster-title opensearch-cluster-desc"
+     font-family="IBM Plex Sans, system-ui, sans-serif" fill="#1c0e00"
+     width="960" height="600" style="display: block; width: 100%; min-width: 720px; height: auto;">
+  <title id="opensearch-cluster-title">OpenSearch cluster on Scalingo</title>
+  <desc id="opensearch-cluster-desc">On a Business plan with Shared Resources, applications and users send requests and receive responses through a virtual IP connected to active and standby HAProxy gateways that exchange health checks and can each reach all three OpenSearch nodes, which handle data, ingest and coordination and are eligible for cluster management, with Node 2 shown as the elected cluster manager.</desc>
+
+  <defs>
+    <marker id="opensearch-cluster-arrow-active" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0L8 4L0 8Z" fill="#bb3f10"/>
+    </marker>
+    <marker id="opensearch-cluster-arrow-muted" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M0 0L8 4L0 8Z" fill="#605448"/>
+    </marker>
+    <marker id="opensearch-cluster-arrow-standby" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0L8 4L0 8Z" fill="#3d1fc8"/>
+    </marker>
+    <g id="opensearch-cluster-server-icon" fill="none" stroke="#3d1fc8" stroke-width="1.5" stroke-linecap="round">
+      <rect x="2" y="3" width="20" height="7" rx="2"/>
+      <rect x="2" y="14" width="20" height="7" rx="2"/>
+      <path d="M6 6.5h2m-2 11h2"/>
+    </g>
+    <g id="opensearch-cluster-app-icon" fill="none" stroke="#3d1fc8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10"/>
+    </g>
+    <g id="opensearch-cluster-user-icon" fill="none" stroke="#3d1fc8" stroke-width="1.5" stroke-linecap="round">
+      <circle cx="12" cy="7" r="3.5"/>
+      <path d="M5 20v-1a7 7 0 0 1 14 0v1"/>
+    </g>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="600" fill="#ffffff"/>
+  <path d="M28 29h26" stroke="#f65516" stroke-width="4" stroke-linecap="round"/>
+  <text x="28" y="65" font-size="32" font-weight="700" letter-spacing="-0.6">OpenSearch cluster</text>
+  <text x="28" y="91" font-size="16" fill="#605448">Business plan · Shared Resources</text>
+
+  <rect x="24" y="116" width="176" height="416" rx="10" fill="#faf9f8" stroke="#e8e7e5"/>
+  <rect x="248" y="116" width="312" height="416" rx="10" fill="#faf9f8" stroke="#e8e7e5"/>
+  <rect x="616" y="116" width="320" height="416" rx="10" fill="#f7f5fd" stroke="#d7cef3"/>
+  <path d="M24 176H200M248 176H560M616 176H936" fill="none" stroke="#e8e7e5"/>
+  <text x="44" y="152" font-size="18" font-weight="700">Clients</text>
+  <text x="268" y="152" font-size="18" font-weight="700">Load balancing</text>
+  <text x="636" y="152" font-size="18" font-weight="700">OpenSearch nodes</text>
+
+  <!-- Client traffic. Separate directions preserve request and response. -->
+  <g fill="none" stroke="#bb3f10" stroke-width="2" marker-end="url(#opensearch-cluster-arrow-active)">
+    <path d="M180 308H268"/>
+    <path d="M268 340H180"/>
+    <path d="M368 340H384Q392 340 392 348V380Q392 388 400 388H416"/>
+    <path d="M536 388H616"/>
+  </g>
+
+  <!-- Standby traffic. Both gateway paths end at the same three-node group. -->
+  <g fill="none" stroke="#3d1fc8" stroke-width="1.75" stroke-dasharray="5 4" marker-end="url(#opensearch-cluster-arrow-standby)">
+    <path d="M368 308H384Q392 308 392 300V268Q392 260 400 260H416"/>
+    <path d="M536 260H616"/>
+  </g>
+  <path d="M476 300V348" fill="none" stroke="#605448" stroke-width="1.5"
+        marker-start="url(#opensearch-cluster-arrow-muted)" marker-end="url(#opensearch-cluster-arrow-muted)"/>
+
+  <rect x="191" y="283" width="66" height="17" rx="2" fill="#ffffff"/>
+  <text x="224" y="295" font-size="11" font-weight="700" text-anchor="middle" fill="#8d300d">REQUEST</text>
+  <rect x="191" y="348" width="66" height="17" rx="2" fill="#ffffff"/>
+  <text x="224" y="360" font-size="11" font-weight="700" text-anchor="middle" fill="#8d300d">RESPONSE</text>
+  <rect x="484" y="314" width="71" height="19" rx="2" fill="#faf9f8"/>
+  <text x="519.5" y="327" font-size="10" font-weight="700" text-anchor="middle" fill="#605448">HEALTH CHECK</text>
+
+  <rect x="44" y="264" width="136" height="120" rx="8" fill="#ffffff" stroke="#c6c3bf"/>
+  <use href="#opensearch-cluster-app-icon" x="52" y="284" aria-hidden="true"/>
+  <use href="#opensearch-cluster-user-icon" x="52" y="340" aria-hidden="true"/>
+  <text x="80" y="301" font-size="13" font-weight="500">Applications</text>
+  <path d="M56 324H168" stroke="#e8e7e5"/>
+  <text x="80" y="357" font-size="13" font-weight="500">Users</text>
+
+  <rect x="268" y="284" width="100" height="80" rx="8" fill="#ffffff" stroke="#c6c3bf"/>
+  <g transform="translate(306 296)" fill="none" stroke="#3d1fc8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <circle cx="12" cy="12" r="9"/>
+    <ellipse cx="12" cy="12" rx="4" ry="9"/>
+    <path d="M3 12h18"/>
+  </g>
+  <text x="318" y="342" font-size="16" font-weight="700" text-anchor="middle">Virtual IP</text>
+
+  <rect x="416" y="220" width="120" height="80" rx="8" fill="#ffffff" stroke="#a99bdc" stroke-dasharray="4 3"/>
+  <text x="476" y="254" font-size="18" font-weight="700" text-anchor="middle">HAProxy</text>
+  <text x="476" y="276" font-size="14" font-weight="500" text-anchor="middle" fill="#605448">Standby</text>
+
+  <rect x="416" y="348" width="120" height="80" rx="8" fill="#fee6dc" stroke="#bb3f10" stroke-width="1.5"/>
+  <text x="476" y="382" font-size="18" font-weight="700" text-anchor="middle">HAProxy</text>
+  <text x="476" y="404" font-size="14" font-weight="700" text-anchor="middle" fill="#8d300d">Active</text>
+
+  <rect x="636" y="204" width="280" height="64" rx="8" fill="#ffffff" stroke="#d7cef3"/>
+  <use href="#opensearch-cluster-server-icon" x="652" y="224" aria-hidden="true"/>
+  <text x="688" y="242" font-size="18" font-weight="700">Node 1</text>
+  <rect x="636" y="284" width="280" height="64" rx="8" fill="#ffffff" stroke="#d7cef3"/>
+  <use href="#opensearch-cluster-server-icon" x="652" y="304" aria-hidden="true"/>
+  <text x="688" y="322" font-size="18" font-weight="700">Node 2</text>
+  <rect x="760" y="304" width="140" height="24" rx="4" fill="#e9e2f8"/>
+  <text x="830" y="320" text-anchor="middle" font-size="12" font-weight="700" fill="#351b96">Cluster manager</text>
+  <rect x="636" y="364" width="280" height="64" rx="8" fill="#ffffff" stroke="#d7cef3"/>
+  <use href="#opensearch-cluster-server-icon" x="652" y="384" aria-hidden="true"/>
+  <text x="688" y="402" font-size="18" font-weight="700">Node 3</text>
+  <text x="636" y="461" font-size="14" font-weight="700" fill="#351b96">Roles on all three nodes</text>
+  <text x="636" y="483" font-size="14" fill="#605448">Data, ingest, coordinating</text>
+  <text x="636" y="505" font-size="14" fill="#605448">Eligible for cluster management</text>
+
+  <path d="M28 568H56" fill="none" stroke="#bb3f10" stroke-width="2"/>
+  <text x="66" y="573" font-size="13" fill="#605448">Active path</text>
+  <path d="M176 568H204" fill="none" stroke="#3d1fc8" stroke-width="1.75" stroke-dasharray="5 4"/>
+  <text x="214" y="573" font-size="13" fill="#605448">Standby path</text>
+  <text x="636" y="573" font-size="13" fill="#605448">Each gateway can reach all three nodes.</text>
+</svg>
