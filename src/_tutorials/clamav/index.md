@@ -230,8 +230,7 @@ Keeping ClamAV up to date is essential to maintaining effective protection
 against malware and emerging security threats. Regular updates of the antivirus
 engine itself ensure that ClamAV can detect newly identified threats, and
 improves detection capabilities. We therefore advise to always run the latest
-available patch version of a supported ClamAV release, whether Long-Term
-Support (LTS) or regular (non-LTS).
+available patch version of a supported ClamAV release.
 
 ### Using the Command Line
 
