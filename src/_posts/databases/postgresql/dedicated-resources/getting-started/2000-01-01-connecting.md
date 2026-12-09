@@ -46,6 +46,8 @@ and database name, and replace the credentials with this user's credentials.
 
 ### Using the Command Line
 
+{% include dedicated_resources_cli_preview.md %}
+
 1. Make sure you have correctly [setup the Scalingo command line tool][cli]
 2. From the command line, list your databases:
 

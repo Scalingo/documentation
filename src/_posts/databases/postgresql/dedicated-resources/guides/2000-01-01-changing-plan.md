@@ -9,7 +9,7 @@ index: 3
 At Scalingo, all databases plans are identified using a name made of two or 
 three parts separated by a dash (-). This name is made of:
 
-1. a database ***type*** : `postgresql`
+1. a database ***type*** : `postgresql-ng`
 2. a ***class*** : either `starter`, `business` or `enterprise` (learn more about
    [service classes][service-classes])
 3. a ***size*** : specifying the amount of RAM available with the plan, in MB.
@@ -19,8 +19,8 @@ whenever you want. The operation is launched instantly, no manual input is
 required.
 
 Service class changes are supported in both directions (scale-out or scale-in)
-for a given size. **However, size/resources changes are supported only in a
-scale-up direction: moving to a smaller size is not supported.**
+for a given size. **You can increase the size of your database, but you cannot
+move to a smaller size.**
 
 The impact on your application and the downtime vary depending on several
 factors such as the current plan being used and the one you wish to change for
@@ -36,7 +36,7 @@ Plan changes can combine two dimensions:
   - **Multi-node cluster** (`Business` and `Enterprise`)
 - Size (RAM per node)
 
-### Single-node to Single-node (Scale-up)
+### Single-node to Single-node (Size Increase)
 
 This covers `Starter` to `Starter` when increasing size. The platform reboots
 the existing instance with the new size. No new VM is created.
