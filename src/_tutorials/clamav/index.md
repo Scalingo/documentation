@@ -186,7 +186,7 @@ solution.
      auth_integration_uuid = data.scalingo_scm_integration.github.id
      app                   = scalingo_app.clamav-app.id
      source                = "https://github.com/<username>/clamav-scalingo"
-     branch                = "master"
+     branch                = "main"
    }
    ```
 
