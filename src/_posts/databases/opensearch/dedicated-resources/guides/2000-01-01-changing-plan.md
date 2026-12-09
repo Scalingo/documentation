@@ -19,8 +19,8 @@ whenever you want. The operation is launched instantly, no manual input is
 required.
 
 Service class changes are supported in both directions (scale-out or scale-in)
-for a given size. **However, size/resources changes are supported only in a
-scale-up direction: moving to a smaller size is not supported.**
+for a given size. **You can increase the size of your database, but you cannot
+move to a smaller size.**
 
 The impact on your application and the downtime vary depending on several
 factors such as the current plan being used and the one you wish to change for
@@ -38,7 +38,7 @@ Plan changes can combine two dimensions:
 
 Allow about 30 minutes for a plan change.
 
-### Single-node to Single-node (Scale-up)
+### Single-node to Single-node (Size Increase) {#single-node-to-single-node-scale-up}
 
 This covers `Starter` to `Starter` when increasing size.
 
