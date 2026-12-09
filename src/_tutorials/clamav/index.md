@@ -281,43 +281,44 @@ repository][repo-issues] or by contacting our Support Team.
 The ClamAV buildpack makes use of the following environment variables. They can
 be leveraged to customize your deployment:
 
-- `CLAMAV_VERSION` \\
-  Version of ClamAV to deploy. \\
-  Defaults to not being set, which falls back on the default version set in the
-  buildpack inventory file for your stack.
+`CLAMAV_VERSION`
+ : Version of ClamAV to deploy.\\
+   Defaults to not being set, which falls back on the default version set in
+   the buildpack inventory file for your stack.
 
-- `CLAMAV_DATABASE_MIRROR` \\
-  Defaults to `database.clamav.net`.
+`CLAMAV_DATABASE_MIRROR`
+ : URL of the ClamAV virus signature database mirror to use.\\
+   Defaults to `database.clamav.net`.
 
-- `CLAMAV_TCP_ADDR` \\
-  IP address that ClamAV's `clamd` daemon binds to for TCP connections.\\
-  Defaults to being unset, unless `CLAMAV_TCP_PORT` is set, in which case it
-  defaults to `127.0.0.1`.
+`CLAMAV_TCP_ADDR`
+ : IP address that ClamAV's `clamd` daemon binds to for TCP connections.\\
+   Defaults to being unset, unless `CLAMAV_TCP_PORT` is set, in which case it
+   defaults to `127.0.0.1`.
 
-- `CLAMAV_TCP_PORT` \\
-  TCP port on which ClamAV's `clamd` daemon listens for connections.\\
-  Defaults to being unset, unless `CLAMAV_TCP_ADDR` is set, in which case it
-  defaults to `3310`.
+`CLAMAV_TCP_PORT`
+ : TCP port on which ClamAV's `clamd` daemon listens for connections.\\
+   Defaults to being unset, unless `CLAMAV_TCP_ADDR` is set, in which case it
+   defaults to `3310`.
 
-- `CLAMAV_LOCAL_SOCKET` \\
-  When set (to any value), makes `clamd` listen on a local Unix socket
-  (`/app/clamav/run/clamd.socket`).\\
-  Defaults to not being set.
+`CLAMAV_LOCAL_SOCKET`
+ : When set (to any value), makes `clamd` listen on a local Unix socket
+   (`/app/clamav/run/clamd.socket`).\\
+   Defaults to not being set.
 
-- `CLAMAV_DISABLE_CLAMD` \\
-  When set (to any value), prevents ClamAV's `clamd` daemon to start.\\
-  This is NOT recommended for classical usecases.\\
-  Default to not being set.
+`CLAMAV_DISABLE_CLAMD`
+ : When set (to any value), prevents ClamAV's `clamd` daemon to start.\\
+   This is NOT recommended for classical usecases.\\
+   Default to not being set.
 
-- `CLAMAV_DISABLE_FRESHCLAM` \\
-  When set (to any value), prevents ClamAV's `freshclam` daemon to start.\\
-  This is NOT recommended for classical usecases.\\
-  Defaults to not being set.
+`CLAMAV_DISABLE_FRESHCLAM`
+ : When set (to any value), prevents ClamAV's `freshclam` daemon to start.\\
+   This is NOT recommended for classical usecases.\\
+   Defaults to not being set.
 
-- `CLAMAV_DISABLE_CONCURRENT_RELOAD` \\
-  When set to `yes`, disables non-blocking virus database reloads.\\
-  See [Database reload](#db-reload) for more details.\\
-  Defaults to `no`.
+`CLAMAV_DISABLE_CONCURRENT_RELOAD` \\
+ : When set to `yes`, disables non-blocking virus database reloads.\\
+   See [Database reload](#db-reload) for more details.\\
+   Defaults to `no`.
 
 
 *[LTS]: Long-Term Support
