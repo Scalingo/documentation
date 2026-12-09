@@ -315,7 +315,7 @@ be leveraged to customize your deployment:
    This is NOT recommended for classical usecases.\\
    Defaults to not being set.
 
-`CLAMAV_DISABLE_CONCURRENT_RELOAD` \\
+`CLAMAV_DISABLE_CONCURRENT_RELOAD`
  : When set to `yes`, disables non-blocking virus database reloads.\\
    See [Database reload](#db-reload) for more details.\\
    Defaults to `no`.
