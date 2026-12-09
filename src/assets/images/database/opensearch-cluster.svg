@@ -1,7 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="23.5 76 913 504" width="913" height="504" role="img"
            aria-labelledby="opensearch-cluster-title opensearch-cluster-desc"
-           font-family="'OpenSearch Diagram Plex Sans', 'IBM Plex Sans', system-ui, sans-serif" fill="#1c0e00" id="opensearch-cluster-root"
-           style="display: block; width: 100%; min-width: 720px; height: auto;">
+           font-family="'OpenSearch Diagram Plex Sans', 'IBM Plex Sans', system-ui, sans-serif" fill="#1c0e00" id="opensearch-cluster-root">
         <title id="opensearch-cluster-title">Simplified view of a cluster deployment</title>
         <desc id="opensearch-cluster-desc">Applications and users send requests and receive responses through a virtual IP connected to active and standby HAProxy gateways that exchange health checks and can each reach all three OpenSearch nodes, which handle data, ingest and coordination and are eligible for cluster management, with Node 2 shown as the elected cluster manager.</desc>
 
