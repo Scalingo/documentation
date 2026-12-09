@@ -50,7 +50,8 @@ solution.
   The **ClamAV service** runs the `clamd` and `freshclam` daemons. `clamd`
   listens for incoming connections on TCP port `3310`. It receives files
   through ClamAV's native protocol, scans them for potential threats, and
-  returns the scanning results.
+  returns the scanning results. `freshclam`, on its side, keeps the virus
+  signature database up to date, enabling `clamd` to detect emerging threats.
 
   The **API** would expose an HTTP endpoint that allows clients to upload files
   for scanning. Upon receiving a file, the API would forward it to the ClamAV
@@ -58,13 +59,8 @@ solution.
   format.
 
 - Each component is deployed as part of a [Project][project], in the same
-  [Private Network][private-networking]:
-
-  - Running inside a Private Network allows `clamd` to bind any port, which
-    simplifies the deployment.
-
-  - By listening only on the private interface, we make sure ClamAV is not
-    exposed to the Internet.
+  [Private Network][private-networking], ensuring ClamAV is not exposed to the
+  Internet.
 
 {:#db-reload}
 - ClamAV requires quite a lot of RAM because it loads the complete virus
