@@ -171,7 +171,7 @@ solution.
        BUILDPACK_URL    = "https://github.com/Scalingo/clamav-buildpack",
        CLAMAV_VERSION   = "<version>",
        CLAMAV_TCP_ADDR  = "$SCALINGO_PRIVATE_HOSTNAME,
-       CLAMAV_TCP_PORT  = 3301
+       CLAMAV_TCP_PORT  = 3310
      }
    }
    ```
