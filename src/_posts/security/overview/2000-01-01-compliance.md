@@ -1,7 +1,7 @@
 ---
 title: Compliance
 nav: Compliance
-modified_at: 2026-12-01 00:00:00
+modified_at: 2026-12-10 00:00:00
 tags: compliance security measures
 index: 15
 ---
@@ -16,7 +16,8 @@ index: 15
 Scalingo is compliant with the General Data Protection Regulation (GDPR) and we take all necessary measures to protect
 the privacy of our users' data. We do not share our users' data with third parties without their consent and we take all
 necessary measures to protect the data from unauthorized access. See our Data Processing Agreement
-[here](https://scalingo.com/data-processing-agreement). For data export and switching information, see our
+[here](https://scalingo.com/data-processing-agreement) and the [processors and sub-processors list][processors-en].
+For data export and switching information, see our
 [Data Reversibility page][data-reversibility].
 
 ### Health Data Hosting (HDS)
@@ -42,6 +43,7 @@ the data hosted on them. We are working on a SecNumCloud certification for a new
 *[HDS]: Health Data Hosting
 
 [data-reversibility]: {% post_url security/procedures/2000-01-01-data-reversibility %}
+[processors-en]: {% post_url security/overview/2000-01-01-subprocessors %}#en-subprocessors
 
 ---
 
@@ -49,7 +51,8 @@ the data hosted on them. We are working on a SecNumCloud certification for a new
 
 ### RGPD
 
-Scalingo est conforme au Règlement Général sur la Protection des Données (RGPD) et nous prenons toutes les mesures nécessaires pour protéger la confidentialité des données de nos utilisateurs. Nous ne partageons pas les données de nos utilisateurs avec des tiers sans leur consentement et nous prenons toutes les mesures nécessaires pour protéger les données contre les accès non autorisés. Consultez notre Accord de Traitement des Données [ici](https://scalingo.com/data-processing-agreement).
+Scalingo est conforme au Règlement Général sur la Protection des Données (RGPD) et nous prenons toutes les mesures nécessaires pour protéger la confidentialité des données de nos utilisateurs. Nous ne partageons pas les données de nos utilisateurs avec des tiers sans leur consentement et nous prenons toutes les mesures nécessaires pour protéger les données contre les accès non autorisés. Consultez notre Accord de Traitement des Données [ici](https://scalingo.com/fr/contrat-gestion-traitements-donnees-personnelles).
+Consultez également la [liste des sous-traitants et sous-traitants ultérieurs][processors-fr].
 Pour les méthodes d'export et les informations sur le changement de fournisseur, consultez notre page
 [Réversibilité des données][data-reversibility].
 
@@ -69,3 +72,5 @@ Scalingo héberge son infrastructure dans des datacenters qualifiés SecNumCloud
 *[HDS]: Hébergeur de Données de Santé
 *[RGPD]: Règlement Général sur la Protection des Données
 *[GDPR]: General Data Protection Regulation
+
+[processors-fr]: {% post_url security/overview/2000-01-01-subprocessors %}#fr-subprocessors
