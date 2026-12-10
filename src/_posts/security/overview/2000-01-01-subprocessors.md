@@ -4,6 +4,7 @@ nav: Processors
 modified_at: 2026-12-10 00:00:00
 tags: compliance security measures
 index: 17
+hide_toc: true
 ---
 
 - [English version](#en)
