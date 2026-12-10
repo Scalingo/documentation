@@ -5,6 +5,7 @@ modified_at: 2026-12-10 00:00:00
 tags: compliance security measures
 index: 17
 hide_toc: true
+fluid_layout: true
 ---
 
 - [English version](#en)
