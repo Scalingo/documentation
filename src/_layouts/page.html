@@ -2,9 +2,20 @@
 layout: default
 ---
 
+{% if page.hide_toc == true %}
+  {% assign article_classes = "[&_.overflow-horizontal-content]:max-w-full" %}
+  {% unless page.fluid_layout == true %}
+    {% assign article_classes = article_classes | append: " xl:max-w-5xl" %}
+  {% endunless %}
+{% elsif page.fluid_layout == true %}
+  {% assign article_classes = "max-w-[720px] xl:max-w-none" %}
+{% else %}
+  {% assign article_classes = "max-w-[720px]" %}
+{% endif %}
+
 <div class="flex bg-sc-gray-5 w-full rounded-lg justify-center">
   <div class="flex min-w-0 xl:flex-row items-start flex-col-reverse xl:grow m-2 md:m-10 {% if page.hide_toc == true %}w-full{% else %}justify-center{% endif %} relative">
-    <article class="w-full min-w-0 {% if page.hide_toc == true %}[&_.overflow-horizontal-content]:max-w-full{% else %}max-w-[720px]{% endif %} text-sc-text-1">
+    <article class="w-full min-w-0 {{ article_classes }} text-sc-text-1">
       <div id="breadcrumb" class="text-sc-text-2 mb-4 hidden xl:block">{% breadcrumb %}</div>
       <h1 class="text-sc-gray-1 text-sc-title-1 font-bold mb-12 hidden xl:block">{{ page.title }}</h1>
       {% if page.cvss %}
@@ -51,7 +62,7 @@ layout: default
     </article>
 
     {% unless page.hide_toc == true %}
-    <nav class="xl:sticky xl:top-[75px] xl:border-l xl:border-sc-gray-3 xl:w-[260px] xl:pl-5 xl:ml-5 xl:py-3 2xl:w-[280px] 2xl:pl-10 2xl:ml-10 mb-12">
+    <nav class="xl:sticky xl:top-[75px] xl:border-l xl:border-sc-gray-3 xl:w-[260px] xl:pl-5 xl:ml-5 xl:py-3 2xl:w-[280px] 2xl:pl-10 2xl:ml-10 mb-12{% if page.fluid_layout == true %} xl:shrink-0{% endif %}">
       <div class="font-bold text-sc-gray-1 text-sc-title-6 mb-2">In this article</div>
       <div class="toc flex flex-cols space-y-4">
         {% include organisms/content_table.html html=content h_min=2 h_max=3 %}
