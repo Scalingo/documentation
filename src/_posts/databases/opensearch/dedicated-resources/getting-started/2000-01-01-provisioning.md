@@ -9,7 +9,8 @@ index: 1
 {% include database_architecture_models.md engine="OpenSearch®" %}
 
 You can provision an OpenSearch® Dedicated Resources database using the
-[dashboard](#using-the-dashboard), [CLI](#using-the-command-line) or
+[dashboard](#using-the-dashboard), [CLI](#using-the-command-line),
+[Terraform Provider](#using-the-terraform-provider) or
 [Kubernetes Operator](#using-the-kubernetes-operator).
 
 
@@ -63,6 +64,25 @@ scalingo database-create --type opensearch-dr --plan <plan_ID> --wait <database_
 
 To provision the database in a specific project, run `scalingo projects` to
 find the project ID and add `--project <project_ID>` before the database name.
+
+### Using the Terraform Provider
+
+1. Place the following `resource` block in your Terraform file to create the
+   database:
+   ```tf
+   resource "scalingo_database" "my-dedicated-database" {
+     name       = "my-dedicated-database"
+     technology = "opensearch-dr"
+     plan       = "opensearch-dr-starter-8192"
+   }
+   ```
+   In this example, we create a dedicated OpenSearch Starter 8G database named
+   `my-dedicated-database`. We could have done the same with another plan.
+   To provision the database in a specific project, add `project_id` to the
+   resource block.
+2. Run `terraform plan` and check if the result looks good
+3. If so, run `terraform apply`
+4. Database provisioning typically takes 15–30 minutes
 
 ### Using the Kubernetes Operator
 
