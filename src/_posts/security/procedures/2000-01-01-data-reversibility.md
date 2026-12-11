@@ -204,7 +204,7 @@ require technical confirmation before a switching plan relies on them.
 [redis-dump]: {% post_url databases/redis/2000-01-01-dump-restore %}
 [valkey-cli]: https://valkey.io/topics/cli/#remote-backups-of-rdb-files
 [influxdb-dump]: {% post_url databases/influxdb/2000-01-01-dump-restore %}
-[opensearch-dump]: {% post_url databases/opensearch/guides/2000-01-01-backing-up %}
+[opensearch-dump]: {% post_url databases/opensearch/shared-resources/guides/2000-01-01-backing-up %}
 
 ## 🇫🇷 Version française {#version-francaise}
 

@@ -1005,6 +1005,60 @@
   - old: "/security/overview/backups"
     new: "/security/overview/infrastructure-backups"
 
+  - old: "/databases/opensearch/getting-started"
+    new: "/databases/opensearch/shared-resources/getting-started"
+
+  - old: "/databases/opensearch/getting-started/provisioning"
+    new: "/databases/opensearch/shared-resources/getting-started/provisioning"
+
+  - old: "/databases/opensearch/getting-started/accessing"
+    new: "/databases/opensearch/shared-resources/getting-started/accessing"
+
+  - old: "/databases/opensearch/getting-started/connecting"
+    new: "/databases/opensearch/shared-resources/getting-started/connecting"
+
+  - old: "/databases/opensearch/guides"
+    new: "/databases/opensearch/shared-resources/guides"
+
+  - old: "/databases/opensearch/guides/backing-up"
+    new: "/databases/opensearch/shared-resources/guides/backing-up"
+
+  - old: "/databases/opensearch/guides/restoring"
+    new: "/databases/opensearch/shared-resources/guides/restoring"
+
+  - old: "/databases/opensearch/guides/monitoring"
+    new: "/databases/opensearch/shared-resources/guides/monitoring"
+
+  - old: "/databases/opensearch/guides/changing-plan"
+    new: "/databases/opensearch/shared-resources/guides/changing-plan"
+
+  - old: "/databases/opensearch/guides/managing-indexes"
+    new: "/databases/opensearch/managing-indexes"
+
+  - old: "/databases/opensearch/guides/migrating-from-elasticsearch"
+    new: "/databases/opensearch/migrating-from-elasticsearch"
+
+  - old: "/databases/opensearch/guides/using-plugins"
+    new: "/databases/opensearch/using-plugins"
+
+  - old: "/databases/opensearch/guides/ingesting-logs"
+    new: "/databases/opensearch/ingesting-logs"
+
+  - old: "/databases/opensearch/guides/ingesting-logs/overview"
+    new: "/databases/opensearch/ingesting-logs/overview"
+
+  - old: "/databases/opensearch/guides/ingesting-logs/logstash"
+    new: "/databases/opensearch/ingesting-logs/logstash"
+
+  - old: "/databases/opensearch/guides/ingesting-logs/managing-logs-lifecycle"
+    new: "/databases/opensearch/ingesting-logs/managing-logs-lifecycle"
+
+  - old: "/databases/opensearch/guides/ingesting-logs/opensearch-dashboards"
+    new: "/databases/opensearch/ingesting-logs/opensearch-dashboards"
+
+  - old: "/databases/opensearch/guides/managing-users"
+    new: "/databases/opensearch/about/limitations"
+
 obsolete:
   - "/how-to-migrate-from-cloudcontrol/"
   - "/how-to-migrate-from-shelly-cloud/"
