@@ -5,7 +5,7 @@ layout: default
 {% if page.hide_toc == true %}
   {% assign article_classes = "[&_.overflow-horizontal-content]:max-w-full" %}
   {% unless page.fluid_layout == true %}
-    {% assign article_classes = article_classes | append: " xl:max-w-5xl" %}
+    {% assign article_classes = article_classes | append: " xl:mx-auto xl:max-w-5xl" %}
   {% endunless %}
 {% elsif page.fluid_layout == true %}
   {% assign article_classes = "max-w-[720px] xl:max-w-none" %}
