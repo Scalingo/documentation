@@ -42,6 +42,8 @@ Optional tags:
 - `sort_children` sorts a folder's entries by publication date on the folder page and in the side menu. Use `date_asc` for oldest first or `date_desc` for newest first. Both modes override the entries' `index` values and place undated entries last.
 - `tags: [string]` add search and classification keywords
 - `layout: [string]` use a specific page layout for special pages
+- `hide_toc: [boolean]` set to `true` on a page using the `page` layout to hide “In this article”. On desktop, the article is centered and grows up to 64 rem (1,024 px at the default font size) when `fluid_layout` is disabled.
+- `fluid_layout: [boolean]` set to `true` on a page using the `page` layout to let the article fill the available width on desktop. If the table of contents is visible, it keeps its own column. Combine with `hide_toc: true` to use the whole content area.
 - `description: [string]` add a short page description used by some landing pages
 - `subnav_index: [integer]` set the position of a page in the sub-navigation
 - `logo: [string]` define the icon or logo used by tutorial pages
