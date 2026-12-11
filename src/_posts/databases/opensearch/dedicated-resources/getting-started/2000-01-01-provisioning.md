@@ -149,6 +149,7 @@ tasks such as:
 
 - [Monitoring the database][monitoring] through logs and metrics
 - [Managing Collaborators][collaborators]
+- [Managing backups][backing-up]
 
 {% include database_dashboard_access_dedicated_resources.md %}
 
@@ -160,3 +161,4 @@ tasks such as:
 [operator-sample]: https://github.com/Scalingo/scalingo-operator/blob/main/config/samples/databases_v1_opensearch.yaml
 [monitoring]: {% post_url databases/opensearch/dedicated-resources/guides/2000-01-01-monitoring %}
 [collaborators]: {% post_url databases/opensearch/dedicated-resources/guides/2000-01-01-managing-collaborators %}
+[backing-up]: {% post_url databases/opensearch/dedicated-resources/guides/2000-01-01-backing-up %}

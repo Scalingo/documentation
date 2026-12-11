@@ -6,37 +6,30 @@ tags: databases opensearch addon
 index: 5
 ---
 
+Scalingo for OpenSearch® Shared Resources databases include automated and
+managed backups. Scalingo takes scheduled snapshots and keeps them according
+to your database's [service class][scheduled-backups].
 
 {% note %}
-Please carefully read our [backup policies]({% post_url databases/about/2000-01-01-backup-policies %})
-for details about backups retention and important considerations regarding
-backups and restorations.
+**Please carefully read our [backup policies][backup-policies] for details
+about backups retention and important considerations regarding backups.**
 {% endnote %}
 
 
 ## Understanding the Backup Processes
 
-Starter and Business plans of Scalingo for OpenSearch® include automated and
-managed backups so you don't have to worry about them.
+Backups capture a point-in-time state of one or more indexes, including
+settings, mappings, and data. They are stored in remote object storage
+accessible only to Scalingo.
 
-We use [Scheduled backups](#understanding-scheduled-backups) to create the
-automated ones. [Manual backups](#understanding-manual-backups) are also
-available for these plans.
-
-Both Scheduled and Manual backups capture a point-in-time state of one or more
-indexes, including settings, mappings, and data. They are stored in a remote
-object storage only accessible by Scalingo.
-
-When dealing with backups, please keep in mind that OpenSearch®'s
-[Snapshot APIs][opensearch-api-snapshot] are not available.
+The OpenSearch® [Snapshot APIs][opensearch-api-snapshot] are unavailable.
 
 
 ## Scheduled Backups
 
 ### Creating a Scheduled Backup
 
-Scheduled backups are automatically enabled and created by the platform when
-using a Starter or a Business plan.
+Scalingo creates scheduled backups automatically.
 
 ### Configuring Scheduled Backups
 
@@ -80,8 +73,8 @@ the workload on our infrastructure.
 ### Downloading a Scheduled Backup
 
 {% note %}
-It's not possible to download a Scheduled backup.\
-Please see [Dumping Indexes](#dumping-indexes) for further guidance.
+You cannot download a scheduled backup. To get a local copy of your
+indexes, see [Dumping Indexes](#dumping-indexes).
 {% endnote %}
 
 
@@ -108,11 +101,13 @@ Please see [Dumping Indexes](#dumping-indexes) for further guidance.
    -----> Backup successfully finished
    ```
 
+See [Restoring a Scheduled Backup][restoring] to recover to a retained snapshot.
+
 ### Downloading a Manual Backup
 
 {% note %}
-It's not possible to download a Manual backup.\
-Please see [Dumping Indexes](#dumping-indexes) for further guidance.
+You cannot download a manual backup. To get a local copy of your
+indexes, see [Dumping Indexes](#dumping-indexes).
 {% endnote %}
 
 
@@ -122,8 +117,8 @@ OpenSearch® does not provide any official tool to dump the content of a
 database. However, the open source community has created very useful tools to
 fill this gap. The [elasticsearch-dump][elasticsearch-dump] project provides
 two of them: `elasticdump` and `multielasticdump`. We usually
-advise to rely on them to dump indexes from an OpenSearch® database to a the
-workstation local storage or to another OpenSearch® database.
+advise to rely on them to dump indexes from an OpenSearch® database to your
+workstation or to another OpenSearch® database.
 
 For more comprehensive help about these tools, please refer to [the official
 documentation][elasticsearch-dump].
@@ -182,7 +177,7 @@ documentation][elasticsearch-dump].
    ```bash
    elasticdump \
        --input="${SCALINGO_DB_URL}/<index>" \
-       --output=<destination_db_uri>/<index> \
+       --output="<destination_db_uri>/<index>" \
        --type=data
    ```
    With `index` being the name of the index to dump and `destination_db_uri`
@@ -191,7 +186,7 @@ documentation][elasticsearch-dump].
    `multielasticdump` to create a dump of multiple indexes at once:
    ```bash
    multielasticdump \
-       --direction=dump\
+       --direction=dump \
        --input="${SCALINGO_DB_URL}" \
        --output=<dump_dir> \
        --match=<index_regexp> \
@@ -208,7 +203,9 @@ documentation][elasticsearch-dump].
 
 [cli]: {% post_url tools/cli/2000-01-01-start %}
 [db-dashboard]: {% post_url databases/opensearch/shared-resources/getting-started/2000-01-01-provisioning %}#accessing-the-scalingo-for-opensearch-dashboard
-[db-backup-policies]: {% post_url databases/about/2000-01-01-backup-policies %}
+[backup-policies]: {% post_url databases/about/2000-01-01-backup-policies %}
+[scheduled-backups]: {% post_url databases/about/2000-01-01-backup-policies %}#daily-schedules
 [accessing-one-off]: {% post_url databases/opensearch/shared-resources/getting-started/2000-01-01-accessing %}#using-a-one-off
 [accessing-db-tunnel]: {% post_url databases/opensearch/shared-resources/getting-started/2000-01-01-accessing %}#using-our-command-line-tool
 [connecting-understand-uri]: {% post_url databases/opensearch/shared-resources/getting-started/2000-01-01-connecting %}#understanding-the-connection-uri
+[restoring]: {% post_url databases/opensearch/shared-resources/guides/2000-01-01-restoring %}#restoring-a-scheduled-backup
