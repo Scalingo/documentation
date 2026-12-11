@@ -136,22 +136,6 @@ Optionally you can use `--wait` in order to make the command synchronous.
 scalingo database-upgrade --wait 699d6312565f770d0a6cdab3 opensearch-dr-starter-8192
 ```
 
-## Using the Terraform Provider
-
-1. Update the `plan` property of the corresponding Resource block in your
-   Terraform file to scale the database:
-   ```tf
-   resource "scalingo_database" "my-dedicated-database" {
-     name       = "my-dedicated-database"
-     technology = "opensearch-dr"
-     plan       = "opensearch-dr-starter-8192"
-   }
-   ```
-   In this example, we switch the `my-dedicated-database` resource to the OpenSearch Starter 8G plan.
-2. Run `terraform plan` and check if the result looks good
-3. If so, run `terraform apply`
-
-
 ## Using the Kubernetes Operator
 
 For a database managed by the Scalingo Kubernetes Operator, update
