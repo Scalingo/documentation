@@ -58,6 +58,8 @@ Optional tags:
 - `cvss: [object]` define CVSS metadata for security bulletins
 - `github: [string]` link a changelog entry to the upstream GitHub repository
 
+On desktop, `hide_toc` and `fluid_layout` each cap text paragraphs at the standard reading width of 720 px. Tables and illustrations can use the available article width.
+
 The exact set of supported tags depends on the content type and layout. When in doubt, copy the front matter structure from a nearby page of the same kind.
 
 ## Modifying an article

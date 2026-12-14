@@ -41,7 +41,7 @@ layout: default
         </tbody>
       </table>
       {%endif%}
-      <section class="py-0">
+      <section class="py-0{% if page.hide_toc == true or page.fluid_layout == true %} limit-paragraph-width{% endif %}">
         {{ content | inject_anchors }}
         <hr class="mt-12" />
         <div class="flex flex-col md:flex-row justify-between mt-4 text-sc-text-2">

@@ -391,6 +391,12 @@ article p {
   color: var(--color-sc-gray-2);
 }
 
+.limit-paragraph-width p:not(:where(table *, figure *, :has(img, svg, video, iframe, canvas, object, embed))) {
+  @variant xl {
+    max-inline-size: 720px;
+  }
+}
+
 article p:not(:last-of-type) {
   margin-bottom: 0.5rem;
 }
