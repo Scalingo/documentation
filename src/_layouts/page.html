@@ -61,14 +61,20 @@ layout: default
       </section>
     </article>
 
-    {% unless page.hide_toc == true %}
+    {% capture article_toc %}
+      {% unless page.hide_toc == true %}
+        {% include organisms/content_table.html html=content h_min=2 h_max=3 %}
+      {% endunless %}
+    {% endcapture %}
+    {% assign article_toc = article_toc | strip %}
+    {% if article_toc != empty %}
     <nav class="xl:sticky xl:top-[75px] xl:border-l xl:border-sc-gray-3 xl:w-[260px] xl:pl-5 xl:ml-5 xl:py-3 2xl:w-[280px] 2xl:pl-10 2xl:ml-10 mb-12{% if page.fluid_layout == true %} xl:shrink-0{% endif %}">
       <div class="font-bold text-sc-gray-1 text-sc-title-6 mb-2">In this article</div>
       <div class="toc flex flex-cols space-y-4">
-        {% include organisms/content_table.html html=content h_min=2 h_max=3 %}
+        {{ article_toc }}
       </div>
     </nav>
-    {% endunless %}
+    {% endif %}
     <h1 class="text-sc-gray-1 text-sc-title-1 font-bold mb-12 xl:hidden">{{ page.title }}</h1>
     <div id="breadcrumb" class="text-sc-text-2 xl:hidden mb-2">{% breadcrumb %}</div>
   </div>
