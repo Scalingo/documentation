@@ -1,7 +1,7 @@
 ---
 title: Managing PHP Extensions
 nav: Managing PHP Extensions
-modified_at: 2026-11-20 12:00:00
+modified_at: 2026-12-15 12:00:00
 tags: php
 index: 4
 ---
@@ -133,7 +133,7 @@ extensions, please read [Adding a PECL Extension](#adding-a-pecl-extension).
 
 | Extension       | PHP 8.2  | PHP 8.3  | PHP 8.4  | PHP 8.5  | PHP 8.6  |
 | --------------- | -------- | -------- | -------- | -------- | -------- |
-| `ext-amqp`      | Optional | Optional | Optional | Optional |          |
+| `ext-amqp`      | Optional | Optional | Optional | Optional | Optional |
 | `ext-apcu`      | Enabled  | Enabled  | Enabled  | Enabled  |          |
 | `ext-apfd`      | Optional | Optional | Optional | Optional | Optional |
 | `ext-event`     | Optional | Optional | Optional | Optional | Optional |
@@ -150,14 +150,14 @@ The following table lists the supported versions of available PECL extensions:
 
 | Extension       | PHP 8.2   | PHP 8.3   | PHP 8.4   | PHP 8.5   | PHP 8.6  |
 | --------------- | --------: | --------: | --------: | --------: | -------: |
-| `ext-amqp`      | `2.2.0`   | `2.2.0`   | `2.2.0`   | `2.2.0`   |          |
+| `ext-amqp`      | `2.3.0`   | `2.3.0`   | `2.3.0`   | `2.3.0`   | `2.3.0`  |
 | `ext-apcu`      | `5.1.28`  | `5.1.28`  | `5.1.28`  | `5.1.28`  |          |
 | `ext-apfd`      | `1.0.3`   | `1.0.3`   | `1.0.3`   | `1.0.3`   | `1.0.3`  |
 | `ext-event`     | `3.2.0`   | `3.2.0`   | `3.2.0`   | `3.2.0`   | `3.2.0`  |
 | `ext-igbinary`  | `3.2.16`  | `3.2.16`  | `3.2.16`  |           |          |
 | `ext-imagick`   | `3.8.1`   | `3.8.1`   | `3.8.1`   | `3.8.1`   |          |
 | `ext-memcached` | `3.4.0`   | `3.4.0`   | `3.4.0`   | `3.4.0`   |          |
-| `ext-mongodb`   | `1.21.14` | `1.21.14` | `1.21.14` | `1.21.14` |          |
+| `ext-mongodb`   | `1.21.15` | `1.21.15` | `1.21.15` | `1.21.15` |          |
 | `ext-oci8`      | `3.4.0`   | `3.4.0`   | `3.4.0`   | `3.4.0`   | `3.4.0`  |
 | `ext-redis`     | `6.3.0`   | `6.3.0`   | `6.3.0`   | `6.3.0`   |          |
 
