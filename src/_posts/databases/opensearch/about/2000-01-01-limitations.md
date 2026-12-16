@@ -1,7 +1,7 @@
 ---
 title: Limitations
 nav: Limitations
-modified_at: 2026-10-14 00:00:00
+modified_at: 2026-12-07 00:00:00
 tags: database opensearch addon
 index: 4
 ---
@@ -31,7 +31,7 @@ additional users or roles.
   backups, downloading them is not possible.
 
 - Consequently, restoring a Scheduled or Manual backup is only available from
-  the [database dashboard][db-dashboard].
+  the database dashboard.
 
 
 ## Affecting Features
@@ -53,10 +53,9 @@ additional users or roles.
 
 ## Timeouts
 
-Scalingo for OpenSearch addons have, depending on the plan, one or two HAProxy
-instances as entry point. These HAProxy instances have a few timeouts
-configured which may impact your application, especially when reusing
-connections.
+Depending on the service class, one or more HAProxy® gateways handle
+connections to your OpenSearch® database. These gateways apply the following
+timeouts, which also apply when your application reuses a connection.
 
 | Context                                                  | Timeout   |
 | -------------------------------------------------------- | --------- |
@@ -65,7 +64,5 @@ connections.
 | Maximum allowed time to wait for a complete HTTP request | 5 seconds |
 
 
-[opensearch-api-security]: https://docs.opensearch.org/docs/2.19/api-reference/security-apis/
-[opensearch-api-snapshot]: https://docs.opensearch.org/docs/2.19/api-reference/snapshots/index/
-
-[db-dashboard]: {% post_url databases/opensearch/shared-resources/getting-started/2000-01-01-provisioning %}#accessing-the-scalingo-for-opensearch-dashboard
+[opensearch-api-security]: https://docs.opensearch.org/2.19/api-reference/security-apis/
+[opensearch-api-snapshot]: https://docs.opensearch.org/2.19/api-reference/snapshots/index/
