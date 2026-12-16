@@ -7,6 +7,13 @@ index: 6
 ---
 
 
+Scalingo for OpenSearch® Shared Resources databases are automatically
+backed up. You can restore indexes from a
+[scheduled backup](#restoring-a-scheduled-backup), a
+[manual backup](#restoring-a-manual-backup) or a
+[customer-provided dump](#restoring-a-dump).
+
+
 {% note %}
 Please carefully read our [backup policies]({% post_url databases/about/2000-01-01-backup-policies %})
 for details about backups retention and important considerations regarding
@@ -16,34 +23,29 @@ backups and restorations.
 
 ## Understanding the Restoration Process
 
-Even if the platform uses OpenSearch's [Snapshot APIs][opensearch-api-snapshot]
-internally to create backups and restore them, please remember that these APIs
-are not exposed to users.
+Scalingo uses the OpenSearch® [Snapshot APIs][opensearch-api-snapshot] to
+create and restore managed backups. These APIs are unavailable to users.
 
-Here are a few facts that might be worth having in mind when restoring a
-Scheduled or a Manual backup:
-- OpenSearch® recreates the indexes as they existed at the time of the backup,
-  which means restored indexes overwrite their current state (content,
-  mappings) with the state recorded in the backup.
-- Indexes created after the backup are kept untouched by the restore process.
-- If an index already exists and is open, and if its internal UUID does not
-  match the backup's index UUID, the restore process fails with an error.
-- In the specific case where the existing index matches the backup (same UUID),
-  the data and mappings are replaced without errors.
+When restoring a scheduled or manual backup:
 
-These behaviors are expected and correspond to OpenSearch® nominal operations.
-They are not specifics of Scalingo for OpenSearch®.
+- If an index in the database has the **same name** as one in the backup,
+  their primary shard counts must match. The restore replaces the index's
+  data and mappings with those from the backup.
+- **Indexes absent from the backup** keep their data and mappings.
+
+Pause writes before restoring. Wait for the restore to finish and verify the
+restored indexes before resuming writes.
 
 
 ## Restoring a Scheduled Backup
 
 {% note %}
-Restoring a Scheduled backup is only available from the database dashboard.
+Restoring a scheduled backup is only available from the database dashboard.
 {% endnote %}
 
 1. From your web browser, open your [database dashboard][db-dashboard]
-2. Click the Backups tab
-3. Locate the Backups block
+2. Click the **Backups** tab
+3. Locate the **Backups** block
 4. In the list of available backups, locate the one you want to restore
 5. Click the corresponding **Restore** button
 6. Please carefully read the warnings in the popup window
@@ -56,11 +58,11 @@ Restoring a Scheduled backup is only available from the database dashboard.
 ## Restoring a Manual Backup
 
 {% note %}
-Restoring a Manual backup is only available from the database dashboard.
+Restoring a manual backup is only available from the database dashboard.
 {% endnote %}
 
-Manual backups are considered like any Scheduled backup. Consequently, please
-refer to the documentation explaining [how to restore a Scheduled backup](#restoring-a-scheduled-backup).
+To restore a manual backup, follow the [scheduled backup procedure](#restoring-a-scheduled-backup)
+and select the manual backup from the list.
 
 
 ## Restoring a Dump
@@ -89,19 +91,19 @@ Restoring a dump can only be done from your workstation.
    ```bash
    # Restoring analyzers:
    elasticdump \
-       --input=<index>-analyzers.json \
+       --input="<index>-analyzers.json" \
        --output="${SCALINGO_DB_URL}/<index>" \
        --type=analyzer
 
    # Restoring mappings:
    elasticdump \
-       --input=<index>-mappings.json \
+       --input="<index>-mappings.json" \
        --output="${SCALINGO_DB_URL}/<index>" \
        --type=mapping
 
    # Restoring data:
    elasticdump \
-       --input=<index>-data.json \
+       --input="<index>-data.json" \
        --output="${SCALINGO_DB_URL}/<index>" \
        --type=data
    ```
@@ -118,7 +120,7 @@ Restoring a dump can only be done from your workstation.
    connection URI of the source OpenSearch® database, like so:
    ```bash
    elasticdump \
-       --input=<source_db_uri>/<index> \
+       --input="<source_db_uri>/<index>" \
        --output="${SCALINGO_DB_URL}/<index>" \
        --type=data
    ```
@@ -129,22 +131,24 @@ Restoring a dump can only be done from your workstation.
    `multielasticdump` to restore multiple indexes at once:
    ```bash
    multielasticdump \
-       --direction=load\
-       --input=<dump_dir> \
+       --direction=load \
+       --input="<dump_dir>" \
        --output="${SCALINGO_DB_URL}" \
-       --match=<index_regexp> \
-       --includeType=<types>
+       --match="<index_regexp>" \
+       --includeType="<types>"
    ```
    With `dump_dir` being the source directory, where all dump files are stored,
    `index_regexp` being a regular expression to filter which indexes should be
    restored and `types` being a comma-separated list of types to restore.
 
+After the restore, verify the destination index mappings and document count
+before sending application traffic to the destination database.
 
-[opensearch-api-snapshot]: https://docs.opensearch.org/docs/2.19/api-reference/snapshots/index/
+
+[opensearch-api-snapshot]: https://docs.opensearch.org/2.19/api-reference/snapshots/index/
 [elasticsearch-dump]: https://github.com/elasticsearch-dump/elasticsearch-dump
 
 [db-dashboard]: {% post_url databases/opensearch/shared-resources/getting-started/2000-01-01-provisioning %}#accessing-the-scalingo-for-opensearch-dashboard
-[opensearch-limitations-backup]: {% post_url databases/opensearch/about/2000-01-01-limitations %}#affecting-backups-and-restorations
 [accessing-db-tunnel]: {% post_url databases/opensearch/shared-resources/getting-started/2000-01-01-accessing %}#using-our-command-line-tool
 [connecting-understand-uri]: {% post_url databases/opensearch/shared-resources/getting-started/2000-01-01-connecting %}#understanding-the-connection-uri
 [backup-dump]: {% post_url databases/opensearch/shared-resources/guides/2000-01-01-backing-up %}#dumping-indexes

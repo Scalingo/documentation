@@ -1,7 +1,7 @@
 ---
 title: Databases Backup Policies
 nav: Backup Policies
-modified_at: 2026-12-04 00:00:00
+modified_at: 2026-12-07 00:00:00
 tags: databases backup policy policies explanation
 index: 20
 ---
@@ -25,6 +25,7 @@ for each database engine and architecture model.
 | Scalingo for PostgreSQL®    | Shared Resources    | Managed              | Managed            | 5 minutes[^3]   |
 | Scalingo for MySQL®         | Dedicated Resources | Customer-managed[^1] | Managed            | 5 minutes[^3]   |
 | Scalingo for MySQL®         | Shared Resources    | Managed              | Not available      | 1 day           |
+| Scalingo for OpenSearch®    | Dedicated Resources | Managed              | Not available      | 1 hour          |
 | Scalingo for OpenSearch®    | Shared Resources    | Managed              | Not available      | 1 day           |
 | Scalingo for Caching        | Shared Resources    | Managed              | Not available      | 1 day           |
 | Scalingo for Elasticsearch® | Shared Resources    | Managed              | Not available      | 1 day           |
@@ -68,12 +69,17 @@ to suit your workload. The actual start time may vary depending on platform load
 
 Scalingo uses the following retention levels for scheduled backups.
 
+- **Hourly** keeps successful hourly backups within the retention window.
+- **Twelve-hourly** keeps one successful backup per half-day, starting at 00:00
+  and 12:00 UTC.
 - **Daily** keeps one successful backup per day.
 - **Weekly** keeps the daily backup from Sunday.
 - **Monthly** keeps the daily backup from the first Sunday of the month.
 
 Deleting a database doesn't immediately remove its scheduled backups. They
 expire gradually according to their retention policy.
+
+##### Daily schedules
 
 These limits apply to Scalingo for PostgreSQL®, MySQL®, MongoDB®, OpenSearch®,
 Elasticsearch®, InfluxDB®, and Caching on Shared Resources.
@@ -82,6 +88,16 @@ Elasticsearch®, InfluxDB®, and Caching on Shared Resources.
 |---------------|-----------------|------------------|-------------------|
 | Starter       | Last 7 days     | Last 4 weeks     |                 — |
 | Business      | Last 7 days     | Last 8 weeks     | Last 12 months    |
+
+##### Hourly schedules
+
+These limits apply to Scalingo for OpenSearch® on Dedicated Resources.
+
+| Service Class | Hourly Retention | Twelve-hourly Retention | Daily Retention |
+|---------------|------------------|-------------------------|-----------------|
+| Starter       | Last 8 hours     | Last 2 half-days        | Last 7 days     |
+| Business      | Last 24 hours    | Last 4 half-days        | Last 14 days    |
+| Enterprise    | Last 24 hours    | Last 8 half-days        | Last 30 days    |
 
 ### Manual Backups
 
@@ -93,12 +109,24 @@ or any important operation on your data.
 
 #### Retention Policy for Manual Backups
 
-Manual backup limits depend on your service class.
+Manual backup limits depend on how often Scalingo runs scheduled backups for
+the database.
+
+For databases with **[daily scheduled backups](#daily-schedules)**:
 
 | Service Class | Backups Retained        |
 |---------------|-------------------------|
 | Starter       | Last 10 rolling backups |
 | Business      | Last 50 rolling backups |
+| Enterprise    | Last 50 rolling backups |
+
+For databases with **[hourly scheduled backups](#hourly-schedules)**:
+
+| Service Class | Backups Retained        |
+|---------------|-------------------------|
+| Starter       | Last 10 rolling backups |
+| Business      | Last 10 rolling backups |
+| Enterprise    | Last 10 rolling backups |
 
 Manual backups are kept for an unlimited amount of time, as long as the number
 of backups doesn't exceed the plan's limit. If creating a new backup exceeds
@@ -112,6 +140,7 @@ duration depends on the plan:
 |---------------|------------------|
 | Starter       | 1 month          |
 | Business      | 1 year           |
+| Enterprise    | 1 year           |
 
 If manual backups have already exceeded their retention period, they are deleted
 immediately.
@@ -174,7 +203,8 @@ Refer to the guide for your database:
 - [Scalingo for PostgreSQL® (Shared Resources)]({% post_url databases/postgresql/shared-resources/guides/2000-01-01-restoring %})
 - [Scalingo for MySQL® (Dedicated Resources)]({% post_url databases/mysql/dedicated-resources/guides/2000-01-01-restoring %})
 - [Scalingo for MySQL® (Shared Resources)]({% post_url databases/mysql/shared-resources/guides/2000-01-01-restoring %})
-- [Scalingo for OpenSearch®]({% post_url databases/opensearch/shared-resources/guides/2000-01-01-restoring %})
+- Scalingo for OpenSearch® [Shared Resources]({% post_url databases/opensearch/shared-resources/guides/2000-01-01-restoring %})
+  and [Dedicated Resources]({% post_url databases/opensearch/dedicated-resources/guides/2000-01-01-restoring %})
 - [Scalingo for MongoDB®]({% post_url databases/mongodb/2000-01-01-start %}#backups)
 - [Scalingo for Caching]({% post_url databases/redis/2000-01-01-start %}#backups)
 - [Scalingo for Elasticsearch®]({% post_url databases/elasticsearch/2000-01-01-start %}#backups)
