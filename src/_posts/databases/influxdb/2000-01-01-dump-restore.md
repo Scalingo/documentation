@@ -24,8 +24,8 @@ Daily backups done by Scalingo are listed in the database specific dashboard:
 
 ### Restore
 
-Note: if you need to restore a backup on your Scalingo for InfluxDB®, contact
-[Scalingo support](https://scalingo.com/contact).
+Note: if you need to restore a backup on your Scalingo for InfluxDB®, start a chat directly from your dashboard
+or contact [Scalingo support](https://scalingo.com/contact).
 
 You can restore your data on your local environment if needed. Download a backup on your database
 dashboard. It is a **.tar.gz** containing a dump of your database which has been

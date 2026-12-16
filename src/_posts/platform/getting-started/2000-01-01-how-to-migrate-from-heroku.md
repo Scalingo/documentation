@@ -82,4 +82,4 @@ $ git push scalingo master
 
 ### Need Some Help? 
 
-If you have questions or need to report an issue, use the chat in the dashboard or [contact Scalingo support](https://scalingo.com/contact).
+If you have questions or need to report an issue, contact [Scalingo support](https://scalingo.com/contact).
