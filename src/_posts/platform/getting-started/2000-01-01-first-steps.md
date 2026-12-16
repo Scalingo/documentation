@@ -51,7 +51,3 @@ easily deploy your first application on Scalingo.
   <li><a href="{{ post.url }}">{{ post.title }}</a></li>
   {% endfor %}
 </ul>
-
-{% note %}
-  If you need a tutorial for another technology, <a href="https://scalingo.com/contact">contact us</a>.
-{% endnote %}
