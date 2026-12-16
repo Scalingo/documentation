@@ -1,9 +1,9 @@
 ---
 title: Migrating From Elasticsearch®
 nav: Migrating From Elasticsearch®
-modified_at: 2025-06-06 12:00:00
+modified_at: 2026-12-07 00:00:00
 tags: addon database opensearch elasticsearch migration migrate migrating
-index: 40
+index: 7
 ---
 
 
@@ -184,6 +184,6 @@ prerequisites are fulfilled.
 [elastic-breaking-changes-5-6]: https://www.elastic.co/guide/en/elasticsearch/reference/6.8/breaking-changes-6.0.html
 [elastic-reindex]: https://www.elastic.co/docs/api/doc/elasticsearch/operation/operation-reindex
 
-[opensearch-dump]: {% post_url databases/opensearch/guides/2000-01-01-backing-up %}#dumping-indexes
-[opensearch-restore]: {% post_url databases/opensearch/guides/2000-01-01-restoring %}#restoring-a-dump
+[opensearch-dump]: {% post_url databases/opensearch/shared-resources/guides/2000-01-01-backing-up %}#dumping-indexes
+[opensearch-restore]: {% post_url databases/opensearch/shared-resources/guides/2000-01-01-restoring %}#restoring-a-dump
 

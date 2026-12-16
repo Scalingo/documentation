@@ -1,7 +1,7 @@
 ---
 title: Managing Logs Lifecycle
 nav: Managing Logs Lifecycle
-modified_at: 2025-05-19 12:00:00
+modified_at: 2026-12-07 00:00:00
 tags: opensearch logs lifecycle
 index: 50
 ---
@@ -99,4 +99,4 @@ PUT _plugins/_ism/policies/logs_policy
 ```
 
 
-[ism]: {% post_url databases/opensearch/guides/2000-01-01-managing-indexes %}#implementing-index-state-management
+[ism]: {% post_url databases/opensearch/2000-01-01-managing-indexes %}#implementing-index-state-management

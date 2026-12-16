@@ -1,7 +1,7 @@
 ---
 title: OpenSearch® Dashboards
 nav: OpenSearch® Dashboards
-modified_at: 2026-03-24 12:00:00
+modified_at: 2026-12-07 00:00:00
 tags: opensearch logs dashboards
 index: 40
 ---

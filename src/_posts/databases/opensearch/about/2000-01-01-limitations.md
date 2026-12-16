@@ -14,10 +14,15 @@ all users.
 
 ## Affecting User Management
 
-- Because the `opensearch-security` plugin is not exposed, Scalingo for
-  OpenSearch® currently only supports a single reserved user.
+<span id="managing-users"></span>
 
-- As a consequence, creating additional users is not yet possible.
+### Reserved User {#understanding-reserved-user}
+
+Scalingo creates one reserved database user with read and write permissions.
+You cannot rename or remove this user or change its password.
+
+Scalingo does not expose the `opensearch-security` plugin. You cannot manage
+additional users or roles.
 
 
 ## Affecting Backups and Restorations
@@ -63,4 +68,4 @@ connections.
 [opensearch-api-security]: https://docs.opensearch.org/docs/2.19/api-reference/security-apis/
 [opensearch-api-snapshot]: https://docs.opensearch.org/docs/2.19/api-reference/snapshots/index/
 
-[db-dashboard]: {% post_url databases/opensearch/getting-started/2000-01-01-provisioning %}#accessing-the-scalingo-for-opensearch-dashboard
+[db-dashboard]: {% post_url databases/opensearch/shared-resources/getting-started/2000-01-01-provisioning %}#accessing-the-scalingo-for-opensearch-dashboard
