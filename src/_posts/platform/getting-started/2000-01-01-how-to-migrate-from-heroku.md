@@ -1,6 +1,6 @@
 ---
 title: How to migrate from Heroku
-modified_at: 2026-12-16 00:00:00
+modified_at: 2026-10-14 00:00:00
 tags: heroku tutorial
 index: 11
 ---
@@ -82,4 +82,4 @@ $ git push scalingo master
 
 ### Need Some Help? 
 
-If you have questions or need to report an issue, contact Scalingo support through the live chat or the [contact page](https://scalingo.com/contact).
+If you have questions or need to report an issue, use the live chat or [contact Scalingo support](https://scalingo.com/contact).

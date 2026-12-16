@@ -1,7 +1,7 @@
 ---
 title: First Steps On Scalingo
 nav: First Steps
-modified_at: 2026-12-16 00:00:00
+modified_at: 2026-04-30 00:00:00
 tags: follow-the-light ssh
 index: 1
 ---

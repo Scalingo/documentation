@@ -2,7 +2,7 @@
 layout: page
 title: Configure Dynatrace to monitor Scalingo applications
 nav: Configure Dynatrace
-modified_at: 2026-12-16 00:00:00
+modified_at: 2019-05-17 13:00:00
 tags: integration dynatrace
 ---
 
@@ -38,6 +38,6 @@ available configuration options.
 
 {% note %}
 The Dynatrace buildpack can take a lot of disk space. If Scalingo build system
-complains about the image size, contact Scalingo support through the in-dashboard chat or the
-[contact page](https://scalingo.com/contact) to request a higher limit.
+complains about the image size, request a higher limit through the in-dashboard chat
+or [contact Scalingo support](https://scalingo.com/contact).
 {% endnote %}
