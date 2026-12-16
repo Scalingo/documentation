@@ -24,7 +24,7 @@ When pushing your app to Scalingo, you might get the following error:
        https://doc.scalingo.com/deployment/unknown-technology
 
        If you can't find the issue in your application,
-       contact us at https://scalingo.com/contact
+       please send us an email at support@scalingo.com
 
        <3,
        Scalingo
