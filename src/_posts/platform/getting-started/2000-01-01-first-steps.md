@@ -1,7 +1,7 @@
 ---
 title: First Steps On Scalingo
 nav: First Steps
-modified_at: 2026-04-30 00:00:00
+modified_at: 2026-12-16 00:00:00
 tags: follow-the-light ssh
 index: 1
 ---
@@ -53,6 +53,5 @@ easily deploy your first application on Scalingo.
 </ul>
 
 {% note %}
-  We support a lot of technologies, ask for your tutorial!
-  <a href="mailto:support@scalingo.com">support@scalingo.com</a>
+  If you need a tutorial for another technology, <a href="https://scalingo.com/contact">contact us</a>.
 {% endnote %}

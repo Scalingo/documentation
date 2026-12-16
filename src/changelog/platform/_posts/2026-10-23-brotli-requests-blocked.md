@@ -38,4 +38,4 @@ incident details.
 [bulletin]: {% post_url security/bulletins/2026-10-23-SSB-2026-007 %}
 [nodejs]: {% post_url languages/nodejs/2000-01-01-start %}
 [multi-buildpack]: {% post_url platform/deployment/buildpacks/2000-01-01-multi %}
-[support]: mailto:support@scalingo.com
+[support]: https://scalingo.com/contact
