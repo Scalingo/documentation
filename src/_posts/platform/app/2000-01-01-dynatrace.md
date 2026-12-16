@@ -38,6 +38,5 @@ available configuration options.
 
 {% note %}
 The Dynatrace buildpack can take a lot of disk space. If Scalingo build system
-complains about the image size, contact the support on the embedded chat or at
-[support@scalingo.com](mailto:support@scalingo.com) for an increased limit.
+complains about the image size, [get in touch with our Support team](https://scalingo.com/contact) to request a higher limit.
 {% endnote %}
