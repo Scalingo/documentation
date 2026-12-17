@@ -9,6 +9,9 @@ index: 40
 Changing or resetting your password signs you out of the dashboard in other
 browsers. It may take about five minutes for those browsers to lose access.
 
+If you think someone may have accessed your account, follow the
+[steps for a suspected account compromise][suspected-compromise] to secure it.
+
 ## Changing your Scalingo Account Password
 
 To update your Scalingo Account password:
@@ -21,7 +24,7 @@ To update your Scalingo Account password:
 
 {% note %}
 If your account was created using GitHub Single Sign On, you cannot set a
-password via this procedure, as no current password exists.\
+password via this procedure, as no current password exists.\\
 Instead, sign out and use the [forgotten password](#forgotten-password)
 procedure with your GitHub associated e-mail.
 {% endnote %}
@@ -41,3 +44,4 @@ via the following procedure:
 [dashboard]: https://dashboard.scalingo.com/account
 [sign-in]: https://auth.scalingo.com/users/sign_in
 [reset-password]: https://auth.scalingo.com/users/password/new
+[suspected-compromise]: {% post_url platform/user-management/scalingo-account/2000-01-01-securing %}#suspected-account-compromise
