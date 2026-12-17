@@ -1,10 +1,13 @@
 ---
 title: Resetting Your Scalingo Account Password
 nav: Resetting Your Password
-modified_at: 2025-07-02 12:00:00
+modified_at: 2026-12-17 00:00:00
 index: 40
 ---
 
+
+Changing or resetting your password signs you out of the dashboard in other
+browsers. It may take about five minutes for those browsers to lose access.
 
 ## Changing your Scalingo Account Password
 
