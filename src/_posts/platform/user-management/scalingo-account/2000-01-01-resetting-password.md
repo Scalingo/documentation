@@ -18,7 +18,7 @@ To update your Scalingo Account password:
 
 {% note %}
 If your account was created using GitHub Single Sign On, you cannot set a
-password via this procedure, as no current password exists.\
+password via this procedure, as no current password exists.\\
 Instead, sign out and use the [forgotten password](#forgotten-password)
 procedure with your GitHub associated e-mail.
 {% endnote %}

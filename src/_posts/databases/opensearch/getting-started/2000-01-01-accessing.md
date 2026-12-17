@@ -17,7 +17,7 @@ depends on your needs and preferences.
 {% note %}
 **OpenSearch® is a RESTful service**, which means it exposes a REST API over
 HTTP. Consequently, OpenSearch® does not require a specific driver or SDK to
-work with.\
+work with.\\
 Instead, any tool speaking HTTP can be used to interact with the database:
 - [`curl`](https://curl.se/) is usually a very good candidate to work with from
   the command line,

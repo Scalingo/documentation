@@ -80,7 +80,7 @@ the workload on our infrastructure.
 ### Downloading a Scheduled Backup
 
 {% note %}
-It's not possible to download a Scheduled backup.\
+It's not possible to download a Scheduled backup.\\
 Please see [Dumping Indexes](#dumping-indexes) for further guidance.
 {% endnote %}
 
@@ -111,7 +111,7 @@ Please see [Dumping Indexes](#dumping-indexes) for further guidance.
 ### Downloading a Manual Backup
 
 {% note %}
-It's not possible to download a Manual backup.\
+It's not possible to download a Manual backup.\\
 Please see [Dumping Indexes](#dumping-indexes) for further guidance.
 {% endnote %}
 
