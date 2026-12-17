@@ -1,7 +1,7 @@
 ---
 title: Changing Plan
 nav: Changing Plan
-modified_at: 2026-10-15 00:00:00
+modified_at: 2026-12-07 00:00:00
 tags: databases opensearch addon
 index: 3
 ---
@@ -144,4 +144,4 @@ operation, thanks to the failover mechanism included in the Business plan.
 
 [cli]: {% post_url tools/cli/2000-01-01-start %}
 [db-plans]: {% post_url databases/about/2000-01-01-overview %}#database-plans
-[db-dashboard]: {% post_url databases/opensearch/getting-started/2000-01-01-provisioning %}#accessing-the-scalingo-for-opensearch-dashboard
+[db-dashboard]: {% post_url databases/opensearch/shared-resources/getting-started/2000-01-01-provisioning %}#accessing-the-scalingo-for-opensearch-dashboard

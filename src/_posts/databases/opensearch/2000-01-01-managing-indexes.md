@@ -1,9 +1,9 @@
 ---
 title: Managing Indexes
 nav: Managing Indexes
-modified_at: 2025-05-21 12:00:00
+modified_at: 2026-12-07 00:00:00
 tags: database addon opensearch
-index: 20
+index: 4
 ---
 
 

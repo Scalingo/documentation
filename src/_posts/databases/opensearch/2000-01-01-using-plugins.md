@@ -1,9 +1,9 @@
 ---
 title: Using OpenSearch® Plugins
 nav: Using Plugins
-modified_at: 2025-06-09 12:00:00
+modified_at: 2026-12-07 00:00:00
 tags: database opensearch addon plugins
-index: 30
+index: 5
 ---
 
 

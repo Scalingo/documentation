@@ -174,7 +174,7 @@ Refer to the guide for your database:
 - [Scalingo for PostgreSQL® (Shared Resources)]({% post_url databases/postgresql/shared-resources/guides/2000-01-01-restoring %})
 - [Scalingo for MySQL® (Dedicated Resources)]({% post_url databases/mysql/dedicated-resources/guides/2000-01-01-restoring %})
 - [Scalingo for MySQL® (Shared Resources)]({% post_url databases/mysql/shared-resources/guides/2000-01-01-restoring %})
-- [Scalingo for OpenSearch®]({% post_url databases/opensearch/guides/2000-01-01-restoring %})
+- [Scalingo for OpenSearch®]({% post_url databases/opensearch/shared-resources/guides/2000-01-01-restoring %})
 - [Scalingo for MongoDB®]({% post_url databases/mongodb/2000-01-01-start %}#backups)
 - [Scalingo for Caching]({% post_url databases/redis/2000-01-01-start %}#backups)
 - [Scalingo for Elasticsearch®]({% post_url databases/elasticsearch/2000-01-01-start %}#backups)
