@@ -1,7 +1,7 @@
 ---
 title: Backing Up Your Scalingo for OpenSearch® Addon
 nav: Backing Up
-modified_at: 2026-12-17 00:00:00
+modified_at: 2026-10-14 00:00:00
 tags: databases opensearch addon
 index: 5
 ---

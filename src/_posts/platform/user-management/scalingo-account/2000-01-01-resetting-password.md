@@ -1,7 +1,7 @@
 ---
 title: Resetting Your Scalingo Account Password
 nav: Resetting Your Password
-modified_at: 2026-12-17 00:00:00
+modified_at: 2025-07-02 12:00:00
 index: 40
 ---
 

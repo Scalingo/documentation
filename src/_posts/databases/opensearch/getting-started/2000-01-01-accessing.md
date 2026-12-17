@@ -1,7 +1,7 @@
 ---
 title: Accessing Your Scalingo for OpenSearch® database
 nav: Accessing
-modified_at: 2026-12-17 00:00:00
+modified_at: 2026-10-14 00:00:00
 tags: databases opensearch addon
 index: 3
 ---
