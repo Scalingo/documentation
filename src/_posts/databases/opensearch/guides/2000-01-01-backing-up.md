@@ -1,7 +1,7 @@
 ---
 title: Backing Up Your Scalingo for OpenSearch® Addon
 nav: Backing Up
-modified_at: 2026-10-14 00:00:00
+modified_at: 2026-12-17 00:00:00
 tags: databases opensearch addon
 index: 5
 ---
@@ -80,7 +80,7 @@ the workload on our infrastructure.
 ### Downloading a Scheduled Backup
 
 {% note %}
-It's not possible to download a Scheduled backup.\
+It's not possible to download a Scheduled backup.\\
 Please see [Dumping Indexes](#dumping-indexes) for further guidance.
 {% endnote %}
 
@@ -111,7 +111,7 @@ Please see [Dumping Indexes](#dumping-indexes) for further guidance.
 ### Downloading a Manual Backup
 
 {% note %}
-It's not possible to download a Manual backup.\
+It's not possible to download a Manual backup.\\
 Please see [Dumping Indexes](#dumping-indexes) for further guidance.
 {% endnote %}
 
