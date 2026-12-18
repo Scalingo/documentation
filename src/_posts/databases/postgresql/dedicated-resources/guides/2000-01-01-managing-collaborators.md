@@ -82,6 +82,27 @@ organization. Use `collaborators-candidates` to list them.
 scalingo --database my-dedicated-db-id collaborators-candidates
 ```
 
+### Using the Terraform Provider
+
+Add a `scalingo_collaborator` resource for each collaborator. This example uses
+an existing database declared as `scalingo_database.my_db`:
+
+```tf
+locals {
+  team = ["user1@example.com", "user2@example.com"]
+}
+
+resource "scalingo_collaborator" "database_collaborators" {
+  for_each = toset(local.team)
+
+  app   = scalingo_database.my_db.id
+  email = each.key
+}
+```
+
+Run `terraform plan` to review the changes, then `terraform apply` to add the
+collaborators.
+
 
 ## Revoking a Collaborator's Access to the Database
 
@@ -123,6 +144,14 @@ steps above and select your own account in the list.
    ```text
    -----> user@example.com has been removed from the collaborators of my-dedicated-db-id
    ```
+
+### Using the Terraform Provider
+
+Remove the collaborator's email address from `local.team`. If you manage a single
+collaborator without `for_each`, remove their `scalingo_collaborator` block.
+
+Run `terraform plan` and check that only the intended collaborator access will be
+removed, then run `terraform apply`.
 
 
 [database-dashboard]: {% post_url databases/postgresql/dedicated-resources/getting-started/2000-01-01-provisioning %}#accessing-the-scalingo-for-postgresql-dashboard
