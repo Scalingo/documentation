@@ -1,7 +1,7 @@
 ---
 title: Managing Collaborators of Your Scalingo for MySQL® Dedicated Resources Database
 nav: Managing Collaborators
-modified_at: 2026-12-08 00:00:00
+modified_at: 2026-12-18 00:00:00
 tags: databases mysql dedicated collaborator
 index: 1
 ---
@@ -25,8 +25,11 @@ Resources database. Each database has its own collaborators.
 1. Make sure you have correctly [setup the Scalingo command line tool][cli]
 2. From the command line, list the collaborators:
    ```shell
-   scalingo --database my-dedicated-db collaborators
+   scalingo --database my-dedicated-db-id collaborators
    ```
+
+   You can also pass the database name to `--database` when listing collaborators.
+
    The output should look like this:
    ```text
    ┌──────────────────────────────┬──────────┬──────────┬──────────────┐
@@ -71,10 +74,13 @@ only for applications.
    ```shell
    scalingo --database my-dedicated-db-id collaborators-add user@example.com
    ```
-   The output should look like this:
-   ```text
-   -----> user@example.com has been invited to collaborate to my-dedicated-db
-   ```
+
+For a database in an organization, you can add only eligible members of that
+organization. Use `collaborators-candidates` to list them.
+
+```shell
+scalingo --database my-dedicated-db-id collaborators-candidates
+```
 
 
 ### Using the Terraform Provider
@@ -137,7 +143,7 @@ steps above and select your own account in the list.
    ```
    The output should look like this:
    ```text
-   -----> user@example.com has been removed from the collaborators of my-dedicated-db
+   -----> user@example.com has been removed from the collaborators of my-dedicated-db-id
    ```
 
 ### Using the Terraform Provider

@@ -1,7 +1,7 @@
 ---
 title: Managing Application Collaborators
 nav: Managing Collaborators
-modified_at: 2026-11-20 00:00:00
+modified_at: 2026-12-18 00:00:00
 tags: app collaborator
 index: 17
 ---
@@ -74,10 +74,16 @@ Learn more about [collaborator roles and access rules][collaborator-access].
    ```shell
    scalingo --app my-app collaborators-add user@example.com
    ```
-   Example output in a personal account:
-   ```text
-   -----> user@example.com has been invited to collaborate to my-app
-   ```
+
+To assign the **Limited Collaborator** role when adding a collaborator, use
+`collaborators-add --limited`.
+
+For an application in an organization, you can add only eligible members of that
+organization. Use `collaborators-candidates` to list them.
+
+```shell
+scalingo --app my-app collaborators-candidates
+```
 
 ### Using the Terraform Provider
 

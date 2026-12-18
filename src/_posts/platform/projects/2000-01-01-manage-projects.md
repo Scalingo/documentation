@@ -1,6 +1,6 @@
 ---
 title: Manage Your Projects
-modified_at: 2026-12-08 00:00:00
+modified_at: 2026-12-18 00:00:00
 tags: project management
 index: 2
 ---
@@ -280,6 +280,24 @@ To transfer a project to an organization:
 
 If a check fails, the project remains in your personal account. After a successful
 transfer, select the organization to access the project.
+
+#### Using the Command Line {#transfer-to-organization-using-the-cli}
+
+Find the project ID with `scalingo projects` and the destination organization's
+slug with `scalingo organizations`. Transfer the project using both values.
+
+```shell
+scalingo projects-update --organization my-org prj-6731a609-02b6-4614-b28d-5abe43654333
+```
+
+### Returning a Project to Its Owner's Personal Account
+
+To return the project to its owner's personal account, run
+`projects-update --no-organization` with the project ID.
+
+```shell
+scalingo projects-update --no-organization prj-6731a609-02b6-4614-b28d-5abe43654333
+```
 
 
 ## Removing a Project
