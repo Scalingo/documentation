@@ -10,118 +10,179 @@ tags: security procedures secnumcloud
 
 ## 🇬🇧 English version {#english-version}
 
-### Can I host my application in the `osc-secnum-fr1` region?
+To host resources such as applications or databases in the SecNumCloud region
+(`osc-secnum-fr1`), you need approval from Scalingo.
 
-#### Pre-conditions
+### Eligibility
 
-- The application must be owned by a company or public body. Individual applicants are not eligible.
-- The owning entity must be established in the European Union and maintain a physical presence in an EU member state.
-- The application must have a legitimate need to be hosted in a SecNumCloud environment, whether for business, regulatory, or security reasons.
+To qualify for SecNumCloud access, you must meet these conditions.
 
-#### Procedure
+- A company or public body owns the resources.
+- The company or public body is established in the European Union and has a
+  physical presence in an EU member state.
+- The company or public body has a legitimate business, regulatory, or security
+  reason to host the resources in the region.
 
-1. Contact [Scalingo Support](https://scalingo.com/fr/contact) or use the support chat.
-2. Provide the following information:
-   - Name of application
-   - Street address of the company / entity
-   - Reason of requesting the access
-3. A first answer will be provided under 7 business days.
-4. _First-time domain or project registration only:_ an identity verification will be conducted.
-   Have the identity document of the new app owner ready or use official tools
-   like [France Identité](https://france-identite.gouv.fr/justificatif/).
-   If the requester is not the owner, the owner will have to also contact
-   Scalingo Support directly through the [contact form](https://scalingo.com/fr/contact)
-   or the support chat.
+### Request Access to Host Resources in SecNumCloud
 
-Note: this identity verification will take place each time a new domain is added to the SecNumCloud region.
+#### Information to Include in Your Request
 
-### Can my user get access to the `osc-secnum-fr1` region?
+Use the [contact form][support-contact] or the support chat to contact
+Scalingo Support. Include the following information.
 
-A standard user cannot directly access `osc-secnum-fr1`: your user account must first be allow-listed.
+- The project or planned use that requires access to SecNumCloud.
+- The name, activity, and street address of the company or public body making
+  the request.
+- The business, regulatory, or security reason you need to use the SecNumCloud
+  region.
 
-#### Pre-conditions
+Support sends a first response within seven business days. It may ask for
+documents about the company or public body, or ask you to verify the resource owner identity.
+If Support requests documents, it sends you a secure link to submit them. Support
+accepts [proof of identity issued by France Identité](https://france-identite.gouv.fr/justificatif/).
 
-- The user must have a legitimate reason to access the `osc-secnum-fr1` region, such as creating or collaborating on an application hosted there.
-- The user must act as an employee of a company, using a verified company email address (domain verification ensures that the organization controls the specified domain, allowing us to authenticate communications sent on its behalf).
-- The company domain must already be associated with at least one existing application in the `osc-secnum-fr1` region, or be declared as owned by the organization.
+#### Personal Account
 
-#### Procedure
+The holder of the personal account that will own the resources must request
+SecNumCloud access from Scalingo Support.
 
-##### Access through an existing application
+Once Scalingo activates SecNumCloud access for your personal account, you can
+select the region when creating a project in that account.
 
-- If your company already hosts one or more applications in the `osc-secnum-fr1` region, the application owner can invite you directly as a collaborator.
-- If your company domain is not yet allow-listed, you may ask the support team to register it. Once validated, all users from that domain will be eligible to access the region without further access confirmation needed from the support.
+#### Organization
 
-##### Access without an allow-listed domain
+Only an organization administrator can request access on behalf of an
+organization.
 
-- If your company domain has not been declared or allow-listed, the request must still come from the application owner.
-- The owner of the application must invite the user as a collaborator.
-- The user must contact Scalingo Support through the [contact form](https://scalingo.com/fr/contact) or the support chat to request access.
-- The support team will need the owner to confirm the request before granting access.
+Approval covers the entire organization.
 
-##### Domain declaration and regularization
+Once Scalingo activates access, members with permission to create projects in
+the organization can select the organization and the SecNumCloud region when
+creating a project.
 
-- To simplify future user additions or removals, a company may request domain allow-listing (or submit a list of specific users) through the [contact form](https://scalingo.com/fr/contact) or the support chat.
-- The domain must already be associated with an existing Scalingo account or application; we do not pre-register unregistered domains from Scalingo services.
+### Add Collaborators to SecNumCloud Resources
 
-An answer will be provided within two business days.
+Your collaborators must work for or have a professional relationship with the
+company or public body that owns the resource.
+
+#### Invite Collaborators to a Resource in a Personal Account
+
+Each collaborator invited to a resource in a personal account must have
+SecNumCloud approval for their own account. To qualify for approval, each
+collaborator must be a company employee, use a verified company email address,
+and have a legitimate reason to access the region.
+
+1. As the resource owner, make sure each collaborator has been invited to your
+   resource in the SecNumCloud region.
+2. For collaborators who still need SecNumCloud approval, choose one of these options.
+   - Send Scalingo Support the list of people who need access.
+   - Ask each collaborator to contact Scalingo Support and name the resource
+     they were invited to. If they try to accept the invitation before their
+     account is approved, they see an error asking them to contact Support.
+3. Once Scalingo approves their accounts, the collaborators can accept their
+   invitations and access the resource.
+
+Support responds to collaborator access requests within two business days.
+
+If your invitees use a different company email domain, you can ask Support to
+approve that domain. Each collaborator still needs SecNumCloud approval for
+their own account.
+
+#### Resource in an approved organization
+
+Members of an approved organization can be added as collaborators on its
+SecNumCloud resources without separate SecNumCloud approval. Each member's
+permissions determine which resources they can access.
 
 ## 🇫🇷 Version française {#version-francaise}
 
-### Puis-je héberger mon application dans la région `osc-secnum-fr1` ? {#fr-host-application}
+Pour héberger des ressources, comme des applications ou des bases de données,
+dans la région SecNumCloud (`osc-secnum-fr1`), vous devez obtenir l'autorisation
+de Scalingo.
 
-#### Conditions préalables {#fr-app-preconditions}
+### Conditions d'éligibilité {#fr-app-preconditions}
 
-- L'application doit appartenir à une entreprise ou à un organisme public. Les demandes de particuliers ne sont pas admissibles.
-- L'entité propriétaire doit être établie dans l'Union européenne et avoir une présence physique dans un État membre de l'UE.
-- L'application doit avoir un besoin légitime d'être hébergée dans un environnement SecNumCloud, pour des raisons métier, réglementaires ou de sécurité.
+- Les ressources appartiennent à une entreprise ou à un organisme public.
+- L'entreprise ou l'organisme public est établi dans l'Union européenne et
+  dispose d'une présence physique dans un État membre de l'UE.
+- L'entreprise ou l'organisme public a un motif légitime, lié à son activité, à
+  la réglementation ou à la sécurité, pour héberger les ressources dans la région.
 
-#### Procédure
+### Demander l'accès pour héberger des ressources dans la région SecNumCloud {#fr-host-application}
 
-1. Contactez le [support Scalingo](https://scalingo.com/fr/contact) ou utilisez le chat du support.
-2. Fournissez les informations suivantes :
-   - Le nom de l'application ;
-   - L'adresse postale de l'entreprise ou de l'entité ;
-   - Le motif de la demande d'accès.
-3. Une première réponse vous sera communiquée sous 7 jours ouvrés.
-4. _Uniquement lors de la première déclaration d'un domaine ou d'un projet :_
-   une vérification d'identité sera effectuée. Préparez une pièce d'identité du
-   nouveau propriétaire de l'application ou utilisez un outil officiel tel que
-   [France Identité](https://france-identite.gouv.fr/justificatif/).
-   Si la personne qui fait la demande n'est pas le propriétaire, celui-ci devra
-   également contacter directement le support Scalingo.
+#### Informations à fournir
 
-Remarque : cette vérification d'identité sera effectuée chaque fois qu'un
-nouveau domaine sera ajouté à la région SecNumCloud.
+Contactez le support Scalingo via le [formulaire de contact][support-contact] ou
+le chat. Indiquez les informations suivantes.
 
-### Mon utilisateur peut-il accéder à la région `osc-secnum-fr1` ? {#fr-user-access}
+- Le projet ou l'usage prévu qui nécessite l'accès à SecNumCloud.
+- Le nom, l'activité et l'adresse postale de l'entreprise ou de l'organisme
+  public qui fait la demande.
+- Le motif lié à votre activité, à la réglementation ou à la sécurité qui
+  justifie l'utilisation de la région SecNumCloud.
 
-Un utilisateur standard ne peut pas accéder directement à `osc-secnum-fr1` :
-son compte doit d'abord être ajouté à la liste d'autorisation.
+Le support vous adresse une première réponse sous sept jours ouvrés. Il peut vous
+demander des justificatifs concernant l'entreprise ou l'organisme public, ou
+vous demander de vérifier l'identité du propriétaire des ressources. Si des justificatifs sont nécessaires,
+le support vous envoie un lien sécurisé pour les transmettre. Il accepte les
+[justificatifs d'identité délivrés par France Identité](https://france-identite.gouv.fr/justificatif/).
 
-#### Conditions préalables {#fr-user-preconditions}
+#### Compte personnel
 
-- L'utilisateur doit avoir un motif légitime d'accéder à la région `osc-secnum-fr1`, par exemple pour créer une application qui y sera hébergée ou y collaborer.
-- L'utilisateur doit agir en tant qu'employé d'une entreprise et utiliser une adresse e-mail professionnelle vérifiée. La vérification du domaine confirme que l'organisation le contrôle et permet d'authentifier les communications envoyées en son nom.
-- Le domaine de l'entreprise doit déjà être associé à au moins une application existante dans la région `osc-secnum-fr1`, ou avoir été déclaré comme appartenant à l'organisation.
+Le titulaire du compte personnel qui détiendra les ressources doit demander
+l'accès à SecNumCloud au support Scalingo.
 
-#### Procédure
+Une fois l'accès activé par Scalingo, vous pouvez sélectionner la région lors
+de la création d'un projet dans votre compte personnel.
 
-##### Accès via une application existante
+#### Organisation
 
-- Si votre entreprise héberge déjà une ou plusieurs applications dans la région `osc-secnum-fr1`, le propriétaire d'une application peut vous inviter directement en tant que collaborateur.
-- Si le domaine de votre entreprise ne figure pas encore dans la liste d'autorisation, vous pouvez demander au support de l'y inscrire. Une fois le domaine validé, tous ses utilisateurs pourront accéder à la région sans confirmation supplémentaire du support.
+Seul un administrateur de l'organisation peut faire la demande en son nom.
 
-##### Accès sans domaine autorisé
+L'autorisation couvre toute l'organisation.
 
-- Si le domaine de votre entreprise n'a pas été déclaré ou ajouté à la liste d'autorisation, la demande doit tout de même provenir du propriétaire de l'application.
-- Le propriétaire de l'application doit inviter l'utilisateur en tant que collaborateur.
-- Pour demander l'accès, l'utilisateur doit contacter le support Scalingo via le [formulaire de contact](https://scalingo.com/fr/contact) ou le chat du support.
-- Le support devra obtenir la confirmation du propriétaire avant d'accorder l'accès.
+Une fois l'accès activé par Scalingo, les membres autorisés à créer des projets
+dans l'organisation peuvent sélectionner l'organisation et la région SecNumCloud
+lorsqu'ils créent un projet.
 
-##### Déclaration et régularisation d'un domaine {#fr-domain-declaration}
+### Ajouter des collaborateurs aux ressources SecNumCloud
 
-- Pour simplifier l'ajout ou le retrait ultérieur d'utilisateurs, une entreprise peut demander l'ajout de son domaine à la liste d'autorisation ou transmettre une liste d'utilisateurs précis via le [formulaire de contact](https://scalingo.com/fr/contact) ou le chat du support.
-- Le domaine doit déjà être associé à un compte ou à une application Scalingo existante; nous ne préenregistrons pas les domaines qui ne sont pas associés à des services Scalingo.
+Vos collaborateurs doivent travailler pour l'entreprise ou l'organisme public
+qui détient la ressource, ou avoir une relation professionnelle avec cette entité.
 
-Une réponse vous sera communiquée sous deux jours ouvrés.
+#### Inviter des collaborateurs sur une ressource d'un compte personnel {#fr-user-access}
+
+Chaque collaborateur invité doit disposer d'un accès à SecNumCloud pour son
+propre compte. Pour être éligible, il doit être salarié d'une entreprise, utiliser une
+adresse e-mail professionnelle vérifiée et avoir un motif légitime d'accéder à
+la région.
+{: #fr-user-preconditions}
+
+1. En tant que propriétaire de la ressource, vérifiez que chaque collaborateur
+   a bien été invité à accéder à votre ressource dans la région SecNumCloud.
+2. Pour les collaborateurs qui doivent encore obtenir l'accès à SecNumCloud,
+   choisissez l'une des options suivantes.
+   - Envoyez au support Scalingo la liste des personnes qui ont besoin d'accéder
+     à la région.
+   - Demandez à chaque collaborateur de contacter le support Scalingo en
+     précisant la ressource sur laquelle il a été invité. S'il essaie
+     d'accepter l'invitation avant que son compte soit autorisé, un message
+     d'erreur lui demande de contacter le support.
+3. Une fois leurs comptes autorisés par Scalingo, les collaborateurs peuvent
+   accepter leur invitation et accéder à la ressource.
+
+Le support répond aux demandes d'accès des collaborateurs sous deux jours ouvrés.
+
+Si les personnes invitées utilisent un autre domaine de messagerie professionnel,
+vous pouvez demander au support d'approuver ce domaine. Chaque collaborateur
+doit disposer d'une autorisation SecNumCloud pour son propre compte.
+{: #fr-domain-declaration}
+
+#### Ressource d'une organisation autorisée
+
+Vous pouvez ajouter les membres d'une organisation autorisée comme
+collaborateurs sur ses ressources SecNumCloud sans autorisation SecNumCloud
+individuelle. Les permissions de chaque membre déterminent les ressources
+auxquelles il peut accéder.
+
+[support-contact]: https://scalingo.com/fr/contact
