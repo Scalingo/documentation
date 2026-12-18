@@ -1,10 +1,16 @@
 ---
 title: Resetting Your Scalingo Account Password
 nav: Resetting Your Password
-modified_at: 2025-07-02 12:00:00
+modified_at: 2026-12-17 00:00:00
 index: 40
 ---
 
+
+Changing or resetting your password signs you out of the dashboard in other
+browsers. It may take about five minutes for those browsers to lose access.
+
+If you think someone may have accessed your account, follow the
+[steps for a suspected account compromise][suspected-compromise] to secure it.
 
 ## Changing your Scalingo Account Password
 
@@ -38,3 +44,4 @@ via the following procedure:
 [dashboard]: https://dashboard.scalingo.com/account
 [sign-in]: https://auth.scalingo.com/users/sign_in
 [reset-password]: https://auth.scalingo.com/users/password/new
+[suspected-compromise]: {% post_url platform/user-management/scalingo-account/2000-01-01-securing %}#suspected-account-compromise
