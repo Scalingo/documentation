@@ -15,7 +15,7 @@ layout: tutorials
     {% if page.category %}
         {% assign tutorials = tutorials | where: "category", page.category %}
     {% endif %}
-    {% assign tutorials = tutorials | sort: "modified_at" | reverse | slice: 0, 12 %}
+    {% assign tutorials = tutorials | sort: "modified_at" | reverse | slice: 0, 20 %}
 
     {% for tutorial in tutorials %}
         {% assign title = tutorial.title %}
