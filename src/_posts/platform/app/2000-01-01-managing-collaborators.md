@@ -85,24 +85,6 @@ organization. Use `collaborators-candidates` to list them.
 scalingo --app my-app collaborators-candidates
 ```
 
-### Using the Terraform Provider
-
-1. Place the following `resource` block in your Terraform file:
-   ```tf
-   locals {
-     team = ["user1@example.com", "user2@example.com"]
-   }
-
-   resource "scalingo_collaborator" "collaborators" {
-     for_each = toset(local.team)
-
-     app   = "${scalingo_app.my-app.id}"
-     email = each.key
-   }
-   ```
-   This example adds user1@example.com and user2@example.com as collaborators on
-   an existing application named `my-app`.
-
 
 ## Updating a Collaborator's Role
 
@@ -130,18 +112,6 @@ scalingo --app my-app collaborators-candidates
    ```text
    -----> user@example.com role has been updated for my-app
    ```
-
-### Using the Terraform Provider
-
-There is only one step required to update a collaborator using Terraform. You need to
-update the collaborator and add the `limited` flag.
-```tf
-resource "scalingo_collaborator" "collaborators" {
-  app     = "${scalingo_app.my-app.id}"
-  email   = "user1@example.com"
-  limited = true
-}
-```
 
 
 ## Revoking a Collaborator's Access to an Application
@@ -184,24 +154,6 @@ steps above and select your own account in the list.
    The output should look like this:
    ```text
    -----> user@example.com has been removed from the collaborators of my-app
-   ```
-
-### Using the Terraform Provider
-
-1. Remove the collaborator e-mail address from the list of collaborators.
-   The following example removes user1@example.com from the list of
-   collaborators.\
-   Before:
-   ```tf
-   locals {
-     team = ["user1@example.com", "user2@example.com"]
-   }
-   ```
-   After:
-   ```tf
-   locals {
-     team = ["user2@example.com"]
-   }
    ```
 
 
