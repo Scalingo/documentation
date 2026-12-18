@@ -72,6 +72,17 @@ resource "scalingo_project" "test-project" {
 
 The `default` attribute makes this the default project in your personal account.
 
+To create a project in an organization, set `org` to the organization's slug:
+
+```tf
+resource "scalingo_project" "my_project" {
+  name = "my-project"
+  org  = "my-org-1"
+}
+```
+
+Omit `org` to create the project in your personal account.
+
 
 ## Listing the Projects
 
