@@ -1,7 +1,7 @@
 ---
 title: Resetting Your Scalingo Account Password
 nav: Resetting Your Password
-modified_at: 2026-12-17 00:00:00
+modified_at: 2026-12-18 00:00:00
 index: 40
 ---
 
@@ -44,4 +44,4 @@ via the following procedure:
 [dashboard]: https://dashboard.scalingo.com/account
 [sign-in]: https://auth.scalingo.com/users/sign_in
 [reset-password]: https://auth.scalingo.com/users/password/new
-[suspected-compromise]: {% post_url platform/user-management/scalingo-account/2000-01-01-securing %}#suspected-account-compromise
+[suspected-compromise]: {% post_url platform/user-management/scalingo-account/2000-01-01-securing %}#handling-suspected-account-compromise
