@@ -42,6 +42,8 @@ Optional tags:
 - `sort_children` sorts a folder's entries by publication date on the folder page and in the side menu. Use `date_asc` for oldest first or `date_desc` for newest first. Both modes override the entries' `index` values and place undated entries last.
 - `tags: [string]` add search and classification keywords
 - `layout: [string]` use a specific page layout for special pages
+- `hide_toc: [boolean]` set to `true` to hide “In this article”. On desktop, pages using the `page` layout center the article and expand it up to 64 rem (1,024 px at the default font size) when `fluid_layout` is disabled.
+- `fluid_layout: [boolean]` set to `true` on a page using the `page` layout to let the article fill the available width on desktop. If the table of contents is visible, it keeps its own column. Combine with `hide_toc: true` to use the whole content area.
 - `description: [string]` add a short page description used by some landing pages
 - `subnav_index: [integer]` set the position of a page in the sub-navigation
 - `logo: [string]` define the icon or logo used by tutorial pages
@@ -55,6 +57,10 @@ Optional tags:
 - `oses: [array]` list supported operating systems on pages that display OS-specific icons
 - `cvss: [object]` define CVSS metadata for security bulletins
 - `github: [string]` link a changelog entry to the upstream GitHub repository
+
+The “In this article” section appears only when the page has eligible level-two or level-three headings and `hide_toc` is disabled.
+
+On desktop, `hide_toc` and `fluid_layout` each cap text paragraphs at the standard reading width of 720 px. Tables and illustrations can use the available article width.
 
 The exact set of supported tags depends on the content type and layout. When in doubt, copy the front matter structure from a nearby page of the same kind.
 
