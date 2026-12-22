@@ -1,6 +1,6 @@
 ---
 title: Environment Variables
-modified_at: 2026-03-20 09:00:00
+modified_at: 2026-12-21 00:00:00
 tags: app configuration environment
 index: 3
 ---
@@ -10,6 +10,18 @@ project is deployed and a new container is started, all the variables defined
 in your environment are automatically injected into it.
 
 {% include info_environment_how_to.md %}
+
+## Auditing Environment Variable Changes
+
+When you add, edit, or delete environment variables, individually or in bulk,
+Scalingo records the change in the application's **Activity** timeline in the
+Dashboard.
+
+Scalingo keeps the values in each event for 24 hours so you can quickly undo
+an accidental change, for example by restoring a previous value or recreating a
+deleted variable. After 24 hours, Scalingo removes the values from the event.
+The variable names, the date and time of the change, and who made it remain in
+the timeline.
 
 ## Variable Alias
 
