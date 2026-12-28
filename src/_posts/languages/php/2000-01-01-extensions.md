@@ -1,7 +1,7 @@
 ---
 title: Managing PHP Extensions
 nav: Managing PHP Extensions
-modified_at: 2026-12-15 12:00:00
+modified_at: 2026-12-28 12:00:00
 tags: php
 index: 4
 ---
@@ -134,7 +134,7 @@ extensions, please read [Adding a PECL Extension](#adding-a-pecl-extension).
 | Extension       | PHP 8.2  | PHP 8.3  | PHP 8.4  | PHP 8.5  | PHP 8.6  |
 | --------------- | -------- | -------- | -------- | -------- | -------- |
 | `ext-amqp`      | Optional | Optional | Optional | Optional | Optional |
-| `ext-apcu`      | Enabled  | Enabled  | Enabled  | Enabled  |          |
+| `ext-apcu`      | Enabled  | Enabled  | Enabled  | Enabled  | Enabled  |
 | `ext-apfd`      | Optional | Optional | Optional | Optional | Optional |
 | `ext-event`     | Optional | Optional | Optional | Optional | Optional |
 | `ext-igbinary`  | Optional | Optional | Optional |          |          |
@@ -151,7 +151,7 @@ The following table lists the supported versions of available PECL extensions:
 | Extension       | PHP 8.2   | PHP 8.3   | PHP 8.4   | PHP 8.5   | PHP 8.6  |
 | --------------- | --------: | --------: | --------: | --------: | -------: |
 | `ext-amqp`      | `2.3.0`   | `2.3.0`   | `2.3.0`   | `2.3.0`   | `2.3.0`  |
-| `ext-apcu`      | `5.1.28`  | `5.1.28`  | `5.1.28`  | `5.1.28`  |          |
+| `ext-apcu`      | `5.2.0`   | `5.2.0`   | `5.2.0`   | `5.2.0`   | `5.2.0`  |
 | `ext-apfd`      | `1.0.3`   | `1.0.3`   | `1.0.3`   | `1.0.3`   | `1.0.3`  |
 | `ext-event`     | `3.2.0`   | `3.2.0`   | `3.2.0`   | `3.2.0`   | `3.2.0`  |
 | `ext-igbinary`  | `3.2.16`  | `3.2.16`  | `3.2.16`  |           |          |
