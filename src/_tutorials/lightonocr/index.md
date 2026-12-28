@@ -75,7 +75,7 @@ The output should look like this:
 
 Check that the status field is set to ready before opening the application in a browser and testing it from the HTML interface.
 
-The ocr endpoint can also be tested directly with `curl`. For example, if the PDF file is in the current directory of your computer:
+The OCR endpoint can also be tested directly with `curl`. For example, if the PDF file is in the current directory of your computer:
 
 ```bash
 curl --request POST https://my-lightonocr.osc-fr1.scalingo.io/ocr \
