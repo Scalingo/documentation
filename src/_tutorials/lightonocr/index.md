@@ -90,11 +90,14 @@ In this demo, inference runs asynchronously. The backend renders the PDF's first
 
 `MAX_IMAGE_EDGE`
 : Maximum length of the rendered page's longest edge, in pixels.\\
+  Increase this value if the OCR accuracy is insufficient.
+  Higher resolutions may increase memory consumption and inference time.\\
   Defaults to `1024`.
 
 `MODEL_DTYPE`
 : Numerical precision used for inference.\\
-  Defaults to `bfloat16`.
+  Defaults to `bfloat16`. \\
+  The supported values are `bfloat16` and `float32`
 
 *[OCR]: Optical Character Recognition
 [LightOnOCR]: https://github.com/lightonai/LightOnOCR
