@@ -142,7 +142,7 @@ extensions, please read [Adding a PECL Extension](#adding-a-pecl-extension).
 | `ext-memcached` | Optional | Optional | Optional | Optional |          |
 | `ext-mongodb`   | Enabled  | Enabled  | Enabled  | Enabled  |          |
 | `ext-oci8`      | Optional | Optional | Optional | Optional | Optional |
-| `ext-redis`     | Enabled  | Enabled  | Enabled  | Enabled  |          |
+| `ext-redis`     | Enabled  | Enabled  | Enabled  | Enabled  | Enabled  |
 
 #### Available Versions
 
@@ -159,7 +159,7 @@ The following table lists the supported versions of available PECL extensions:
 | `ext-memcached` | `3.4.0`   | `3.4.0`   | `3.4.0`   | `3.4.0`   |          |
 | `ext-mongodb`   | `1.21.15` | `1.21.15` | `1.21.15` | `1.21.15` |          |
 | `ext-oci8`      | `3.4.0`   | `3.4.0`   | `3.4.0`   | `3.4.0`   | `3.4.0`  |
-| `ext-redis`     | `6.3.0`   | `6.3.0`   | `6.3.0`   | `6.3.0`   |          |
+| `ext-redis`     | `6.4.0`   | `6.4.0`   | `6.4.0`   | `6.4.0`   | `6.4.0`  |
 
 ### Enabling an Available PECL Extension
 
