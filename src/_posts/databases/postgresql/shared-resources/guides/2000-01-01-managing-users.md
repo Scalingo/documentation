@@ -40,9 +40,8 @@ ALTER DEFAULT PRIVILEGES FOR USER <database> IN SCHEMA public GRANT ALL ON SEQUE
 ```
 
 {% note %}
-This default user is ***protected*** and thus:
-- can't be renamed, nor removed,
-- its password can only be changed by our support team
+This default user is ***protected*** and thus can't be renamed, nor removed.
+However, its password can be reset using the CLI command `database-reset-default-password`.
 {% endnote %}
 
 ### Using the Database Dashboard
