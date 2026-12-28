@@ -42,7 +42,20 @@ ALTER DEFAULT PRIVILEGES FOR USER <database> IN SCHEMA public GRANT ALL ON SEQUE
 {% note %}
 This default user is ***protected*** and thus can't be renamed, nor removed.
 However, its password can be reset using the CLI command `database-reset-default-password`.
-{% endnote %}
+## Understanding Protected User
+
+When provisioning a new Scalingo for PostgreSQL® Shared Resources Database addon
+, the platform creates a default user with a random name and password. It also 
+grants this default user read and write permissions on the database, using the 
+following queries:
+
+```sql
+GRANT CREATE ON SCHEMA public TO <username>
+GRANT ALL PRIVILEGES ON DATABASE <database> TO <username>
+GRANT ALL PRIVILEGES ON ALL TABLES IN SCHEMA public TO <username>
+GRANT ALL PRIVILEGES ON ALL SEQUENCES IN SCHEMA public TO <username>
+ALTER DEFAULT PRIVILEGES FOR USER <database> IN SCHEMA public GRANT ALL ON TABLES TO <username>
+ALTER DEFAULT PRIVILEGES FOR USER <database> IN SCHEMA public GRANT ALL ON SEQUENCES TO <username>
 
 ### Using the Database Dashboard
 
