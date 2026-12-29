@@ -13,8 +13,8 @@ In this tutorial, we use LightOnOCR to create a small PDF-to-text application fe
 
 ## Planning your Deployment
 
-- LightOnOCR-3 is available in several sizes (0.8B, 1B and 4B). Since inference runs on the CPU, we chose the 0.8B model, which requires fewer computing resources.
-- We suggest starting with a 3XL container and adjusting its size based on memory consumption and measured performance.
+- LightOnOCR-3 is available in several sizes (0.8B, 1B and 4B), where B stands for billion parameters. Larger models can provide better OCR accuracy but generally require more memory and computing resources.
+- We recommend starting with a 3XL container. Vertical scaling adjusts the resources available for OCR inference, while horizontal scaling distributes OCR workloads across multiple containers. Refer to the [Scaling] page for more information.
 
 ## Deploying the Application
 
@@ -23,8 +23,10 @@ In this tutorial, we use LightOnOCR to create a small PDF-to-text application fe
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/Scalingo/scalingo-labs
-   cd scalingo-labs/lightonocr
+   git clone --sparse https://github.com/Scalingo/scalingo-labs
+   cd scalingo-labs
+   git sparse-checkout set lightonocr
+   cd lightonocr
    ```
 
 2. Create the application on Scalingo:
@@ -96,9 +98,12 @@ In this demo, inference runs asynchronously. The backend renders the PDF's first
 
 `MODEL_DTYPE`
 : Numerical precision used for inference.\\
-  Defaults to `bfloat16`. \\
-  The supported values are `bfloat16` and `float32`
+  `bfloat16` reduces memory usage by storing model weights
+  using half the bits of `float32` and can speed up inference.
+  `float32` offers higher numerical precision.\\
+  Defaults to `bfloat16`.
 
 *[OCR]: Optical Character Recognition
 [LightOnOCR]: https://github.com/lightonai/LightOnOCR
 [procfile]: {% post_url platform/app/2000-01-01-procfile %}
+[Scaling]: {% post_url platform/app/scaling/2000-01-01-scaling %}
