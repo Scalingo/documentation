@@ -1,7 +1,7 @@
 ---
 title: Managing Users of Your Scalingo for PostgreSQL® Shared Resources addon
 nav: Managing Users
-modified_at: 2026-11-02 00:00:00
+modified_at: 2026-12-29 00:00:00
 tags: databases postgresql addon
 index: 1
 ---
@@ -20,10 +20,7 @@ add them as app collaborators by following
 [this guide][managing-collaborators].
 {% endnote %}
 
-
-## Listing Existing Users
-
-### Understanding Protected User
+## Understanding Protected User
 
 When provisioning a new Scalingo for PostgreSQL® Shared Resources Database addon
 , the platform creates a default user with a random name and password. It also 
@@ -39,23 +36,11 @@ ALTER DEFAULT PRIVILEGES FOR USER <database> IN SCHEMA public GRANT ALL ON TABLE
 ALTER DEFAULT PRIVILEGES FOR USER <database> IN SCHEMA public GRANT ALL ON SEQUENCES TO <username>
 ```
 
-{% note %}
-This default user is ***protected*** and thus can't be renamed, nor removed.
-However, its password can be reset using the CLI command `database-reset-default-password`.
-## Understanding Protected User
+This default user is protected and thus can't be renamed, nor removed.
 
-When provisioning a new Scalingo for PostgreSQL® Shared Resources Database addon
-, the platform creates a default user with a random name and password. It also 
-grants this default user read and write permissions on the database, using the 
-following queries:
+{% include database_users_reset_default_password_cli.md command="scalingo --app my-app database-reset-default-password --addon <addon_id>" %}
 
-```sql
-GRANT CREATE ON SCHEMA public TO <username>
-GRANT ALL PRIVILEGES ON DATABASE <database> TO <username>
-GRANT ALL PRIVILEGES ON ALL TABLES IN SCHEMA public TO <username>
-GRANT ALL PRIVILEGES ON ALL SEQUENCES IN SCHEMA public TO <username>
-ALTER DEFAULT PRIVILEGES FOR USER <database> IN SCHEMA public GRANT ALL ON TABLES TO <username>
-ALTER DEFAULT PRIVILEGES FOR USER <database> IN SCHEMA public GRANT ALL ON SEQUENCES TO <username>
+## Listing Existing Users
 
 ### Using the Database Dashboard
 
