@@ -11,7 +11,8 @@
 
 {% note %}
 When resetting the protected user's password, the platform automatically:
-- Restarts the addon (only for Redis and Valkey)
+- Restarts the addon if necessary (only for Redis and Valkey, other addons do not require
+  a restart)
 - Updates the corresponding environment variable with the new password.
 - Restarts the application, so that the new environment variable is injected in your
   application.
