@@ -150,7 +150,6 @@ In this demo, inference runs asynchronously. The backend renders the PDF's first
 *[OCR]: Optical Character Recognition
 [LightOnOCR]: https://github.com/lightonai/LightOnOCR
 [RQ]: https://python-rq.org/
-[Scalingo for Caching]: {% post_url database/redis/2000-01-01-start %}
+[Scalingo for Caching]: {% post_url databases/redis/2000-01-01-start %}
 [procfile]: {% post_url platform/app/2000-01-01-procfile %}
-[Scaling]: {% post_url platform/app/scaling/2000-01-01-scaling %}
 [Scaling]: {% post_url platform/app/scaling/2000-01-01-scaling %}
