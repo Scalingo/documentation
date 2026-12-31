@@ -1,7 +1,7 @@
 ---
 title: App Notifiers
 nav: Notifiers
-modified_at: 2026-06-29 12:00:00
+modified_at: 2026-12-31 00:00:00
 tags: app notifier notification event
 index: 36
 ---
@@ -137,6 +137,7 @@ Keep the rows sorted alphabetically by name.
 | `collaborator_invited`              | Collaborator invited               | A collaborator was invited                                              |
 | `collaborator_removed`              | Collaborator removed               | A collaborator was removed                                              |
 | `collaborator_role_changed`         | Collaborator role changed          | A collaborator role was changed                                         |
+| `database_backup_download_link_issued` | Database backup download link issued | A download link was issued for a database backup                     |
 | `database_backup_failed`            | Database backup failed             | A database backup has failed                                            |
 | `database_backup_succeeded`         | Database backup succeeded          | A database backup has succeeded                                         |
 | `database_continuousbackup_delayed` | Database continuous backup delayed | The latest restorable point is more than 12 hours old                   |
