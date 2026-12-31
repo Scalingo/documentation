@@ -1,7 +1,7 @@
 ---
 title: Managing Users of Your Scalingo for PostgreSQL® Shared Resources addon
 nav: Managing Users
-modified_at: 2026-11-02 00:00:00
+modified_at: 2026-12-29 00:00:00
 tags: databases postgresql addon
 index: 1
 ---
@@ -20,10 +20,7 @@ add them as app collaborators by following
 [this guide][managing-collaborators].
 {% endnote %}
 
-
-## Listing Existing Users
-
-### Understanding Protected User
+## Understanding Protected User
 
 When provisioning a new Scalingo for PostgreSQL® Shared Resources Database addon
 , the platform creates a default user with a random name and password. It also 
@@ -39,11 +36,11 @@ ALTER DEFAULT PRIVILEGES FOR USER <database> IN SCHEMA public GRANT ALL ON TABLE
 ALTER DEFAULT PRIVILEGES FOR USER <database> IN SCHEMA public GRANT ALL ON SEQUENCES TO <username>
 ```
 
-{% note %}
-This default user is ***protected*** and thus:
-- can't be renamed, nor removed,
-- its password can only be changed by our support team
-{% endnote %}
+This default user is protected and thus can't be renamed, nor removed.
+
+{% include database_users_reset_default_password_cli.md command="scalingo --app my-app database-reset-default-password --addon <addon_id>" %}
+
+## Listing Existing Users
 
 ### Using the Database Dashboard
 
