@@ -114,9 +114,9 @@ GEM
       racc
     pathutil (0.16.2)
       forwardable-extended (~> 2.6)
-    prism (2.1.0-aarch64-linux-gnu)
-    prism (2.1.0-arm64-darwin)
-    prism (2.1.0-x86_64-linux-gnu)
+    prism (2.3.0-aarch64-linux-gnu)
+    prism (2.3.0-arm64-darwin)
+    prism (2.3.0-x86_64-linux-gnu)
     pry (0.14.2)
       coderay (~> 1.1)
       method_source (~> 1.0)
