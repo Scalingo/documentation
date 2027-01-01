@@ -1,7 +1,7 @@
 ---
 title: Managing Users of Your Scalingo for MySQL® Dedicated Resources Database
 nav: Managing Users
-modified_at: 2026-11-02 00:00:00
+modified_at: 2026-12-18 00:00:00
 tags: databases mysql dedicated
 index: 2
 ---
@@ -9,7 +9,7 @@ index: 2
 Each Scalingo for MySQL® Dedicated Resources database comes with
 a [default database user](#understanding-protected-user).
 You can [create](#creating-a-new-user) as many additional users as needed,
-grant them with the appropriate permissions, [update/reset their password](#updating-a-user-password),
+grant them with the appropriate permissions, [update/reset their password](#updating-or-resetting-a-user-password),
 and [delete](#deleting-a-user) them once they are not required anymore.
 
 {% note %}
@@ -43,6 +43,8 @@ This default user is ***protected*** and thus:
 {% include database_users_list_dashboard.md %}
 
 ### Using the Command Line
+
+{% include dedicated_resources_cli_preview.md %}
 
 1. Make sure you have correctly [set up the Scalingo command line tool][cli]
 2. From the command line, list your databases:
@@ -89,6 +91,8 @@ method used:
 
 ### Using the Command Line
 
+{% include dedicated_resources_cli_preview.md %}
+
 1. Make sure you have correctly [set up the Scalingo command line tool][cli]
 2. From the command line, list your databases:
    ```bash
@@ -120,7 +124,6 @@ method used:
 
 
 ## Updating or Resetting a User Password
-{: #updating-a-user-password}
 
 {% include database_users_password_methods.md %}
 
@@ -129,6 +132,8 @@ method used:
 {% include database_users_reset_password_dashboard.md %}
 
 ### Using the Command Line
+
+{% include dedicated_resources_cli_preview.md %}
 
 1. Make sure you have correctly [set up the Scalingo command line tool][cli]
 2. Update the user password with the following command:
@@ -160,6 +165,8 @@ method used:
 {% include database_users_delete_dashboard.md %}
 
 ### Using the Command Line
+
+{% include dedicated_resources_cli_preview.md %}
 
 1. Make sure you have correctly [set up the Scalingo command line tool][cli]
 2. Remove the user with the following command:
